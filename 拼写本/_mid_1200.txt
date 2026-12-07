@@ -1,0 +1,410 @@
+#求学与考试
+semester|n.|学期|A semester usually lasts about four months.
+elective|n.|选修课|I chose an elective in public speaking.
+dean|n.|院长|The dean approved the new course.
+alumni|n.|校友|Alumni often return for the open day.
+internship|n.|实习|Her internship was at a local museum.
+apprentice|n.|学徒|The apprentice learned to repair engines.
+diploma|n.|文凭|He received a diploma in nursing.
+bachelor|n.|学士学位|A bachelor's degree takes three years here.
+doctorate|n.|博士学位|She is working towards a doctorate.
+supervisor|n.|导师|My supervisor reads every draft.
+feedback|n.|反馈|The feedback was honest but useful.
+attendance|n.|出勤|Poor attendance can lower the final mark.
+truancy|n.|逃学|Truancy rose after the bus route was cut.
+numeracy|n.|计算能力|Numeracy matters in everyday shopping.
+cram|v.|突击复习|Students cram the night before the exam.
+postpone|v.|推迟|Do not postpone the reading until Sunday.
+daydream|n.|走神|A daydream cost her the last ten minutes.
+campus|n.|校园|The campus has a quiet library.
+dormitory|n.|宿舍|The dormitory closes its gate at eleven.
+canteen|n.|食堂|The canteen serves a cheap lunch.
+prospectus|n.|招生简章|The prospectus lists every course fee.
+bibliography|n.|参考文献|The bibliography lists every source.
+footnote|n.|脚注|A footnote gives the original date.
+tutor|n.|辅导老师|The tutor meets us once a week.
+tutorial|n.|辅导课|We discuss the essay in the tutorial.
+peer|n.|同龄人|Peer comments can be very direct.
+freshman|n.|一年级新生|The freshman still gets lost on campus.
+graduation|n.|毕业|Graduation is in July.
+transcript|n.|成绩单|The transcript shows every module mark.
+invigilator|n.|监考人|The invigilator asked us to stop writing.
+misconduct|n.|不当行为|Cheating counts as academic misconduct.
+expulsion|n.|开除|Expulsion is rare but possible.
+probation|n.|察看期|The student was put on probation.
+bursary|n.|助学金|A bursary covered her rent.
+repay|v.|偿还|He will repay the loan after graduation.
+module|n.|课程模块|This module includes a group project.
+timetable|n.|课程表|My timetable is full on Mondays.
+handout|n.|讲义|The handout summarises the lecture.
+retake|n.|补考|She has a retake in January.
+rubric|n.|评分细则|The rubric explains how marks are given.
+#职场与求职
+vacancy|n.|空缺|There is a vacancy in the design team.
+recruit|v.|招聘|The firm recruits graduates every spring.
+shortlist|v.|列入候选|Five people were shortlisted for the job.
+qualification|n.|资格|Experience can replace a formal qualification.
+reference|n.|推荐信|Her former manager wrote a reference.
+wage|n.|工资|The wage is paid every Friday.
+salary|n.|薪水|The salary includes a housing allowance.
+bonus|n.|奖金|A bonus depends on the yearly results.
+overtime|n.|加班|Overtime is common before a product launch.
+roster|n.|排班表|The roster changes every month.
+dismiss|v.|解雇|The company dismissed two managers.
+resignation|n.|辞职|His resignation surprised the team.
+retire|v.|退休|She plans to retire at sixty.
+pension|n.|养老金|The pension is smaller than people expect.
+delegate|v.|委派|A good manager delegates clear tasks.
+rapport|n.|融洽关系|Good rapport makes meetings shorter.
+workplace|n.|工作场所|The workplace has a quiet room.
+freelance|adj.|自由职业的|Freelance work has no fixed salary.
+start-up|n.|初创公司|The start-up has only eight staff.
+personnel|n.|人员|Personnel records are confidential.
+confidential|adj.|保密的|The report is confidential.
+blue-collar|adj.|蓝领的|Blue-collar jobs can pay well.
+skilled|adj.|熟练的|Skilled workers are hard to replace.
+unskilled|adj.|非技术的|Unskilled roles often have high turnover.
+turnover|n.|人员流动|High turnover costs the company money.
+morale|n.|士气|Low pay damaged morale.
+remote|adj.|远程的|Remote work saved him two hours a day.
+hybrid|adj.|混合办公的|Hybrid work means three days in the office.
+industrious|adj.|勤勉的|Industrious staff finish the report early.
+guidance|n.|指导|New staff get guidance in the first month.
+aspiration|n.|志向|His aspiration is to teach abroad.
+perk|n.|额外福利|Free lunch is a small perk.
+allowance|n.|津贴|The travel allowance covers the train.
+reward|n.|回报|A fair reward keeps people.
+recognition|n.|认可|Public recognition mattered more than money.
+lay-off|n.|裁员|The lay-off affected the night team.
+jobseeker|n.|求职者|Jobseekers queued outside the centre.
+negotiate|v.|谈判|They negotiated a later start time.
+concession|n.|让步|Each side made one concession.
+dispute|n.|争端|A pay dispute lasted two weeks.
+#城市与住房
+suburb|n.|郊区|They moved to a suburb with a park.
+fringe|n.|边缘地带|New houses spread along the fringe.
+neighbourhood|n.|街区|The neighbourhood is quiet after nine.
+occupant|n.|居住者|The occupant reported the leak.
+landlord|n.|房东|The landlord repaired the broken lock.
+rent|n.|租金|The rent rose again this year.
+mortgage|n.|房贷|The mortgage takes half of their income.
+deposit|n.|押金|They paid a deposit before moving in.
+claustrophobic|adj.|让人憋闷的|The claustrophobic flat had one window.
+roomy|adj.|宽敞的|The roomy kitchen fits a table.
+storey|n.|楼层|Their flat is on the fourth storey.
+balcony|n.|阳台|She grows herbs on the balcony.
+basement|n.|地下室|The basement floods after heavy rain.
+attic|n.|阁楼|Old photos were stored in the attic.
+plumbing|n.|管道系统|The plumbing needs a full repair.
+damp|adj.|潮湿的|Damp walls made the room smell.
+insulation|n.|隔热层|Better insulation cut the heating bill.
+renovation|n.|翻新|The renovation took three months.
+demolish|v.|拆除|They will demolish the empty warehouse.
+cityscape|n.|城市景观|Cranes changed the cityscape.
+pavement|n.|人行道|The pavement is too narrow for prams.
+pedestrian|n.|行人|A pedestrian was waiting at the lights.
+facility|n.|设施|The sports facility is open to residents.
+playground|n.|游乐场|The playground is busy after school.
+alley|n.|小巷|The alley leads to the market.
+courtyard|n.|庭院|Children play in the courtyard.
+tower block|phr.|塔楼|The tower block needs new lifts.
+household|n.|家庭户|Each household sorts its own rubbish.
+overpopulated|adj.|人口过多的|The overpopulated district lacks schools.
+density|n.|密度|Housing density is highest near the station.
+inhabitant|n.|居民|The town has about 20,000 inhabitants.
+commuter|n.|通勤者|Commuters fill the train before eight.
+sewage|n.|污水|Sewage leaked into the river.
+pothole|n.|路面坑洼|A pothole filled with rain near the corner.
+vandalism|n.|故意破坏|Vandalism closed the youth centre.
+graffiti|n.|涂鸦|Graffiti covered the station wall.
+kerb|n.|路缘|The car stopped at the kerb.
+roundabout|n.|环岛|Take the second exit on the roundabout.
+junction|n.|路口|The junction is dangerous at night.
+bypass|n.|绕行路|The bypass keeps lorries out of the centre.
+#交通出行
+delay|n.|延误|The delay lasted forty minutes.
+cancellation|n.|取消|The cancellation left passengers on the platform.
+fare|n.|票价|The fare is cheaper before seven.
+toll|n.|过路费|Drivers pay a toll on that bridge.
+lane|n.|车道|The left lane is for buses only.
+motorway|n.|高速公路|The motorway was closed after the storm.
+overtake|v.|超车|Do not overtake on this bend.
+brake|n.|刹车|He hit the brake too late.
+accelerate|v.|加速|The bus will accelerate after the stop.
+collision|n.|碰撞|The collision blocked two lanes.
+casualty|n.|伤亡者|Ambulances treated every casualty.
+cyclist|n.|骑行者|The cyclist wore a bright jacket.
+helmet|n.|头盔|A helmet is required on the building site.
+tailback|n.|车辆长龙|A tailback stretched back two miles.
+dependable|adj.|可靠的|The early train is usually dependable.
+frequency|n.|班次|The frequency drops after ten at night.
+carriage|n.|车厢|The front carriage was almost empty.
+carriageway|n.|车行道|Ice covered the carriageway.
+diversion|n.|绕行|A diversion sent traffic through the village.
+gridlock|n.|交通瘫痪|Gridlock trapped drivers for an hour.
+bottleneck|n.|瓶颈|The bridge is a bottleneck every Friday.
+carpool|v.|拼车|Neighbours carpool to save money.
+shuttle|n.|班车|A shuttle runs between the hotel and the station.
+ferry|n.|渡轮|The ferry leaves once an hour.
+harbour|n.|港口|Fishing boats returned to the harbour.
+cargo|n.|货物|The ship carries cargo, not passengers.
+freight|n.|货运|Freight trains pass through at night.
+logistics|n.|物流|Logistics delays held up the delivery.
+warehouse|n.|仓库|The warehouse is full before the holiday.
+courier|n.|快递员|The courier left the parcel next door.
+parcel|n.|包裹|The parcel arrived a day late.
+aviation|n.|航空|Aviation is still recovering.
+runway|n.|跑道|The runway was closed by fog.
+turbulence|n.|气流|Turbulence woke most of the passengers.
+boarding|n.|登机|Boarding starts forty minutes before departure.
+customs|n.|海关|Customs checked the large suitcase.
+luggage|n.|行李|Her luggage was too heavy.
+cabin|n.|机舱|The cabin lights were dimmed.
+aisle|n.|过道|I prefer an aisle seat.
+departure|n.|出发|The departure was moved to gate twelve.
+#环境与资源
+fly-tipping|n.|非法倾倒|Fly-tipping spoiled the lane.
+incinerator|n.|焚化炉|The incinerator burns household waste.
+wastewater|n.|废水|Wastewater is treated before it reaches the river.
+runoff|n.|径流|Farm runoff carried chemicals downstream.
+exhaust|n.|尾气|Car exhaust hangs in the cold air.
+fumes|n.|烟气|Paint fumes filled the small room.
+soot|n.|煤烟|Soot blackened the old chimney.
+haze|n.|霾|A brown haze hid the hills.
+acid rain|phr.|酸雨|Acid rain damaged the stone carvings.
+methane|n.|甲烷|Methane rises from rotting waste.
+carbon dioxide|phr.|二氧化碳|Trees absorb carbon dioxide.
+solar|adj.|太阳能的|Solar panels cover the school roof.
+turbine|n.|涡轮机|A turbine turns wind into electricity.
+dam|n.|水坝|The dam holds water for the dry months.
+reservoir|n.|水库|The reservoir is only half full.
+flood|n.|洪水|The flood reached the ground floor.
+wildfire|n.|野火|The wildfire spread through dry grass.
+logging|n.|伐木|Logging removed the old trees.
+timber|n.|木材|Timber is carried down the river.
+plantation|n.|种植园|The plantation replaced a mixed forest.
+fertiliser|n.|肥料|Too much fertiliser entered the stream.
+herbicide|n.|除草剂|Herbicide killed the plants along the ditch.
+compost|n.|堆肥|Food scraps go into the compost.
+single-use|adj.|一次性使用的|Single-use cups are hard to recycle.
+wrapper|n.|包装纸|The wrapper went in the bin.
+reuse|v.|再利用|Shops now reuse glass bottles.
+dump|v.|倾倒|Nobody should dump oil in the drain.
+spill|n.|泄漏|The spill spread along the coast.
+coral|n.|珊瑚|Warm water weakens the coral.
+reef|n.|礁|Fish shelter in the reef.
+overfishing|n.|过度捕捞|Overfishing emptied the bay.
+extinction|n.|灭绝|Hunting pushed the bird toward extinction.
+poach|v.|偷猎|Rangers try to stop people who poach.
+sanctuary|n.|保护区|The sanctuary protects nesting birds.
+wetland|n.|湿地|The wetland filters dirty water.
+mangrove|n.|红树林|Mangrove roots hold the shoreline.
+desertification|n.|荒漠化|Desertification is moving the fields back.
+topsoil|n.|表土|Wind blew the topsoil away.
+irrigate|v.|灌溉|Farmers irrigate the crops in July.
+scarcity|n.|短缺|Water scarcity shapes where people live.
+#健康医疗
+clinic|n.|诊所|The clinic opens at eight.
+ward|n.|病房|She spent three nights on the ward.
+surgeon|n.|外科医生|The surgeon explained the operation.
+surgery|n.|手术|The surgery took two hours.
+physician|n.|内科医生|The physician ordered a blood test.
+treatment|n.|治疗|Treatment started the same day.
+cure|n.|治愈|There is still no simple cure.
+relapse|n.|复发|A relapse sent him back to hospital.
+acute|adj.|急性的|Acute pain started without warning.
+infection|n.|感染|The infection spread to his chest.
+virus|n.|病毒|The virus passes easily in crowds.
+bacteria|n.|细菌|Some bacteria resist common drugs.
+antibiotic|n.|抗生素|The antibiotic cleared the infection.
+dose|n.|剂量|The dose is printed on the label.
+allergy|n.|过敏|A nut allergy can be dangerous.
+asthma|n.|哮喘|Cold air can trigger asthma.
+diabetes|n.|糖尿病|Diabetes runs in her family.
+cholesterol|n.|胆固醇|High cholesterol raises the risk of a stroke.
+stroke|n.|中风|A stroke can affect speech.
+tumour|n.|肿瘤|The tumour was found early.
+screening|n.|筛查|Screening can catch the disease sooner.
+inpatient|n.|住院病人|Inpatients stay overnight.
+outpatient|n.|门诊病人|Outpatients go home the same day.
+appointment|n.|预约|I have an appointment at two.
+understaffed|adj.|人手不足的|The ward is understaffed at night.
+caregiver|n.|照料者|The caregiver stays with him all day.
+pensioner|n.|领养老金者|The pensioner walks to the clinic.
+infant|n.|婴儿|The infant slept through the visit.
+quarantine|n.|隔离|Quarantine lasted ten days.
+stamina|n.|耐力|Daily walks built his stamina.
+overweight|adj.|超重的|He is overweight and wants a lighter diet.
+calorie|n.|卡路里|A long walk burns few calories.
+insomnia|n.|失眠|Insomnia left her tired at work.
+anxiety|n.|焦虑|Anxiety made it hard to sleep.
+counselling|n.|心理咨询|Counselling helped her after the accident.
+dependence|n.|依赖|Dependence on the pills grew.
+nicotine|n.|尼古丁|Nicotine makes quitting difficult.
+precaution|n.|预防措施|Washing hands is a simple precaution.
+arthritis|n.|关节炎|Arthritis makes the stairs painful.
+inoculation|n.|接种|Inoculation protects young children.
+#饮食营养
+ravenous|adj.|极饿的|She was ravenous after the long walk.
+serving|n.|一份|One serving is enough for lunch.
+cookbook|n.|食谱书|The cookbook is stained and useful.
+spice|n.|香料|The spice gives the soup its colour.
+herb|n.|香草|She added a fresh herb at the end.
+grill|v.|烧烤|We grill the fish, not fry it.
+steam|v.|蒸|Steam the vegetables to keep the taste.
+raw|adj.|生的|The fish is served raw.
+leftover|n.|剩菜|Leftover rice became the next lunch.
+preservative|n.|防腐剂|This bread has no preservative.
+additive|n.|添加剂|The label lists every additive.
+aroma|n.|香味|The aroma filled the kitchen.
+texture|n.|口感|The texture should be soft, not dry.
+bland|adj.|淡而无味的|The soup tasted bland.
+savoury|adj.|咸香的|I prefer a savoury breakfast.
+staple|n.|主食|Rice is the staple in this region.
+grain|n.|谷物|Whole grain bread keeps you full.
+protein|n.|蛋白质|Eggs are a cheap source of protein.
+carbohydrate|n.|碳水化合物|Athletes need carbohydrate before a race.
+nutrient|n.|营养素|The soup is low in every nutrient.
+fibre|n.|膳食纤维|Beans are high in fibre.
+vegetarian|n.|素食者|The vegetarian ordered the lentil stew.
+vegan|n.|纯素食者|A vegan avoids all animal products.
+intolerance|n.|不耐受|Lactose intolerance rules out milk.
+gluten|n.|麸质|This bread is made without gluten.
+dairy|n.|乳制品|Dairy is kept at the back of the shop.
+expiry|n.|到期|Check the expiry date before you buy.
+street food|phr.|街头小吃|Street food is cheap and fast.
+hospitality|n.|招待；酒店业|Warm hospitality made the meal special.
+reservation|n.|预订|The reservation is under my name.
+chew|v.|咀嚼|Chew slowly if the meat is tough.
+digest|v.|消化|Some people digest milk poorly.
+fasting|n.|禁食|Fasting is common before the test.
+overeat|v.|吃得过多|People overeat when the portions are huge.
+craving|n.|强烈欲望|A craving for sugar hits in the afternoon.
+snack|n.|零食|A piece of fruit is a better snack.
+beverage|n.|饮料|Water is the only beverage on the table.
+caffeine|n.|咖啡因|Caffeine late at night disturbs sleep.
+dehydration|n.|脱水|Dehydration causes a headache.
+wholesome|adj.|有益健康的|The meal was simple and wholesome.
+#数字科技
+gadget|n.|小装置|The gadget counts your steps.
+appliance|n.|家用电器|The oldest appliance is the fridge.
+software|n.|软件|The software updates itself.
+hardware|n.|硬件|The hardware is fine; the program crashed.
+patch|n.|补丁|The patch closed a security hole.
+malfunction|n.|故障|A malfunction shut the screen.
+duplicate|n.|副本|Keep a duplicate on another drive.
+hacker|n.|黑客|A hacker stole the password list.
+phishing|n.|网络钓鱼|The phishing email looked official.
+malware|n.|恶意软件|Malware locked every file.
+firewall|n.|防火墙|The firewall blocked the strange site.
+leak|v.|泄露|The company did not leak the addresses.
+database|n.|数据库|The database stores every booking.
+server|n.|服务器|The server went down at noon.
+download|v.|下载|Download the form before Friday.
+upload|v.|上传|Upload the photo, then submit.
+stream|v.|在线播放|They stream the lecture live.
+lag|n.|延迟|Lag made the call hard to follow.
+interface|n.|界面|The interface is clear for new users.
+intuitive|adj.|直观的|The buttons are intuitive.
+notification|n.|通知|A notification popped up during class.
+spam|n.|垃圾信息|Spam filled the inbox.
+robot|n.|机器人|The robot sorts parcels by size.
+sensor|n.|传感器|A sensor turns the light on.
+drone|n.|无人机|A drone filmed the coastline.
+satellite|n.|卫星|The satellite sends weather images.
+orbit|n.|轨道|The satellite stays in a low orbit.
+prototype|n.|原型|The prototype still overheats.
+patent|n.|专利|They filed a patent for the design.
+copyright|n.|版权|Copyright protects the recording.
+piracy|n.|盗版|Piracy cuts the artist's income.
+subscription|n.|订阅|The subscription renews every month.
+platform|n.|平台|The platform hosts short videos.
+programmer|n.|程序员|A programmer fixed the bug overnight.
+debug|v.|调试|We need a day to debug the app.
+hotspot|n.|热点|The hotspot works on the train.
+charger|n.|充电器|The charger was left at home.
+broadband|n.|宽带|Rural broadband is still slow.
+coverage|n.|覆盖范围|Signal coverage fails in the valley.
+outage|n.|中断|The outage lasted two hours.
+#新闻媒体
+byline|n.|署名行|The byline names the reporter.
+correspondent|n.|驻地记者|The correspondent reported from the border.
+reporter|n.|采访记者|A reporter waited outside the court.
+column|n.|专栏|Her column runs every Sunday.
+article|n.|文章|The article explains the new rule.
+tabloid|n.|小报|The tabloid printed the rumour.
+broadsheet|n.|大报|The broadsheet gave the story one paragraph.
+readership|n.|读者群|The readership is mostly under thirty.
+audience|n.|观众；听众|The audience stayed silent.
+footage|n.|影像资料|The footage shows the moment clearly.
+biopic|n.|传记片|The biopic leaves out the later years.
+episode|n.|一集|The last episode explains the ending.
+script|n.|剧本|The actor forgot a line in the script.
+public figure|phr.|公众人物|The public figure avoided the cameras.
+rumour|n.|谣言|The rumour spread before anyone checked it.
+hoax|n.|骗局|The photo was a hoax.
+anonymous|adj.|匿名的|An anonymous caller gave the tip.
+whistleblower|n.|举报人|The whistleblower kept the emails.
+press|n.|新闻界|The press asked for a clear statement.
+spokesperson|n.|发言人|A spokesperson read a short note.
+statement|n.|声明|The statement came out at midnight.
+caption|n.|说明文字|The caption gives the date and place.
+satire|n.|讽刺作品|The satire mocks campaign promises.
+trailer|n.|预告片|The trailer revealed too much.
+jingle|n.|广告短歌|The jingle is hard to forget.
+motto|n.|格言|The school motto is on the gate.
+logo|n.|标志|The logo sits in the corner.
+billboard|n.|广告牌|A billboard hid the old building.
+leaflet|n.|传单|Volunteers handed out a leaflet.
+poster|n.|海报|The poster lists the concert times.
+influencer|n.|网红|The influencer was paid to mention the drink.
+clickbait|n.|标题党|Clickbait promises more than the story gives.
+viral|adj.|疯传的|The clip went viral in a day.
+hashtag|n.|话题标签|The hashtag filled the feed.
+feed|n.|信息流|The feed was full of adverts.
+troll|n.|恶意挑衅者|A troll posted insults under the article.
+editor|n.|编辑|The editor cut the last paragraph.
+viewer|n.|观众|Viewers complained about the loud ads.
+televise|v.|电视播出|They televise the final.
+parody|n.|戏仿|The parody copied the famous advert.
+#社会与人口
+citizen|n.|公民|Every citizen can vote at eighteen.
+citizenship|n.|公民身份|Citizenship brought the right to work.
+civic|adj.|公民的|Civic duty includes serving on a jury.
+philanthropist|n.|慈善家|The philanthropist funded the clinic.
+charity|n.|慈善机构|The charity runs a night shelter.
+donation|n.|捐赠|A small donation keeps the shelter open.
+donor|n.|捐赠者|The donor asked to stay unnamed.
+shelter|n.|庇护所|The shelter is full in winter.
+affluent|adj.|富裕的|Affluent areas have more parks.
+deprived|adj.|贫困的|The deprived district has few doctors.
+disadvantaged|adj.|处于不利地位的|Disadvantaged pupils get extra tutoring.
+privilege|n.|特权|Education should not depend on privilege.
+mobility|n.|社会流动|Education can improve social mobility.
+stereotype|n.|刻板印象|The stereotype about the job is unfair.
+prejudice|n.|偏见|Prejudice still affects hiring.
+racism|n.|种族主义|Racism has no place in the classroom.
+sexism|n.|性别歧视|Sexism kept her from the promotion.
+ageism|n.|年龄歧视|Ageism makes older workers invisible.
+segregation|n.|隔离|Segregation split the city by income.
+multicultural|adj.|多元文化的|The multicultural school celebrates many festivals.
+tolerance|n.|宽容|Tolerance starts with listening.
+solidarity|n.|团结|Workers showed solidarity during the strike.
+protest|n.|抗议|The protest stayed peaceful.
+petition|n.|请愿书|The petition gathered ten thousand names.
+activist|n.|活动人士|The activist spoke at the town hall.
+boycott|n.|抵制|A boycott cut the company's sales.
+riot|n.|骚乱|The riot damaged a row of shops.
+unrest|n.|动荡|Unrest grew after the fare rise.
+reform|n.|改革|The reform shortened waiting times.
+claimant|n.|申领人|Each claimant must show proof of income.
+ageing|adj.|老龄化的|An ageing population needs more carers.
+fertility|n.|生育率|Fertility has fallen for twenty years.
+refugee|n.|难民|The refugee waited months for a decision.
+asylum|n.|庇护|He applied for asylum at the border.
+visa|n.|签证|The visa allows a six-month stay.
+deport|v.|驱逐出境|The court decided not to deport her.
+census|n.|人口普查|The census counts every household.
+divorce|n.|离婚|Divorce is more common than it was.
+solitude|n.|独处|Solitude can be a choice.
+alienation|n.|疏离感|Alienation grows when nobody knows the neighbours.

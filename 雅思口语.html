@@ -1,0 +1,1387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>口语练习</title>
+<style>
+  :root {
+    --bg: #efe6d6;
+    --card: #fffdf8;
+    --ink: #1c1915;
+    --muted: #7a7166;
+    --line: #e4d8c4;
+    --accent: #1f4e79;
+    --soft: #e7eef5;
+    --ok: #1b7f4a;
+    --okbg: #e5f5ec;
+    --shadow: 0 12px 32px rgba(72, 48, 18, 0.07);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    background:
+      radial-gradient(900px 420px at 0% -10%, #f8f3ea 0%, transparent 55%),
+      var(--bg);
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 22px 72px; }
+  .topnav { display: flex; gap: 8px; margin: 0 0 18px; }
+  .topnav a {
+    text-decoration: none; color: var(--ink); border: 1px solid var(--line);
+    border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 650;
+  }
+  .topnav a.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
+  .split button {
+    border: 1px solid var(--line); background: #fff; color: var(--ink);
+    border-radius: 12px; padding: 12px; font-size: 16px; cursor: pointer;
+  }
+  .split button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  h1 { font-size: 30px; font-weight: 700; margin: 0; letter-spacing: -0.03em; }
+  .sub { margin: 8px 0 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 248px;
+    gap: 20px;
+    margin-top: 22px;
+    align-items: start;
+  }
+  .side { position: sticky; top: 16px; }
+  .side-card, .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+  }
+  .side-card { padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+  .kicker { margin: 4px 2px 0; color: var(--muted); font-size: 12px; }
+  button, textarea { font-family: inherit; }
+  .side-card button, .actions button {
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    border-radius: 10px;
+    padding: 9px 12px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  .side-card button { width: 100%; text-align: left; }
+  .side-card button.on, .actions .primary { background: var(--accent); color: #fff; }
+  .side-card button:hover { background: #f4eee4; }
+  .side-card button.on:hover { background: var(--accent); }
+  .note { margin: 8px 2px 0; padding-top: 10px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; line-height: 1.6; }
+  .note.bad { color: #a33b32; }
+  .note.ok { color: var(--ok); }
+  .timer {
+    margin: 0 2px 2px;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+  }
+  .timer.live { color: var(--ok); }
+  .card { padding: 26px 28px 22px; min-height: 460px; }
+  .phone-stage {
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+  }
+  .phone {
+    width: 76px;
+    height: 76px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--ok);
+    color: #fff;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    box-shadow: 0 10px 24px rgba(27, 127, 74, 0.28);
+  }
+  .phone.live {
+    background: #a33b32;
+    box-shadow: 0 10px 24px rgba(163, 59, 50, 0.28);
+    animation: pulse 1.6s ease-out infinite;
+  }
+  .phone svg { width: 30px; height: 30px; }
+  .phone.live svg { transform: rotate(135deg); }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(163, 59, 50, 0.35); }
+    100% { box-shadow: 0 0 0 16px rgba(163, 59, 50, 0); }
+  }
+  .phone-label { margin: 0; font-size: 14px; color: var(--muted); }
+  .captions { margin-top: 22px; min-height: 120px; }
+  .tog { display: flex; gap: 8px; margin-bottom: 12px; }
+  .tog button {
+    border: 1px solid var(--line);
+    background: #fff;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 13px;
+    cursor: pointer;
+    color: var(--muted);
+  }
+  .tog button.on { background: var(--soft); color: var(--accent); border-color: #c5d6e8; }
+  .turn { margin: 0 0 12px; }
+  .line-zh { margin: 0; font-size: 18px; line-height: 1.65; }
+  .line-en { margin: 4px 0 0; font-family: Georgia, "Times New Roman", serif; font-size: 16px; line-height: 1.5; color: #4d463d; }
+  .you { margin: 0 0 10px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+  .you-box { margin: 0 0 10px; }
+  .you-box .you-lab { display: block; margin-bottom: 4px; color: var(--muted); font-size: 13px; }
+  .you-box textarea {
+    width: 100%;
+    min-height: 64px;
+    resize: vertical;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font: inherit;
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--ink);
+    background: #fff;
+  }
+  .exam {
+    margin: 10px 0 0;
+    padding: 8px 8px 8px 14px;
+    border-left: 3px solid #d9c4a4;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    line-height: 1.5;
+    white-space: pre-wrap;
+  }
+  textarea {
+    width: 100%;
+    min-height: 110px;
+    margin-top: 14px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid #eadfce;
+    background: #fff;
+    font-size: 16px;
+    line-height: 1.6;
+    resize: vertical;
+  }
+  textarea:focus { outline: none; border-color: #8eafd0; box-shadow: 0 0 0 4px rgba(31, 78, 121, 0.12); }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .actions button { border: 1px solid var(--line); background: #fff; touch-action: manipulation; }
+  .actions .primary { border-color: var(--accent); }
+  .actions .mic { min-height: 48px; padding: 12px 18px; font-size: 16px; }
+  .actions .mic.live { background: #a33b32; color: #fff; border-color: #a33b32; }
+  .hint { color: var(--muted); font-size: 15px; line-height: 1.7; }
+  .qitem {
+    padding: 14px; margin-top: 12px; border: 1px solid var(--line);
+    border-radius: 14px; background: #fffdf8;
+  }
+  .qitem:first-of-type { margin-top: 8px; }
+  .q-label { color: var(--accent); font-size: 13px; font-weight: 700; margin: 0 0 6px; }
+  .block-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+  .block-head b { margin: 0; }
+  .block .ghost, .sent, .drill-go {
+    border: 1px solid var(--line); background: #fff; color: var(--ink);
+    border-radius: 999px; padding: 4px 10px; cursor: pointer; font-size: 12px;
+  }
+  .sents { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+  .sent { text-align: left; border-radius: 10px; padding: 8px 10px; font-size: 14px; line-height: 1.45; white-space: normal; }
+  .drill-go { margin-top: 10px; background: var(--accent); color: #fff; border-color: var(--accent); padding: 8px 14px; font-size: 14px; }
+  .qhead {
+    width: 100%;
+    text-align: left;
+    border: 0;
+    background: transparent;
+    padding: 4px 0;
+    cursor: pointer;
+    font-size: 14px;
+    color: var(--ink);
+  }
+  .qhead span { color: var(--muted); margin-right: 8px; }
+  .mine { margin: 8px 0 0; color: var(--muted); font-size: 14px; line-height: 1.6; white-space: pre-wrap; }
+  .scores { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .score { background: #e7eef5; border-radius: 12px; padding: 8px 12px; min-width: 76px; }
+  .score.total { background: var(--accent); color: #fff; }
+  .score b { display: block; font-size: 12px; font-weight: 650; opacity: 0.75; }
+  .score strong { font-size: 22px; line-height: 1.2; }
+  .score-note { margin: 8px 0 0; color: var(--muted); font-size: 12px; }
+  .overall-box {
+    margin: 8px 0 14px; padding: 12px 14px; border-radius: 14px;
+    background: #e7eef5; border: 1px solid #d5e2ef;
+  }
+  .overall-box .scores { margin-top: 0; }
+  .blocks { display: grid; gap: 8px; margin-top: 12px; }
+  .block { background: #f8f3ea; border-radius: 12px; padding: 10px 12px; }
+  .block b { display: block; font-size: 12px; color: var(--muted); font-weight: 650; margin-bottom: 4px; }
+  .block p { margin: 0; font-size: 15px; line-height: 1.65; white-space: pre-wrap; }
+  .block .en { font-family: Georgia, "Times New Roman", serif; font-size: 16px; }
+  @media (max-width: 860px) {
+    h1 { font-size: 24px; }
+    .layout { grid-template-columns: 1fr; }
+    .side { position: static; }
+    .card { min-height: 0; padding: 20px 16px; }
+    .exam { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="topnav">
+    <a href="雅思拼写本.html">记单词</a>
+    <a href="雅思句子.html">一百句</a>
+    <a href="雅思阅读.html">阅读</a>
+    <a class="on" href="雅思口语.html">口语</a>
+  </nav>
+  <header>
+    <h1>口语练习</h1>
+    <p class="sub">完整一套：Part 1、Part 2、Part 3 全部说完才打分。分数、口语问题和标准答案会进「口语打分」，方便精读精炼。</p>
+  </header>
+  <div class="split">
+    <button type="button" id="modeCall" class="on">通话</button>
+    <button type="button" id="modeType">口语打分</button>
+  </div>
+  <div class="layout">
+    <main>
+      <section class="card" id="card"></section>
+    </main>
+    <aside class="side">
+      <div class="side-card">
+        <div class="kicker">题型</div>
+        <button type="button" data-part="random" class="on">完整</button>
+        <button type="button" data-part="Part 1">Part 1</button>
+        <button type="button" data-part="Part 2">Part 2</button>
+        <button type="button" data-part="Part 3">Part 3</button>
+        <div class="kicker">这一轮</div>
+        <button type="button" id="fresh">换一题</button>
+        <div class="kicker">这通时长</div>
+        <div class="timer" id="timer">00:00</div>
+        <div class="note" id="status">正在看后台……</div>
+      </div>
+    </aside>
+  </div>
+</div>
+<script>
+// 2026年9–12月雅思口语高频话题（考生回忆整理，供练习）
+window.SPEAK_BANK = {
+  updated: "2026-11",
+  part1: [
+    "work or study",
+    "hometown",
+    "home / accommodation",
+    "the area you live in",
+    "the city you live in",
+    "change",
+    "shoes",
+    "watches",
+    "clothes and fashion",
+    "morning routines",
+    "daily routine",
+    "weekends",
+    "tiredness",
+    "feeling bored",
+    "being polite",
+    "punctuality",
+    "tidiness",
+    "names",
+    "memory",
+    "dreams",
+    "friends",
+    "relatives",
+    "neighbours",
+    "teachers",
+    "schools",
+    "reading",
+    "writing and handwriting",
+    "emails",
+    "text messages",
+    "social media",
+    "websites",
+    "computers and tablets",
+    "technology",
+    "taking photos",
+    "advertisements",
+    "shopping",
+    "street markets",
+    "money",
+    "borrowing and lending",
+    "collecting things",
+    "your favourite item at home",
+    "fix",
+    "colours",
+    "flowers",
+    "growing vegetables",
+    "fruit and vegetables",
+    "housework and cooking",
+    "movies and films",
+    "singing",
+    "doing sports",
+    "public gardens and parks",
+    "old buildings",
+    "cars",
+    "car trips",
+    "travelling",
+    "getting lost",
+    "lost and found",
+    "holidays",
+    "festivals",
+    "birthdays",
+    "old people",
+    "childhood activities",
+    "plans and schedules",
+    "fix messages",
+    "machines",
+    "fixing things",
+    "science",
+    "outer space and stars",
+    "window view",
+    "rubbish and recycling",
+    "weather",
+    "news",
+    "walking or driving"
+  ],
+  part2: [
+    "Describe a person you only met once recently and want to know more about",
+    "Describe a person you know who likes growing plants at home or in the garden",
+    "Describe a person who likes to make things by hand",
+    "Describe someone older than you that you admire",
+    "Describe a happy person you know",
+    "Describe a person you know who really likes taking photos",
+    "Describe a person interested in history",
+    "Describe a person who has chosen a career in the medical field",
+    "Describe a person who is good at learning and speaking new languages",
+    "Describe a successful businessperson you know",
+    "Describe a friend from your childhood",
+    "Describe a person who faced difficulties but succeeded",
+    "Describe a person who helped you solve a problem",
+    "Describe a traditional celebration in your country that you enjoy",
+    "Describe a plan that you had to change recently",
+    "Describe a time when you changed an important decision",
+    "Describe a time when you worked in a group",
+    "Describe an activity that you usually do that wastes your time",
+    "Describe a piece of local news that people are interested in",
+    "Describe a city that you have been to and would like to visit again",
+    "Describe a place you enjoy visiting in your free time",
+    "Describe a place you have travelled to that you would recommend to others",
+    "Describe a home you like to visit but would not want to live in",
+    "Describe a tall building in your town that you like or dislike",
+    "Describe an important river, lake or area of water in your country",
+    "Describe a time when you got up early",
+    "Describe a special day out that did not cost much money",
+    "Describe a time when you organised a happy event successfully",
+    "Describe an occasion when you got stuck in a traffic jam",
+    "Describe a memorable journey you took",
+    "Describe a live sports event you watched and liked",
+    "Describe a time when you saw something interesting in the sky",
+    "Describe a gift you want to buy for a friend",
+    "Describe a special cake you received from others",
+    "Describe a piece of clothing you wore for a special occasion",
+    "Describe food that people eat on special occasions in your country",
+    "Describe an advertisement that introduced a product you bought",
+    "Describe an interesting video you watched",
+    "Describe a story or book that featured animals",
+    "Describe an important message you received",
+    "Describe a review you read about a product or service",
+    "Describe a time when you lost or forgot something important",
+    "Describe a time you made a mistake and learned from it",
+    "Describe a difficult task you completed at work or study",
+    "Describe a challenging technological problem you faced",
+    "Describe something you did to learn another language",
+    "Describe a long-term goal you would like to achieve",
+    "Describe an important decision you have made in your life",
+    "Describe a time when you changed your opinion",
+    "Describe a new law you would like to introduce",
+    "Describe a law about environmental protection",
+    "Describe a boring place you have been to",
+    "Describe a place where you go to relax",
+    "Describe a tradition in your country"
+  ]
+};
+
+</script>
+<script>
+const BANK = window.SPEAK_BANK || { part1: ["work or study", "hometown"], part2: ["Describe a place where you go to relax"], updated: "" };
+const PHONE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2h3.2l1.4 3.6-2.1 1.2a12.2 12.2 0 0 0 5.7 5.7l1.2-2.1L20.1 12V15.2A2.8 2.8 0 0 1 17.4 18 15.4 15.4 0 0 1 4 4.6 2.8 2.8 0 0 1 7 2z"/></svg>';
+let part = "random";
+let history = [];
+let rounds = [];
+let openId = 0;
+let seq = 1;
+let busy = false;
+let callMode = true;
+let inCall = false;
+let callEpoch = 0;
+let callReview = null;
+let callReviews = [];
+let questionNo = 1;
+let callScoring = false;
+let silenceTimer = null;
+let heardMark = "";
+let callStarted = 0;
+let callStopped = 0;
+let timerId = null;
+let speakGen = 0;
+let listening = false;
+let wantListen = false;
+let rec = null;
+let heard = "";
+let heardFinal = "";
+let asrLang = "en-US";
+let hearAudio = false;
+let micStream = null;
+let mediaRec = null;
+let mediaParts = [];
+let showZh = true;
+let showEn = true;
+let wantDrill = false;
+let seenParts = new Set();
+let examEnded = false;
+let hangupWarn = false;
+let examPart = 0;
+
+function esc(s) {
+  return String(s).replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+}
+function pick(list) {
+  const rows = list && list.length ? list : ["work or study"];
+  return rows[Math.floor(Math.random() * rows.length)];
+}
+function topic() {
+  const p1 = pick(BANK.part1);
+  const p2 = pick(BANK.part2);
+  if (part === "Part 1") return "Part 1: " + p1;
+  if (part === "Part 2") return "Part 2 cue card: " + p2;
+  if (part === "Part 3") return "Part 3 discussion linked to: " + p2;
+  return "Part 1: " + p1 + " | Part 2 cue card: " + p2;
+}
+function partName() {
+  return part === "random" ? "完整" : part;
+}
+function partLabelOf(n) {
+  const num = Number(n);
+  if (num === 1 || num === 2 || num === 3) return "Part " + num;
+  return "";
+}
+function detectPart(text, given) {
+  const raw = String(given || "").toLowerCase().trim();
+  const said = String(text || "").toLowerCase();
+  if (raw === "1" || raw === "2" || raw === "3") return Number(raw);
+  if (/part\s*3/.test(raw)) return 3;
+  if (/part\s*2/.test(raw)) return 2;
+  if (/part\s*1/.test(raw)) return 1;
+  if (/part 3/.test(said)) return 3;
+  if (/part 2|you should say|cue card|one minute to prepare|1 minute to prepare/.test(said)) return 2;
+  if (/part 1/.test(said)) return 1;
+  return 0;
+}
+function englishVoice() {
+  const voices = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+  return voices.find(v => /en-GB/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang)) || null;
+}
+function speak(text) {
+  const gen = ++speakGen;
+  return new Promise((resolve) => {
+    const synth = window.speechSynthesis;
+    if (!synth || !text) { resolve(); return; }
+    let settled = false;
+    let tries = 0;
+    const finish = () => {
+      if (settled || gen !== speakGen) return;
+      settled = true;
+      clearInterval(keep);
+      resolve();
+    };
+    const utter = () => {
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = "en-GB";
+      u.rate = 0.95;
+      const voice = englishVoice();
+      if (voice) u.voice = voice;
+      const started = Date.now();
+      tries += 1;
+      u.onend = () => {
+        if (Date.now() - started < 350 && tries < 2 && gen === speakGen) {
+          setTimeout(() => { if (gen === speakGen) utter(); }, 180);
+          return;
+        }
+        finish();
+      };
+      u.onerror = finish;
+      synth.speak(u);
+      try { synth.resume(); } catch (e) {}
+    };
+    const keep = setInterval(() => {
+      if (gen !== speakGen || !synth.speaking) return;
+      synth.pause();
+      synth.resume();
+    }, 8000);
+    synth.cancel();
+    setTimeout(() => { if (gen === speakGen) utter(); }, 120);
+  });
+}
+function wantsNext(text) {
+  const s = String(text || "").toLowerCase().replace(/[^a-z\s]/g, " ").replace(/\s+/g, " ").trim();
+  return s.includes("next question") || s === "next" || s === "another question" || s === "next one";
+}
+function setStatus(text, kind) {
+  const el = document.getElementById("status");
+  el.className = "note" + (kind ? " " + kind : "");
+  el.textContent = text;
+}
+function captions() {
+  return history.slice(-6).map(item => {
+    if (item.role === "student") return `<p class="you">你：${esc(item.content)}</p>`;
+    const tag = partLabelOf(item.part);
+    let html = '<div class="turn">';
+    if (tag) html += `<p class="q-label">${esc(tag)}</p>`;
+    if (showZh) html += `<p class="line-zh">${esc(item.zh || "（这句还没有中文）")}</p>`;
+    if (showEn) html += `<p class="line-en">${esc(item.content)}</p>`;
+    html += "</div>";
+    return (showZh || showEn || tag) ? html : "";
+  }).join("");
+}
+function scoreStrip(review, note) {
+  if (!review) return "";
+  const cells = [
+    ["总分", review.overall, " total"],
+    ["流利与连贯", review.fluency, ""],
+    ["词汇", review.lexical, ""],
+    ["语法", review.grammar_score, ""],
+  ];
+  if (review.pronunciation) cells.push(["发音", review.pronunciation, ""]);
+  const boxes = cells.map(([name, value, cls]) =>
+    `<div class="score${cls}"><b>${name}</b><strong>${esc(value || "—")}</strong></div>`
+  ).join("");
+  const tip = note === false ? "" : `<p class="score-note">${esc(note || (review.pronunciation ? "按雅思口语四项打分，这一题听的是录音。" : "按雅思口语三项打分。"))}</p>`;
+  return `<div class="scores">${boxes}</div>${tip}`;
+}
+function reviewProblem(review) {
+  if (!review) return "";
+  if (review.problem || review.speaking) return review.problem || review.speaking;
+  const lines = Array.isArray(review.lines) ? review.lines : [];
+  return lines.map(line => line.problem || "").filter(Boolean).slice(0, 3).join("；");
+}
+function reviewAnswer(review) {
+  if (!review) return "";
+  return review.answer || review.upgrade || review.polish || "";
+}
+function reviewCard(item) {
+  const review = item.review || {};
+  const mine = (item.answers || []).join(" ").trim() || item.answer || "";
+  const model = reviewAnswer(review);
+  const tag = item.partLabel || partLabelOf(item.part);
+  return `<article class="qitem">
+    <p class="q-label">${tag ? esc(tag) + " · " : ""}第 ${item.q} 题</p>
+    <div class="exam">${esc(item.question)}</div>
+    ${scoreStrip(review, false)}
+    <div class="blocks">
+      <div class="block"><b>你的回答</b><p class="en">${esc(mine || "这一题没有记下你的回答")}</p></div>
+      <div class="block"><b>口语问题</b><p>${esc(reviewProblem(review) || "这次没写出来")}</p></div>
+      <div class="block">
+        <div class="block-head">
+          <b>标准答案</b>
+          ${model ? `<button type="button" class="ghost" data-speak="${esc(model)}">朗读</button>` : ""}
+        </div>
+        <p class="en">${esc(model || "这次没写出来")}</p>
+      </div>
+    </div>
+  </article>`;
+}
+function markPart(text, given, done) {
+  const raw = String(given || "").toLowerCase();
+  const said = String(text || "").toLowerCase();
+  if (
+    done ||
+    raw === "end" ||
+    /end of the speaking test|that is the end|that's the end|end of the test|speaking test is over|that concludes/.test(said)
+  ) {
+    examEnded = true;
+  }
+  const n = detectPart(text, given);
+  if (n) {
+    seenParts.add(n);
+    examPart = n;
+  }
+  if (seenParts.has(1) && seenParts.has(2) && seenParts.has(3) && /thank you/.test(said)) examEnded = true;
+  return n;
+}
+function setReadyToScore() {
+  if (part !== "random") return true;
+  return examEnded || (seenParts.has(1) && seenParts.has(2) && seenParts.has(3));
+}
+function bindSpeakButtons(root) {
+  (root || document).querySelectorAll("[data-speak]").forEach(btn => {
+    btn.onclick = () => speak(decodeURIComponent(btn.dataset.speak || ""));
+  });
+  (root || document).querySelectorAll("[data-speak-all]").forEach(btn => {
+    btn.onclick = async () => {
+      const lines = (btn.dataset.speakAll || "").split("\n").filter(Boolean).map(decodeURIComponent);
+      for (const line of lines) await speak(line);
+    };
+  });
+}
+const DRILL_KEY = "ielts-speaking-drill-2026";
+function saveDrills() {
+  const rows = rounds.filter(r => r.fromCall).map(r => ({
+    question: r.question,
+    answer: r.answer,
+    review: r.review,
+    refined: r.refined || "",
+    partLabel: r.partLabel || "刚练的",
+  }));
+  try { localStorage.setItem(DRILL_KEY, JSON.stringify(rows)); } catch (e) {}
+}
+function loadDrills() {
+  try { return JSON.parse(localStorage.getItem(DRILL_KEY) || "[]"); }
+  catch (e) { return []; }
+}
+function pushCallToDrill() {
+  if (!callReviews.length) return 0;
+  const seen = new Set(rounds.filter(r => r.fromCall).map(r => r.question + "|" + r.answer));
+  const batch = [];
+  callReviews.forEach(item => {
+    const answer = (item.answers || []).join(" ").trim();
+    const key = item.question + "|" + answer;
+    if (!item.question || seen.has(key)) return;
+    seen.add(key);
+    batch.push({
+      id: seq++,
+      partLabel: item.partLabel || partLabelOf(item.part) || "刚练的",
+      question: item.question,
+      answer,
+      review: item.review,
+      fromCall: true,
+      refined: "",
+    });
+  });
+  if (!batch.length) return 0;
+  rounds = batch.concat(rounds);
+  openId = batch[0].id;
+  saveDrills();
+  return batch.length;
+}
+function drillBody(r) {
+  const review = r.review || {};
+  const model = reviewAnswer(review);
+  return `<div class="exam">${esc(r.question)}</div>
+    ${scoreStrip(review, false)}
+    <div class="blocks">
+      <div class="block"><b>你刚才的回答</b><p class="en">${esc(r.answer || "")}</p></div>
+      <div class="block"><b>口语问题</b><p>${esc(reviewProblem(review) || "这次没写出来")}</p></div>
+      <div class="block">
+        <div class="block-head">
+          <b>标准答案</b>
+          ${model ? `<button type="button" class="ghost" data-speak="${encodeURIComponent(model)}">朗读</button>` : ""}
+        </div>
+        <p class="en">${esc(model || "这次没写出来")}</p>
+      </div>
+    </div>`;
+}
+function averageReview(list) {
+  const rows = (list || []).map(item => item.review).filter(Boolean);
+  if (!rows.length) return null;
+  const pick = key => {
+    const nums = rows.map(r => parseFloat(r[key])).filter(n => !Number.isNaN(n));
+    if (!nums.length) return "";
+    const avg = nums.reduce((a, b) => a + b, 0) / nums.length;
+    const whole = Math.floor(avg);
+    const fraction = avg - whole;
+    const band = fraction < 0.25 ? whole : (fraction < 0.75 ? whole + 0.5 : whole + 1);
+    return band.toFixed(1);
+  };
+  return {
+    overall: pick("overall"),
+    fluency: pick("fluency"),
+    lexical: pick("lexical"),
+    grammar_score: pick("grammar_score"),
+  };
+}
+function render() {
+  const card = document.getElementById("card");
+  if (callMode) {
+    const live = inCall ? " live" : "";
+    const done = !inCall && !callScoring && callReviews.length > 0;
+    const label = inCall
+      ? (part === "random"
+        ? `一套题进行中：Part ${examPart || 1}。Part 1、2、3 都说完才打分。`
+        : "考试中。想的时候可以停，停大约四秒他才接下一问。点电话挂断并打分。")
+      : (callScoring ? "整套题已结束，正在打分……" : (done ? "分数在下面。再点电话重新开始一套。" : "点电话开始。完整模式会把 Part 1、2、3 全部练完再打分。"));
+    const overall = averageReview(callReviews);
+    const feedback = done || callReviews.length
+      ? `${overall ? `<div class="overall-box"><div class="kicker">整通总分</div>${scoreStrip(overall, `按这 ${callReviews.length} 题平均。每一题单独列在下面。`)}</div>` : ""}
+        ${callReviews.map(reviewCard).join("")}
+        ${done ? `<button type="button" class="drill-go" id="toDrill">去口语打分 · 精读精炼</button>` : ""}`
+      : "";
+    card.innerHTML = `<div class="phone-stage">
+        <button type="button" class="phone${live}" id="phone" aria-label="${inCall ? "挂断" : "开始通话"}">${PHONE}</button>
+        <p class="phone-label">${label}</p>
+      </div>
+      <div class="captions">
+        <div class="tog">
+          <button type="button" id="togZh" class="${showZh ? "on" : ""}">中文字幕</button>
+          <button type="button" id="togEn" class="${showEn ? "on" : ""}">英文字幕</button>
+        </div>
+        ${callScoring ? `<p class="hint">正在按题打分。每一题都会留下你的回答、口语问题和标准答案……</p>` : ""}
+        ${feedback}
+        ${done ? "" : `${captions()}${inCall
+          ? `<div class="you-box"><span class="you-lab">你：（听错了直接改字，停顿后再交）</span><textarea id="youEdit" rows="3" placeholder="正在听写……">${esc(heard)}</textarea></div>`
+          : `<p class="you" id="you">${heard ? "你：" + esc(heard) : ""}</p>`}`}
+      </div>`;
+    document.getElementById("phone").onclick = () => { if (inCall) hangup(); else startRound(); };
+    document.getElementById("togZh").onclick = () => { showZh = !showZh; render(); };
+    document.getElementById("togEn").onclick = () => { showEn = !showEn; render(); };
+    const toDrill = document.getElementById("toDrill");
+    if (toDrill) toDrill.onclick = () => openDrill();
+    const youEdit = document.getElementById("youEdit");
+    if (youEdit) {
+      youEdit.oninput = () => {
+        heard = youEdit.value;
+        heardFinal = youEdit.value.trim();
+        armSilence();
+      };
+    }
+    bindSpeakButtons(card);
+    return;
+  }
+  if (!rounds.length) {
+    card.innerHTML = `<p class="hint">先去「通话」练完整一套，挂断打分后题目会进这里，方便精读精炼。也可点右边「换一题」单练一题。</p>`;
+    return;
+  }
+  card.innerHTML = rounds.map((r, i) => {
+    const open = r.id === openId;
+    const title = esc(r.question.replace(/\s+/g, " ").slice(0, 42));
+    if (r.fromCall && open) {
+      const drills = rounds.filter(x => x.fromCall);
+      return `<article class="qitem"><p class="q-label">第 ${drills.indexOf(r) + 1} / ${drills.length} 题</p>${drillBody(r)}</article>`;
+    }
+    if (r.fromCall) {
+      return `<article class="qitem"><button type="button" class="qhead" data-open="${r.id}"><span>${esc(r.partLabel || "刚练的")}</span>${title}</button></article>`;
+    }
+    if (r.review) {
+      return reviewCard({ q: rounds.length - i, question: r.question, answers: [r.answer], review: r.review });
+    }
+    let body = "";
+    if (r.pending) {
+      body = `<div class="exam">${esc(r.question)}</div>
+        <p class="mine">你：${esc(r.answer)}</p><p class="hint">正在打分，并写口语问题和标准答案……</p>`;
+    } else if (open) {
+      body = `<div class="exam">${esc(r.question)}</div>
+        <textarea id="ans" placeholder="用英文回答。可以打字，也可以点「听我说」。">${esc(r.draft || "")}</textarea>
+        <div class="actions">
+          <button type="button" class="primary" id="send">发送</button>
+          <button type="button" class="mic${listening ? " live" : ""}" id="mic">${listening ? "我说完了" : "听我说"}</button>
+        </div>`;
+    } else if (r.answer) {
+      body = `<p class="mine">你：${esc(r.answer.slice(0, 80))}</p>`;
+    }
+    return `<article class="qitem">
+      <button type="button" class="qhead" data-open="${r.id}"><span>${esc(r.partLabel)}</span>${title}</button>
+      ${body}
+    </article>`;
+  }).join("");
+  card.querySelectorAll("[data-open]").forEach(btn => {
+    btn.onclick = () => {
+      const current = rounds.find(item => item.id === openId);
+      const box = document.getElementById("ans");
+      if (current && box && !current.review) current.draft = box.value;
+      openId = Number(btn.dataset.open);
+      render();
+    };
+  });
+  const send = document.getElementById("send");
+  const mic = document.getElementById("mic");
+  const ans = document.getElementById("ans");
+  if (send) send.onclick = () => submitQuiz();
+  if (mic) mic.onclick = () => toggleMic();
+  if (ans) {
+    const owner = rounds.find(r => r.id === openId);
+    if (owner && owner.fromCall) {
+      ans.addEventListener("input", () => {
+        owner.refined = ans.value;
+        saveDrills();
+      });
+    } else {
+      ans.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) submitQuiz();
+      });
+    }
+    ans.focus();
+  }
+  bindSpeakButtons(card);
+}
+function openDrill() {
+  const n = pushCallToDrill();
+  if (inCall) hangup();
+  stopMic();
+  callMode = false;
+  document.getElementById("modeType").className = "on";
+  document.getElementById("modeCall").className = "";
+  render();
+  setStatus(n ? `已放进口语打分 ${n} 题。可逐题精读标准答案并对照口语问题。` : "口语打分里已经有这几题了。", "ok");
+}
+async function ask(action, hist, style, audio) {
+  const slim = (hist || []).map(item => ({
+    role: item.role,
+    content: item.content,
+    zh: item.zh || "",
+    q: item.q,
+  }));
+  const resp = await fetch("/talk", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      action,
+      part,
+      topic: topic(),
+      history: slim,
+      style: style || (callMode ? "call" : "quiz"),
+      audio: audio || "",
+    }),
+  });
+  const data = await resp.json();
+  if (!resp.ok || data.error) throw new Error(data.error || "没有连上");
+  return data;
+}
+function clockText(ms) {
+  const total = Math.max(0, Math.floor(ms / 1000));
+  const m = Math.floor(total / 60);
+  const s = total % 60;
+  return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+}
+function paintTimer() {
+  const el = document.getElementById("timer");
+  if (!el) return;
+  const end = inCall ? Date.now() : (callStopped || callStarted);
+  el.textContent = callStarted ? clockText(end - callStarted) : "00:00";
+  el.className = "timer" + (inCall ? " live" : "");
+}
+function startTimer() {
+  callStarted = Date.now();
+  callStopped = 0;
+  clearInterval(timerId);
+  paintTimer();
+  timerId = setInterval(paintTimer, 250);
+}
+function stopTimer() {
+  if (callStarted && !callStopped) callStopped = Date.now();
+  clearInterval(timerId);
+  timerId = null;
+  paintTimer();
+}
+async function hangup() {
+  if (!inCall) return;
+  if (part === "random" && !setReadyToScore() && !hangupWarn) {
+    hangupWarn = true;
+    setStatus("一套题还没完。请把 Part 1、Part 2、Part 3 都说完。再点一次电话才会提前打分。", "bad");
+    return;
+  }
+  const pending = heard.trim();
+  const epoch = ++callEpoch;
+  speakGen += 1;
+  inCall = false;
+  stopTimer();
+  heard = "";
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  stopMic();
+  mediaRec = null;
+  if (micStream) micStream.getTracks().forEach(track => track.stop());
+  micStream = null;
+  if (pending && !wantsNext(pending)) history.push({ role: "student", content: pending, q: questionNo });
+  const said = history.some(item => item.role === "student");
+  if (!said) {
+    busy = false;
+    callScoring = false;
+    render();
+    setStatus("通话已挂断。再点电话就重新开始。", "ok");
+    return;
+  }
+  busy = true;
+  callScoring = true;
+  callReview = null;
+  callReviews = [];
+  render();
+  setStatus("正在给每一题打分……");
+  scoreCall(epoch);
+}
+function questionGroups() {
+  const groups = [];
+  let lastQ = "";
+  let lastPart = 0;
+  let current = null;
+  history.forEach(item => {
+    const text = (item.content || "").trim();
+    if (!text) return;
+    if (item.role === "examiner") {
+      lastQ = text;
+      lastPart = detectPart(text, item.part) || lastPart || examPart || 0;
+      current = null;
+      return;
+    }
+    if (!lastQ) return;
+    if (!current) {
+      current = {
+        q: groups.length + 1,
+        question: lastQ,
+        answers: [],
+        part: lastPart,
+        partLabel: partLabelOf(lastPart),
+      };
+      groups.push(current);
+    }
+    current.answers.push(text);
+    if (item.audio) current.audio = item.audio;
+  });
+  return groups;
+}
+async function scoreCall(epoch) {
+  const groups = questionGroups();
+  try {
+    setStatus(groups.length ? `正在给 ${groups.length} 题打分……` : "这通没有答完的题。");
+    const results = await Promise.all(groups.map(async (group) => {
+      const hist = [{ role: "examiner", content: group.question }];
+      group.answers.forEach(text => hist.push({ role: "student", content: text }));
+      const data = await ask("review", hist, "quiz");
+      return {
+        q: group.q,
+        question: group.question,
+        answers: group.answers,
+        part: group.part,
+        partLabel: group.partLabel || partLabelOf(group.part),
+        review: data.review || {},
+      };
+    }));
+    if (epoch !== callEpoch) return;
+    results.forEach(item => callReviews.push(item));
+    render();
+    callScoring = false;
+    busy = false;
+    const n = pushCallToDrill();
+    wantDrill = false;
+    if (n) {
+      openDrill();
+      const overall = averageReview(callReviews);
+      setStatus(
+        `整通总分 ${overall && overall.overall ? overall.overall : "—"}。已进口语打分，可精读精炼。`,
+        "ok"
+      );
+      return;
+    }
+    if (!callMode) return;
+    render();
+    setStatus(groups.length ? "打分好了，但口语打分没写进去。" : "这通没有答完的题。", groups.length ? "ok" : "bad");
+  } catch (e) {
+    if (epoch !== callEpoch) return;
+    callScoring = false;
+    busy = false;
+    if (!callMode) return;
+    render();
+    setStatus(e.message, "bad");
+  }
+}
+async function startRound(cont) {
+  if (busy && !callScoring) return;
+  const epoch = ++callEpoch;
+  callScoring = false;
+  callReview = null;
+  stopMic();
+  heard = "";
+  busy = true;
+  if (callMode) {
+    const continuing = !!cont && history.length;
+    if (!continuing) {
+      history = [];
+      questionNo = 1;
+      callReviews = [];
+      seenParts = new Set();
+      examEnded = false;
+      hangupWarn = false;
+      examPart = 1;
+      inCall = true;
+      startTimer();
+    } else {
+      questionNo += 1;
+    }
+    render();
+    setStatus(continuing ? "正在换题……" : "正在接通……");
+    try {
+      const data = await ask("start", continuing ? history : []);
+      if (epoch !== callEpoch) return;
+      const partNo = markPart(data.text, data.part, data.done);
+      history.push({ role: "examiner", content: data.text, zh: data.zh || "", q: questionNo, part: partNo || detectPart(data.text, data.part) });
+      render();
+      setStatus("考官在说……");
+      await speak(data.text);
+      if (epoch !== callEpoch) return;
+      if (examEnded) { hangup(); return; }
+      busy = false;
+      setStatus("轮到你了。想的时候可以停。", "ok");
+      beginListen();
+    } catch (e) {
+      if (epoch !== callEpoch) return;
+      inCall = false;
+      stopTimer();
+      busy = false;
+      render();
+      setStatus(e.message, "bad");
+    }
+    return;
+  }
+  render();
+  setStatus("正在出题……");
+  try {
+    const data = await ask("start", []);
+    const id = seq++;
+    rounds.unshift({
+      id,
+      partLabel: partName(),
+      question: (data.text || "").trim(),
+      answer: "",
+      review: null,
+    });
+    openId = id;
+    busy = false;
+    render();
+    setStatus("说完再点发送，下面会出这一题的分数和口语问题。", "ok");
+  } catch (e) {
+    busy = false;
+    setStatus(e.message, "bad");
+  }
+}
+async function reply() {
+  const text = heard.trim();
+  if ((!text && !hearAudio) || busy || !inCall) return;
+  if (text && wantsNext(text)) { heard = ""; startRound(true); return; }
+  const epoch = callEpoch;
+  stopMic();
+  const said = text;
+  if (!said) {
+    if (inCall) beginListen();
+    return;
+  }
+  heard = "";
+  busy = true;
+  history.push({ role: "student", content: said, q: questionNo });
+  render();
+  setStatus("考官在接……");
+  try {
+    const data = await ask("reply", history, "call");
+    if (epoch !== callEpoch) return;
+    const partNo = markPart(data.text, data.part, data.done);
+    history.push({ role: "examiner", content: data.text, zh: data.zh || "", q: questionNo, part: partNo || detectPart(data.text, data.part) });
+    render();
+    setStatus("考官在说……");
+    await speak(data.text);
+    if (epoch !== callEpoch) return;
+    if (examEnded) { hangup(); return; }
+    busy = false;
+    setStatus("轮到你了。想的时候可以停。", "ok");
+    beginListen();
+  } catch (e) {
+    if (epoch !== callEpoch) return;
+    history.pop();
+    busy = false;
+    setStatus(e.message, "bad");
+    if (inCall) beginListen();
+  }
+}
+async function submitQuiz() {
+  const round = rounds.find(r => r.id === openId);
+  const ans = document.getElementById("ans");
+  const text = ans ? ans.value.trim() : "";
+  if (!round || !text || busy) return;
+  stopMic();
+  busy = true;
+  round.answer = text;
+  round.pending = true;
+  round.draft = "";
+  render();
+  setStatus("正在给这一题打分，并写标准答案……");
+  try {
+    const data = await ask("review", [
+      { role: "examiner", content: round.question },
+      { role: "student", content: text },
+    ]);
+    round.review = data.review || {};
+    round.pending = false;
+    busy = false;
+    render();
+    setStatus("分数、口语问题和标准答案在这一题下面。换一题可以再来一道。", "ok");
+  } catch (e) {
+    busy = false;
+    round.pending = false;
+    round.answer = "";
+    round.draft = text;
+    render();
+    const box = document.getElementById("ans");
+    if (box) box.value = text;
+    setStatus(e.message, "bad");
+  }
+}
+function stopMic() {
+  wantListen = false;
+  listening = false;
+  clearTimeout(silenceTimer);
+  if (rec) {
+    rec.onend = null;
+    rec.onerror = null;
+    try { rec.stop(); } catch (e) {}
+  }
+}
+function bestAlt(result) {
+  let best = result[0];
+  for (let i = 1; i < result.length; i++) {
+    if ((result[i].confidence || 0) > (best.confidence || 0)) best = result[i];
+  }
+  return best;
+}
+function paintHeard() {
+  const box = document.getElementById("youEdit");
+  if (box) {
+    if (document.activeElement !== box) box.value = heard;
+    return;
+  }
+  const you = document.getElementById("you");
+  if (you) you.textContent = heard ? "你：" + heard : "";
+}
+function armSilence() {
+  const snap = (heardFinal || heard).trim();
+  if (!snap) return;
+  heardMark = snap;
+  clearTimeout(silenceTimer);
+  silenceTimer = setTimeout(() => {
+    const now = (heardFinal || heard).trim();
+    if (now !== heardMark || now.length < 2 || busy || !wantListen) return;
+    heard = now;
+    heardFinal = now;
+    if (wantsNext(heard)) startRound(true);
+    else reply();
+  }, 4500);
+}
+function startRecorder() {
+  if (!hearAudio || !navigator.mediaDevices || mediaRec) return;
+  navigator.mediaDevices.getUserMedia({ audio: true }).then(stream => {
+    if (!wantListen) {
+      stream.getTracks().forEach(track => track.stop());
+      return;
+    }
+    micStream = stream;
+    mediaParts = [];
+    const mime = window.MediaRecorder && MediaRecorder.isTypeSupported("audio/webm;codecs=opus")
+      ? "audio/webm;codecs=opus" : "";
+    mediaRec = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
+    mediaRec.ondataavailable = (e) => { if (e.data && e.data.size) mediaParts.push(e.data); };
+    mediaRec.start();
+  }).catch(() => {
+    hearAudio = false;
+    setStatus("麦克风录音没打开，这一轮仍按文字打分。", "bad");
+  });
+}
+function takeWav() {
+  return new Promise(resolve => {
+    const recNow = mediaRec;
+    const stream = micStream;
+    if (!recNow || recNow.state === "inactive") {
+      if (stream) stream.getTracks().forEach(track => track.stop());
+      micStream = null;
+      mediaRec = null;
+      resolve("");
+      return;
+    }
+    recNow.onstop = async () => {
+      const blob = new Blob(mediaParts, { type: recNow.mimeType || "audio/webm" });
+      mediaParts = [];
+      if (stream) stream.getTracks().forEach(track => track.stop());
+      micStream = null;
+      mediaRec = null;
+      if (blob.size < 800) { resolve(""); return; }
+      try { resolve(await blobToWav(blob)); }
+      catch (e) { resolve(""); }
+    };
+    try { recNow.stop(); }
+    catch (e) { resolve(""); }
+  });
+}
+async function blobToWav(blob) {
+  const ctx = new AudioContext();
+  const audio = await ctx.decodeAudioData(await blob.arrayBuffer());
+  const rate = 16000;
+  const offline = new OfflineAudioContext(1, Math.max(1, Math.ceil(audio.duration * rate)), rate);
+  const src = offline.createBufferSource();
+  src.buffer = audio;
+  src.connect(offline.destination);
+  src.start();
+  const rendered = await offline.startRendering();
+  await ctx.close();
+  const samples = rendered.getChannelData(0);
+  const pcm = new Int16Array(samples.length);
+  for (let i = 0; i < samples.length; i++) {
+    const s = Math.max(-1, Math.min(1, samples[i]));
+    pcm[i] = s < 0 ? s * 0x8000 : s * 0x7fff;
+  }
+  const wav = new ArrayBuffer(44 + pcm.length * 2);
+  const view = new DataView(wav);
+  const write = (offset, s) => { for (let i = 0; i < s.length; i++) view.setUint8(offset + i, s.charCodeAt(i)); };
+  write(0, "RIFF");
+  view.setUint32(4, 36 + pcm.length * 2, true);
+  write(8, "WAVE");
+  write(12, "fmt ");
+  view.setUint32(16, 16, true);
+  view.setUint16(20, 1, true);
+  view.setUint16(22, 1, true);
+  view.setUint32(24, rate, true);
+  view.setUint32(28, rate * 2, true);
+  view.setUint16(32, 2, true);
+  view.setUint16(34, 16, true);
+  write(36, "data");
+  view.setUint32(40, pcm.length * 2, true);
+  new Int16Array(wav, 44).set(pcm);
+  let binary = "";
+  const bytes = new Uint8Array(wav);
+  for (let i = 0; i < bytes.length; i += 0x8000) {
+    binary += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  }
+  return btoa(binary);
+}
+function listenSession(baseFinal) {
+  const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!wantListen) return;
+  baseFinal = String(baseFinal || "").replace(/\s+/g, " ").trim();
+  heardFinal = baseFinal;
+  rec = new Rec();
+  rec.lang = asrLang;
+  rec.continuous = true;
+  rec.interimResults = true;
+  rec.maxAlternatives = 3;
+  let sessionFinal = "";
+  rec.onresult = (e) => {
+    let finals = "";
+    let interim = "";
+    for (let i = 0; i < e.results.length; i++) {
+      const piece = (bestAlt(e.results[i]).transcript || "").trim();
+      if (!piece) continue;
+      if (e.results[i].isFinal) finals += (finals ? " " : "") + piece;
+      else interim += (interim ? " " : "") + piece;
+    }
+    sessionFinal = finals.replace(/\s+/g, " ").trim();
+    const committed = [baseFinal, sessionFinal].filter(Boolean).join(" ").replace(/\s+/g, " ").trim();
+    heardFinal = committed;
+    const display = [committed, interim.replace(/\s+/g, " ").trim()].filter(Boolean).join(" ").replace(/\s+/g, " ").trim();
+    if (callMode) {
+      heard = display;
+      paintHeard();
+      armSilence();
+      return;
+    }
+    const ans = document.getElementById("ans");
+    if (ans && document.activeElement !== ans) ans.value = display;
+  };
+  rec.onerror = (e) => {
+    if (e.error === "not-allowed") {
+      wantListen = false;
+      listening = false;
+      render();
+      setStatus("麦克风被拦住了。在地址栏允许麦克风后再按一次。", "bad");
+    }
+  };
+  rec.onend = () => {
+    if (!wantListen) return;
+    listenSession(heardFinal || baseFinal);
+  };
+  try { rec.start(); }
+  catch (e) { setTimeout(() => listenSession(baseFinal), 250); }
+}
+function beginListen() {
+  const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!Rec || !inCall || busy) {
+    if (!Rec && inCall) setStatus("这个浏览器不能听写。换 Chrome 再打电话。", "bad");
+    return;
+  }
+  wantListen = true;
+  listening = true;
+  heard = "";
+  heardFinal = "";
+  heardMark = "";
+  paintHeard();
+  listenSession("");
+  startRecorder();
+  setStatus(hearAudio ? "正在录音。豆包会听这段声音，不停按停顿切句。" : "正在听写。听错了可在「你：」框里改字，停约四秒再交。", "ok");
+}
+function toggleMic() {
+  if (busy || callMode) return;
+  const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!Rec) {
+    setStatus("这个浏览器不能听写，直接打字就行。", "bad");
+    return;
+  }
+  if (wantListen) {
+    const kept = (document.getElementById("ans") || {}).value || "";
+    stopMic();
+    render();
+    const box = document.getElementById("ans");
+    if (box) box.value = kept;
+    return;
+  }
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  const kept = (document.getElementById("ans") || {}).value || "";
+  wantListen = true;
+  listening = true;
+  render();
+  const box = document.getElementById("ans");
+  if (box) box.value = kept.trim();
+  listenSession(kept.trim());
+  setStatus("正在听。说完再按「我说完了」，然后点发送。", "ok");
+}
+document.querySelectorAll("[data-part]").forEach(btn => {
+  btn.onclick = () => {
+    part = btn.dataset.part;
+    document.querySelectorAll("[data-part]").forEach(el => el.classList.toggle("on", el === btn));
+  };
+});
+document.getElementById("modeType").onclick = () => {
+  if (!callMode) return;
+  if (inCall) {
+    wantDrill = true;
+    hangup();
+    return;
+  }
+  openDrill();
+};
+document.getElementById("modeCall").onclick = () => {
+  if (callMode) return;
+  stopMic();
+  callMode = true;
+  inCall = false;
+  document.getElementById("modeType").className = "";
+  document.getElementById("modeCall").className = "on";
+  render();
+  setStatus("点中间的电话就开始。", "ok");
+};
+document.getElementById("fresh").onclick = () => startRound();
+loadDrills().forEach(row => {
+  rounds.push({
+    id: seq++,
+    partLabel: row.partLabel || "刚练的",
+    question: row.question,
+    answer: row.answer || "",
+    review: row.review || {},
+    fromCall: true,
+    refined: row.refined || "",
+  });
+});
+if (rounds[0]) openId = rounds[0].id;
+if (window.speechSynthesis) window.speechSynthesis.getVoices();
+render();
+fetch("/health").then(r => r.json()).then(data => {
+  const n1 = (BANK.part1 || []).length;
+  const n2 = (BANK.part2 || []).length;
+  hearAudio = false;
+  if (data.ok) setStatus(`已接上 ${data.provider} ${data.model || ""}。按听写打分，接下一题和打分都会快一些。题库 ${BANK.updated || "最新"}：Part1 ${n1} 个，Part2 ${n2} 张卡。`, "ok");
+  else setStatus(data.error || "后台还没准备好。", "bad");
+}).catch(() => {
+  setStatus("后台没开。在文件夹里运行 python 口语后台.py，再用它打印的地址打开。", "bad");
+});
+</script>
+</body>
+</html>

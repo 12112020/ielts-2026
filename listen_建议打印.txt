@@ -1,0 +1,2686 @@
+1-11
+House-Renting 租房
+landlord/landlady(女)房东
+tenant 房客
+neighbour 邻居
+resident/citizen/inhabitant/dweller 居民
+Fees
+water/gas/electricity/telephone bill
+utilitybill 水电费
+rent 租金
+deposit 押金
+laundryfee 洗衣费
+incomingcall 来电
+Location 位置
+rural/country/ village 乡村
+suburb/outskirts 郊区
+suburban 郊区的
+urban/downtown/citycentre 城市
+address 地址
+livingquarter 生活区
+road/street/avenue/lane/drive 街道
+alley 小巷 [ˈæli]
+forsale 待售
+forlease/rent 待租
+refundable 可归还
+noisy 吵闹
+shade 树荫
+blackout 停电
+Housealteration 房屋改造 [ˌɔ:ltəˈreɪʃn]
+roomallocation 房屋分配 [ˌæləˈkeɪʃn]
+property 资产，财产
+enquiry 咨询
+settle 定居
+contract 合同
+contactnumber 联系号码
+UplandStreet
+KaysStreet
+GreenwayRoad
+CoteheleHouse 考特黑尔宅第（英国）
+Accommodation 住宿
+student hostel 学生宿舍
+dormitory(dorm)学生宿舍
+studentresidence
+homestay 寄宿家庭
+youthhostel 青年旅店
+bungalow 平房 [ˈbʌŋgələʊ]
+flat/apartment 公寓
+studioapartment 单间公寓
+singlebedroom 单人间
+doublebedroom 双人间（单床）
+twinroom 双人间（两个床）
+bedsit/bedsittingroom 单间（卧室兼起居室）
+livingroom 客厅
+sharedkitchen 公用厨房
+bathroom 浴室（带厕所）
+showerspace 淋浴室
+garage 车库
+study 书房
+storeroom 储藏室
+laundryroom 洗衣房
+entrancehall/lobby/ foyer 大厅
+courtyard 庭院
+basement 地下室
+firedoor/fireescape 安全出口
+corridor/hallway/porch/aisle[aɪl] 走廊
+slopingramp 斜坡[ræmp]
+balcony 阳台
+fountain 喷泉
+Food
+refreshment 茶点
+specialfood/dietary['daɪətərɪ]requirement
+对于食物特殊要求
+vegetarian/vegetableonly/vegan[ˈvi:gən]
+素食的
+noredmeat（印度人）不吃牛羊肉
+breakfast
+lunch
+dinner
+meal
+brunch 早午饭
+estate 房产
+房屋结构
+roof 屋顶
+sunsheet 阳光板
+Facility / Equipment / Apparatus[ˌæpəˈ
+reɪtəs] 设备
+closecircuit[ˈsɜ:kɪt]television 闭路电视
+videosurveillance [sɜ:ˈveɪləns] 监控系统
+airconditioner/conditioning
+（中央）空调
+heater/stove/ radiator 取暖器
+fireplace 壁炉
+heating 取暖
+stuffy 空气不流通
+airy 通风的
+ventilation 通风 [ˌventɪ'leɪʃn]
+stair 楼梯
+escalator 自动扶梯 [ˈeskəleɪtə(r)]
+lift/ elevator 电梯
+ladder 梯子
+pool 水池
+paddingpool 戏水池
+rubbish/dust/ contaminant 垃圾
+decoration 装饰exquisite
+unfurnished 没有配家具的
+cream 奶油（色）
+客厅
+carpet/rug 地毯
+lamp 灯
+cushion 垫子
+fireplace 壁炉
+table 桌子
+chair 椅子
+sofa/couch 沙发
+coffeetable 咖啡桌
+armchair 扶手椅
+stereosystem 立体声
+television 电视
+digitalTVset 数字电视
+personalcomputer 个人电脑
+(ceiling[ˈsi:lɪŋ])fan 吊扇
+卧室
+bookcase 书橱
+wardrobe 衣柜
+QueenSize/KingSize （超）大床
+doubledecker/bunkbed 双层床
+bedlinen 床上编织品
+pillow(case) 枕头(枕套)
+sheet 床单
+mattress 床垫
+blanket 毛毯
+curtain 窗帘
+厨房
+gascooker 煤气灶
+utensils 器皿 [ju:'tensɪlz]
+spoon 勺子
+waterpipe 水管
+runningwater 自来水
+dishwasher 洗碗机
+squeezer 榨汁机
+microwaveoven 微波炉
+toaster 吐司机，烤面包机
+refrigerator/fridge/freezer 冰箱
+卫生间
+shower 淋浴头
+mirror 镜子
+basin 脸盆
+bathtub 浴缸
+detergent 清洁剂
+soap 肥皂
+shampoo 香波
+sponge 海绵 [spʌndʒ]
+toilet 厕所，马桶
+lotion 洗液 [ˈləʊʃn]
+towel 毛巾
+mop 拖把
+broom 扫帚
+razor/shaver(手动/电动)剃须刀
+dryer 烘干机
+vacuum cleaner 吸尘器
+washingmachine 洗衣机
+waterheater 热水器
+ashtray 烟灰缸
+Occupancy 占据
+Job-Hunting 工作
+job/work 工作
+career 事业
+occupation/vocation 职业
+profession 工作专业
+应聘者与面试官
+interviewer 面试官
+personnelmanager 人事经理
+humanresource 人力资源
+interviewee 面试者
+applicant 申请人
+candidate 求职者
+employer/employee 雇主（雇员）
+求职
+job-hunting/job-seeking 找工作
+recruit 招聘，吸引（新成员）
+jobfair 招聘会
+personnelmarket 人才市场
+apply for a job / position 申 请 工 作 vacant
+positions 职位空缺
+appointment 预约
+applicationletter 求职信
+resume 简历
+C.V.(curriculumvitae) 简历
+letterofreference/recommendation 推荐信
+enclose 附上
+format 格式
+简历内容
+1.personalinformation/details 个人信息
+surname 姓氏
+fullname 全名
+birthdate 出生日期
+sex/gender 性别
+male/female 男性/女性
+contact 联系方式
+letterbox 邮箱
+2.educationbackground 教育背景
+universityattended 毕业院校
+college 学院
+highschool 高中
+secondaryschool 初中
+major 专业
+computerscience 计算机科学
+programming 编程
+accounting 会计
+finance 金融
+sociology 社会学
+medicine 医学
+law 法律
+philosophy 哲学
+civilengineering 土木工程
+tourismandhospitalitymanagement 酒店
+与旅游管理
+socialandpublicpolicy 社会与公共政策
+subject 科目
+English 英语
+Mathematics 数学
+History 历史
+Physics 物理
+Chemistry 化学
+Politics 政治
+Biology 生物
+Ecology 地质
+Geography 地理
+course 课程
+degree 学位
+bachelor 学士
+master 硕士
+doctor 博士
+certificate 证书
+diploma 文凭
+graduationyear 毕业年份
+3.workexperience 工作经验
+employmentbackground 工作背景
+unemployed 失业的
+qualification 资历
+colleague/workmate 同事
+caterfor/to 迎合
+prestige 声望
+competition 比赛
+competitive 竞争的
+cooperative 合作的，合作社
+teamwork 团队合作
+
+---PAGE---
+
+2-11
+requirements 必备条件
+workload 工作负荷
+challenging 有挑战性的
+well-paid 薪水高的
+previousposition 前任职位
+jobresponsibilities 工作职责
+routinework 日常工作
+workshop 工作间，专题讨论会
+showroom 展厅
+roleculture（企业中的）“任务”文化
+personalculture“个人”文化
+duty 职责
+dayshift 白班
+part-time 兼职
+promotion 升职
+ambition 野心
+project/program 项目
+4.expectedsalary 期望薪水
+salary/wage/pay/income 工资
+allowance 津贴
+bonus 奖金
+commission 佣金
+benefit 福利
+insurance 保险
+furthereducation 进修深造
+holiday 假期
+coffeebreak/teatime 休息时间
+pension 养老金
+retire 退休
+welfare 福利
+staffing 安置员工
+newsletter 简报
+profit 利润，收益
+职业
+blue/whitecollar 蓝（白）领
+officework 文员工作
+Tourguide 导游（guidedtours 有导游的旅行）
+Travelagent 旅行代理
+Doctor 医生（注意和daughter 的读音相似）
+Nurse 护士
+Pilot 飞行员
+Captain 船长
+Computerprogrammer 电脑程序员
+Administrator 管理员
+Designer 设计员
+Scientist 科学家
+Writer 作家
+Editor 编辑
+Reporter/journalist 记者
+Policeofficer 警官
+Photographer 摄影师（注意读音）
+PersonnelManager 人事经理
+Mayor 市长（注意读音）
+Researcher 研究员
+Accountant 会计师
+Engineer 工程师
+Cleaner 清洁工
+Receptionist 接待员
+Assistant 助理
+Networker 网络工作者
+Secretary 秘书
+Businessman/merchant 商人
+Attendant 侍从
+Actor/actress （女）演员
+Physicaltherapist 理疗师
+Stockbroker 股票经纪人
+Salesman 销售员
+Cashier 出纳
+Dietician 营养师
+Hospitalitystaff 餐厅员工
+Chef 主厨
+Kitchenhand 厨房帮工
+butler 男管家
+maidservant 女仆
+craftsman 手工艺者
+athlete 运动员
+carpenter 木匠
+melody 旋律
+rhythm 韵律
+pasttime 消遣
+juggling 杂耍
+Travelling 旅游
+General
+journey/trip/tour/travel 旅游
+travelagency 旅行社
+passenger 旅客
+guide 导游，指南
+membership 会员资格
+recreation/entertainment 娱乐
+packagetour 团队游
+freetour 自由行
+businesstrip 出差
+mid-range 中距离（旅游）
+机场场景
+economy/touristclass 经济舱
+businessclass 商务舱
+first/VIPclass 头等舱
+one-wayticket 单程票
+round-trip/returnticket 往返票
+layover/stopover 中途停留
+non-stopflight 直达航班
+connecting-flight 转机
+airporttax 机场税
+duty-freeshop 免税店
+excesscharge 超重
+vacantseat 空座
+destination 目的地
+terminal 终点站
+noticeboard 通知板
+fare 票价
+extracharge/surcharge 附加费
+airhost/hostess 空中先生（小姐）
+groundsteward 地勤
+steward/stewardess 男（女）乘务员
+seat reservation / assignment / arrangement
+定座
+fulling-booked 满了
+underneath/underside/bottom 底部
+lounge 休息室，候机厅
+Tourist Attraction 旅游景点
+hotspot/highlight 热点
+scenicspot/viewpoint 景点
+historic(al)interest 历史遗迹
+sightseeing 观光
+landscape 风景
+seascapescenery 海景
+viewpoint/look-uppoint 观景台
+heritage 遗迹
+relics 残迹
+castle 城堡
+cathedral 大教堂
+mountainresort 山林风景区
+botanicalgarden 植物园
+artgallery 画廊
+concert 音乐会
+museum 博物馆
+ancienttemple 古寺
+themepark 主题公园
+organicfarm 有机农场
+harbour 海港
+beach/coast 沙滩、海滨
+hotspring/spa 温泉
+cave/cavern 大洞穴
+club 俱乐部
+cinema 电影院
+theatre 剧院
+aquarium 水族馆
+amusementpark 游乐园
+orchard 果园
+icerink 旱冰场
+watermill 水力发电站
+bay 海湾
+dock 港口
+dam 水坝
+reservoir 水库
+TownHall 市政大厅
+government 政府
+PostOffice 邮局
+Teletech 电信
+GreatBarrierReef 大堡礁
+Stonehenge 巨石阵
+StudioTheatre 演播剧场
+Footbridge 人行小桥
+SydneyOperaHouse 悉尼歌剧院
+TowerofLondon 伦敦塔
+dome 圆顶
+地质地貌
+rainforest 雨林
+swamp/marsh/wetland 沼泽
+desert 沙漠
+grassland 草原
+bush 灌木丛
+hillyarea 丘陵地带
+waterfall 瀑布
+Schedule / Itinerary / Route / Agenda /
+Timetable 日程安排/线路
+scheme 计划，方案
+outdoors 户外活动
+hitch-hike 搭便车旅行
+hiking 徒步旅行
+camp 野营
+outing/excursion 短途旅行，远足
+voyage 航行
+outtrip 郊游
+expedition 探险，远征
+运动
+cycling 骑自行车
+yoga 瑜伽
+rockclimbing/cliffwalks 攀岩
+bungeejumping 蹦极跳
+hang-gliding 滑翔
+judo 柔道
+surf 冲浪
+scubadive（带水肺的）潜水
+skiing 滑雪
+ice-skating 滑冰
+tennis 网球
+golf 高尔夫球
+badminton 羽毛球
+rowing 划船
+volleyball 排球
+basketball 篮球
+tabletennis 兵乓球
+squash 壁球
+jogging 慢跑
+住宿
+motel/hotel（汽车）酒店
+B&B/bedandbreakfast 早餐旅店
+SeaViewRestaurant 海景餐馆
+cottage/cabin/lodge 小屋
+hostel 招待所
+inn 小酒店
+hut 小屋
+语言
+Mandarin 普通话
+Cantonese 粤语
+Public Transportation 公共交通
+traffic 交通
+trafficjam 交通堵塞
+ridebicycle 骑车
+(mini)bus（小）巴士
+boat/ship 船
+plane/aircraft 飞机，飞行器
+craft 工艺品，船舶
+subway/underground/tube/Metro 地铁
+railwaystation 火车站
+commuter 乘公共车辆上下班者
+coach 长途客车
+ferry 轮渡
+caravan 大篷车
+tram 有轨电车
+rivercruise 游艇游览
+helicopter 直升飞机
+submarine 潜艇
+4-Wheel-Drive 四驱车
+van 中巴
+shuttlebus 班车
+airportlimousine 机场大巴
+berth 铺位（火车上）
+pullman/sleeping-car 卧铺车
+cab/taxi 计程车
+express 快车
+CentralStation 中心车站
+stopwatch 停车灯
+穿戴
+
+---PAGE---
+
+3-11
+casualclothes 休闲服
+sportswear 运动服
+jacket 夹克
+hat 帽子
+bathingsuit/swimmingcostume 泳衣
+watch 手表
+sweater 毛衣
+raincoat 雨衣
+trousers/longpants 裤子
+jeans 牛仔裤
+shoes 鞋子
+boots 靴子
+(fancy)dress（高档的）连衣裙
+socks/stockings 短（长）袜
+shirt 衬衫
+skirt 短裙
+coat 外套
+suit 西装
+tie 领带
+necklace 项链
+trunks 泳裤
+scarf 围巾
+pullover 套衫
+jumper 上衣
+underwear 内衣
+pajamas 睡衣
+sandals 凉鞋
+slippers 拖鞋
+sneakers 运动鞋
+携带物品
+sunglasses 太阳镜
+mosquitonet 蚊帐
+(micro)film（缩微）胶片
+telescope/binoculars(双筒)望远镜
+FirstAidkit 急救箱
+torch/flashlight 手电筒
+sunbed 日光浴床
+sleepingbag 睡袋
+backpack 双肩背包
+tent 帐篷
+compass 指南针
+insectrepellent 驱虫剂
+suncream/suntanlotion/sunblock 防晒霜
+camera 照相机
+battery 电池
+注意事项
+stinger 带刺的东西
+sunburnt 太阳晒伤的
+Activities 活动
+picnic 野餐
+barbecue 烧烤
+karaoke 卡拉OK
+chess 象棋
+jigsawpuzzle 七巧板
+rover 漫游者
+music(al)instrument 乐器
+jazz 爵士乐
+classical 古典音乐
+disco 迪斯科
+drama 戏剧
+magic(ian)魔术（师）
+comedy 喜剧
+animatedcartoons 动画片
+tragedy 悲剧
+romance 浪漫故事片
+sciencefiction 科幻
+rock 摇滚乐
+blues 蓝调
+hip-hop 街舞
+folkmusic 民间音乐
+karaoke 卡拉OK
+guitar 吉他
+piano 钢琴
+violin 小提琴
+saxophone 萨克斯管
+flute 笛子
+electrickeyboard 电子琴
+mime 哑剧
+artfestival 艺术节
+performance 演出，表现
+mainstage 大舞台
+fringestage 边缘舞台
+audience 观众
+solo 独奏
+band 乐队，阶段
+sculpture 雕塑
+pottery / porcelain / china / ceramics /
+crockery 陶器
+drummer 鼓手
+portrait 人物肖像
+landscape 风景画
+tragedy 悲剧
+ballet 芭蕾舞
+mask 面具
+spotlight 聚光灯
+conductor 指挥
+Shopping 购物
+general
+mall 购物中心
+purchase 购买
+customer 顾客
+annualfee 年费
+budget 预算
+subscription 订阅
+retail 零售
+wholesale 批发
+bargain 讨价还价
+discount/concession 折扣
+rebate 回扣
+receipt 收据
+invoice 发票
+pricetag 价格标签
+label 标签
+saleprice 促销价
+promotion 促销
+article 物品，文章
+item 项目，物品
+display 展示，陈列
+window-shopping 逛商店
+conveniencestore 便利店
+boutique 精品店
+grocery 杂货店
+grocer 食品杂货店
+greengrocer 蔬菜店
+newsagent’s/papershop 报亭
+checklist 清单
+booklist 书单，推荐书目
+worksheet 工作单，备忘录
+cotton 棉花
+nylon 尼龙
+wool 羊毛
+velvet 天鹅绒
+silk 丝绸
+rubber 橡胶，橡皮
+timber 木材
+grainpatternoftimber 木材的天然纹理
+model 款式，模型
+stripe 条纹
+pattern 图案，方式
+texture 质地，手感
+size 型号
+small/medium/large 小（中、大）码
+average 均码的
+demand 需求
+supply 供给
+must/maybe/neverbuys 必购（可购、非购）
+商品
+goods
+sample 样品
+householdelectricalappliances 家用电器
+parcel/pack/package 包裹
+cosmetics 化妆品
+souvenir 纪念品
+dailynecessity 日用品
+perfume 香水
+stationery 文具
+ink 墨水
+paperclip 回形针
+balloon 气球
+string 细绳，粗线
+bottletops 瓶盖
+metalwork 金属制品
+frame 画框
+leather/hide 皮革
+rawmaterial 原材料
+tool 用具
+motor 发动机，摩托车
+component 部件，元件
+rearwheels 后轮
+engine 引擎
+brake 刹车
+bunch 束
+wheelchair 轮椅
+container 容器
+crystal 水晶，晶体
+grill 格板
+heatindicator 温度计
+chewinggum 口香糖
+mat 垫子
+nail 钉子
+lid 盖子
+charterflight 包机
+handicraft 工艺品
+babycot 婴儿车
+iron 电熨斗
+fabrics 棉织品
+helmet 头盔
+Quality
+awful 糟糕的
+smelly 有气味的
+moderate 中等的
+efficient 有效率的
+rare 稀少的
+second-hand 二手的
+essential 必要的
+precious 珍贵的
+fashionable 时髦的
+satisfactory 满意的
+dangerous 危险的
+sharp 锋利的
+proper 合适的
+smooth 平滑的
+soft 柔软的
+negative 负面的
+expensive/costly/dear 昂贵的
+attractive 吸引人的
+effective 有效的
+conservative 保守的
+artificial 人造的
+wealthy 富有的
+favourite 特别受人喜欢的
+reasonable 合理的，适度的
+comfortable 舒适的
+complex 复杂的
+relevant 相关的
+man-made 人造的
+chemical 化学的，化学制品
+reliable 可靠的
+cheap/inexpensive 便宜的
+distinctive 有特色的
+masterpiece 杰作
+realistic 实际的
+useful 有用的
+valuable 贵重的
+solid 结实的
+transparent 透明的
+versatilefunction 多种功能
+labour-saving 省力的
+helpful 有用的
+well-fitting 合身的
+old-fashioned 过时的
+arangeof 许多的，大量的
+sophisticated 复杂的
+magnificent 华丽的
+exotic 奇异的
+stunning 极好的
+state-of-the-art 最先进的
+score 计分，划线，划痕
+Restaurant 餐馆
+waiter/waitress 男（女）服务员
+Café/cafeteria 小餐馆
+snackbar 小吃店
+cateringservice 餐饮服务
+Canteen/Refectory 食堂
+DiningRoom/Hall 餐厅
+
+---PAGE---
+
+4-11
+take-awayrestaurant 外卖餐馆
+takeaway 外卖
+buffet 小卖部，自助餐
+vendingmachine 自动售货机
+drive-in 免下车路边餐厅
+menu 菜单
+cup 杯
+tip 指点，小费，尖端
+Food 食物
+starter 启动，第一道菜
+balanceddiet 均衡的饮食
+salad 色拉
+chocolate 巧克力
+seafood 海鲜
+herring 鲱鱼
+lemonade 柠檬汁
+leanmeat 瘦肉
+cheese 奶酪
+cake 蛋糕
+hamburger 汉堡包
+sandwich 三明治
+juice 果汁
+mineralwater 矿泉水
+nut 坚果rice 米饭
+lentil 扁豆
+curry 咖喱
+oliveoil 橄榄油
+chicken 鸡肉
+honey 蜂蜜
+cigar 雪茄
+beef 牛肉
+lamb 羊肉
+pork 猪肉
+noodle 面条
+bread 面包
+pizza 比萨饼
+Frenchfries 炸薯条
+chips 薯条
+hotdog 热狗
+eggroll 蛋卷
+butter 黄油
+jam 果酱
+pork 猪肉
+bacon 熏肉
+steak 牛排
+lamb 羊肉
+ham 火腿
+sausage 香肠
+turkey 火鸡
+crab 螃蟹
+shrimp 虾
+oyster 牡蛎
+carrot 胡萝卜
+chili 红辣椒
+cucumber 黄瓜
+mushroom 蘑菇
+sweetpotato 番薯
+onion 洋葱
+broccoli 西蓝花
+cabbage 卷心菜
+cauliflower 花椰菜
+celery 芹菜
+corn 玉米
+garlic 大蒜
+lettuce 生菜
+peas 豌豆
+spinach 菠菜
+mulberry 桑树
+yam 山药，红薯
+champagne 香槟
+cocktail 鸡尾酒
+Alcoholaddict 喝酒上瘾的人
+cereal/grain 谷物
+nutrition 营养
+sugar 白糖
+vitamin 维生素
+carbonhydrate 碳水化合物
+calorie 卡路里
+protein 蛋白质
+cholesterol 胆固醇
+roast 烤
+plum 李子
+pudding 布丁
+pie 馅饼
+dessert 甜点
+Direction
+arrow 箭头
+sign 指示语
+opposite 相对
+intersection/crossroad/junction 十字路口
+T-road 丁字路口
+forkroad 分叉路口
+path 小路
+pedestrian/zebracrossing 斑马线
+pavement/sidewalk 人行道
+overpass 过街天桥
+underpass 地下通道
+block 街区
+signpost 路标
+Disease 疾病
+疾病名称
+Yellowfever 黄热病
+epidemic 流行病
+chronic 慢性的
+acute 急性的
+toothache 牙疼
+backache 背疼
+headache 头疼
+backpain（背疼）
+stomachache 胃疼
+sorethroat 喉咙痛
+heartdisease 心脏病
+flu/influenza 流感
+cold 感冒
+fever 发烧
+asthma 哮喘
+pneumonia 肺炎
+livertrouble 肝炎
+arthritis 关节炎
+diabetes 糖尿病
+diarrhea 腹泻
+Cholera 霍乱
+leprosy 麻风病
+Symptom / Syndrome 症状
+allergy 过敏
+cough 咳嗽
+runny/stuffynose 流鼻涕（鼻塞）
+infection 感染
+insomnia 失眠
+vomit/throwup 呕吐
+feelchilly 感觉冷
+ulcer 溃疡
+depression 忧郁、沮丧
+stress 紧张
+drowsiness 困倦
+fatigue 疲劳
+lump 肿块
+indigestion 消化不良
+sprain/twisted 扭伤
+elbow 肘部
+dislocation 脱臼
+flatFoot 扁平足
+fracture 骨折
+wryneck 颈部僵硬
+dizzy 眩晕
+stiffneck 脖子发僵
+obesity 肥胖
+cramps 抽筋
+bruise 瘀伤
+baldness 秃顶
+pregnant 怀孕
+Drug / Medication / Medicine 药物
+check 医生检查
+prescribe 开药
+instructions 注意事项
+dosage/intake 剂量
+antibiotics 抗生素
+sideeffect 副作用
+painkiller 镇痛剂
+安眠药（sleepingpills）
+pill 药丸
+tablet 药片
+capsule 胶囊
+ointment 药膏
+mixture 合剂
+eyedrops 眼药水
+syrup 糖浆
+pad 药棉块
+X-rayX 光
+vitamin 维生素
+aspirin 阿司匹林
+antibiotic 抗生素
+penicillin 青霉素
+coldcure 感冒药
+ambulance 救护车
+solution 解答
+pharmacy/chemist's/drugstore 药店
+Treatment / Therapy 治疗，疗法
+acupuncture 针灸
+vein 静脉
+injection 注射
+thermometer 体温计
+needle 针头
+ward 病房
+bandage 绷带
+operation 手术
+casehistory 病历
+metabolism 新陈代谢
+ligament 韧带
+heel 足跟
+cell 细胞
+bacteria 细菌
+Healthcare 健康保健
+疾病起因
+occupationalfactors 职业的原因
+workingirregularhours 工作时间不规律
+sportsinjury 运动受伤
+ignoranceoftheirbody 对身体的忽视
+lifeexpectancy 预期寿命
+internalclockdisorder 生物钟紊乱
+unsocialhours 社交时间
+depression 抑郁
+familyproblems 家庭问题
+highpressure 家庭的压力
+unhealthylifestyle 不良生活习惯
+stressmanagement 压力管理
+hectic 节奏快
+anxious 焦虑
+depressed 抑郁
+Clinic 诊所
+dentist 牙医
+Practice 私人诊所
+Generalpractitioner 全科执业医师
+surgeon 外科医生
+physician 内科医生
+vet/veterinary 兽医
+oculist/eyedoctor 眼科医生
+check-up 检查
+diagnosis 诊断
+prescription/prescribe 处方
+virus 病毒
+consultation 检查
+eyesight 视力
+医院中常见用语：
+日间门诊 ClinicArea
+门诊部 Out-patientDepartment
+门诊检验 OPDLaboratory
+门诊注射室 OutpatientInjection
+诊室 ConsultingRoom
+其他
+bury 埋葬
+nightmare 噩梦
+disabled 残疾的
+Bank 银行
+货币
+currency 货币
+fund 基金
+Dollar/$ 美元
+Pound/ ￡英镑
+Yen 日元
+Euro/€ 欧元
+Penny/pence 便士
+Cent 美分
+coin 硬币
+
+---PAGE---
+
+5-11
+nickel（美、加）的五分硬币
+dime（美、加）的十分硬币
+unit 货币单位
+value/worth 面值
+denomination=facevalue 面额
+fourinhundred 四张一百元面额
+givethemoneyinfives 换成五元面额
+change 零钱
+cash 现金
+信用卡
+creditcard 信用卡
+(Visa,Master,AmericanExpress)
+overdraw/overdraft 透支
+password/code 密码
+支票
+moneyorder 汇票
+check/cheque 支票
+bill 钞票，账单
+ordercheck/cheque 记名支票
+rubbercheck/cheque 空头支票
+blankcheck/cheque 空白支票
+存折账户
+bankbook/passbook 存折
+openanaccount 开户
+jointaccount 联名帐户
+currentaccount 活期存款帐户
+check/cheque account 支票帐户
+depositaccount 定期存款帐户
+expenseaccount 公款支付帐户
+instantaccount 速成户头
+servicecharge 服务费/手续费
+银行活动
+cashier 收银员
+teller 银行职员
+statement 对帐单，陈述
+applyfor/grantaloan 申请/批准贷款
+cooperationloan 筹资
+commercial/merchantbank 商业银行
+fullrefund 全额偿还，退款
+draw/withdraw 提款
+deposit 存款
+earninterest 赚取利息
+interestrate 利率
+exchangerate 汇率
+amountinfigures 小写金额
+amountinwords 大写金额
+thebalanceofyourbankaccount 帐户余额
+A.T.M (automatic teller machine) / cash
+pointmachine 自动取款机
+breakdown 损坏 (actup)
+mortgage 抵押
+payday 发薪日
+payslip/envelop 薪水单
+byinstallment 分期付款
+debt 债务
+collateral 担保物
+fillout/in 填写
+Appearance 外貌
+头部特征
+dyedhair 染发
+blond(e)/golden/fairhair 金发
+greyhair 白发
+brown 棕色的
+pigtail/ponytail 辫子
+parting 分缝
+bun 发髻
+hairpin 发簪
+脸部特征
+pink 粉色的
+chin 下巴
+scar 疤痕
+redcheeks 红润的脸颊
+beard/moustache 胡子
+clean-shaven 刮过脸的
+wrinkle 皱纹
+freckle 雀斑
+pimple 粉刺
+dimple 酒窝
+vision 视力
+人物品性
+funny 有趣的
+intelligent 聪明的
+confident 有信心的
+mature 成熟的
+elderly/old/senior 年老的，资深的
+personality 个性，性格
+weakness 虚弱
+身材
+slim 苗条的
+well-built 健壮的
+medium-built 中等身材的
+sturdy 强壮的
+solid 壮实的
+chubby 圆胖的
+plump 丰满的
+overweight 超重的
+averageheight 普通身高
+stout 矮胖的
+slender 修长的
+lanky 瘦高的
+skinny 皮包骨的
+lean 清瘦的
+muscular 肌肉发达的
+robust 精力充沛的
+装饰品
+earring 耳环
+necklace 项链
+bracelet 手镯
+ring 戒指
+brooch 胸针
+resemble 类似于
+身体部位
+palm 手掌，棕榈叶
+finger 指头
+toe 脚趾头
+chest 胸部
+Academic 学术
+Orientation Meeting 新生报到会
+orientationtalking/tour 情况介绍
+expectation 期待
+openingceremony 开学典礼
+graduationceremony 毕业典礼
+closeceremony/commencement 闭幕式
+enrollment 注册
+registration 注册
+check-in 签到
+applicationform 申请表
+letterofrecommendation 推荐信
+letterofacceptance 录取通知书
+internationalstudent/
+oversea(s)student 国际/海外学生
+Course 课程
+term/semester/trimester 学期
+curriculum 课程（表）
+approval 批准
+entryrequirement 入学要求
+academicdurations 学业年限
+tuition 学费
+charge/expense/fee/toll/fare 费用
+coursenumber 课程代码
+modularcourse 模块课程
+specialised/specialistcourse 专业课程
+selective/elective/optionalcourses 选修课
+required/compulsorycourses 必修课
+exemption 免修
+trainingcourse 培训课程
+preparatorycourse 预科课程
+professional 专业的
+vocational 职业的
+dualmajor 双专业
+major 专业，主修
+minor 辅修
+coursearrangement 课程安排
+timetable 时间表
+courseschedule 课程安排
+courseoutline 课程大纲
+coursefocus 课程重点
+teachingmaterial 教材
+teachingapproach 教学方法
+Subject 学科分类
+Arts 文科
+Humanities 人文学科
+Socialscience 社会科学
+Sciences 理科
+Engineeringcourse 工科
+Medicalcourse 医科
+Agronomy 农学
+Naturalscience/physicalscience 自然科学
+文科
+Politics 政治学
+Economics 经济学
+Sociology 社会学
+Anthropology 人类学
+Literature 文学
+Law 法学
+Philosophy 哲学
+History 历史
+Archaeology 考古学
+Finance 金融学
+Linguistics 语言学
+Education 教育学
+Business 商务
+Banking 银行学
+Hotel/Hospitalitymanagement 酒店管理
+Chronology 年表，年代学
+理科
+Mathematics/Maths 数学
+Statistics 统计学
+Accounting 会计学
+Physics 物理学
+Chemistry 化学
+Biology 生物学
+Botany 植物学
+Biochemistry 生物化学
+Ecology 生态学
+Genetics 遗传学
+Astronomy 天文学
+Planetology 行星学
+Geography 地理学
+Geology 地质学
+Oceanography/thalassography 海洋学
+Electronics 电子学
+Architecture 建筑学
+Psychology 心理学
+工科
+Electronicengineering 电子信息工程
+Mechanicalengineering 机械工程
+Chemicalengineering 化学工程
+Civilengineering 土木工程
+Computerscience 计算机科学
+Architecture/architectonics 建筑学
+Irrigation 水利
+Mechanics 力学
+Communicationengineering 通信工程
+Environmentalengineering 环境工程
+Design 设计
+Engineering 工程学
+医科
+Surgery 外科学
+Medicine 内科学
+Paediatrics 儿科学
+Nursing 护理专业
+Physiology 生理学
+农业
+Agriculture 农学
+Horticulture 园艺学
+Forestry 林学
+Farming 畜牧
+Aquiculture 水产养殖
+课程级别
+levelofcourses 课程级别
+intensivereading 精读
+extensivereading 泛读
+introductory 预备级的
+beginner/primary 初级的
+fundamental 基本原理的
+elementary 基础的
+intermediate 中级的
+secondary 次高级的
+advanced 高级的
+expert 专家
+full-time / part-time student 全日制/业余学
+生
+inadvance 预先
+
+---PAGE---
+
+6-11
+文凭
+diploma 文凭
+degree 学位
+certificate 证书
+undergraduate 本科生
+Bachelor 学士
+graduatestudent/postgraduate 研究生
+MasterofArts/Science 文（理）科硕士
+Doctor 博士
+Post-doctor 博士后
+学术，学院
+Pre-schooleducation 学前教育
+Nursery 托儿所
+Kindergarten 幼儿园
+Primaryeducation 小学教育
+pupil 小学生
+Secondaryeducation 中学教育
+Tertiary/collegeeducation 大学教育
+institute/school 学院
+polytechnicschool 理工学院
+Freshman 大一新生
+Sophomore 大二
+Junior 大三，年少的
+Senior 大四
+alumnus/alumni 校友
+graduateschool 研究生院
+technicalschool 技校
+vocationalschool 职校
+作业
+assignment/coursework/homework 作业
+paper/thesis/dissertation 论文
+essay 小论文
+project 项目
+internship/fieldtrip/practice 实习
+charity 慈善事业
+speech 演讲
+lecture 讲座
+tutorial 辅导课程
+seminar 研讨会
+analyticalassignment 分析性练习
+mechanicalexercise 机械性练习
+virtuallearning 虚拟学习
+theoreticalstudy 理论研究
+presentation(n.)专题报告，(v.)颁布
+experiment 试验，实验
+exploration 探险，考察
+defense 答辩
+publicity 宣传
+要求
+explanation 解释
+groupdiscussion 集体讨论
+venue 聚会地点
+journal 读书笔记
+powerpoint/slide 幻灯片
+layout 布局，排版
+structure 结构
+syllabus 大纲
+profile 简介
+summary/abstract 摘要，概要
+section/chapter 章节，部分
+draft 草稿
+revise/correction 修改，修正
+proofreading 校对
+submit 提交
+length（篇幅）长度
+deadline 最后期限
+flexible 可变通的，灵活的
+extension 延期
+word-processed 文字处理
+grammar 语法
+technicalterms/vocabulary 科技术语
+margin 边缘空白
+评估
+assessment/evaluation 评估
+standard/criterion/criteria(pl.)标准
+dimension 维度，规格
+attendance/participation 出勤
+quiz 小测验
+dictation 听写
+objective /subjectiveexam 客（主）观性考
+试
+finalexam/midtermtest 期末（中）考试
+open/closebook/opennoteexam
+开（闭）卷，开笔记考试
+oral/writtentest 口（笔）试
+placementtest 分级考试
+score/mark 成绩
+credit(point) 学分
+scholarship 奖学金
+grant 助学金
+excellence 优秀
+distinct 优异
+merit 良好
+pass 及格
+fail 不及格
+cheating 作弊
+plagiarism/copy 剽窃
+resit 重考
+theexpelled/dropout 退学
+review 回顾
+handout 讲义，传单
+调查
+investigation/survey 调查研究
+researchapproach/methods/methodology
+研究方法
+questionnaire 问卷调查
+observation 观测
+telephonesurvey/face-to-faceinterviews 访
+问
+postalsurvey???
+casestudy 案例分析
+poll 民意调查
+respondents/interviewee 回答者
+opinion 观点
+preference 偏好
+drawbacks 缺点
+feedback 反馈
+quantitative 数量的，定量的
+statisticallyvalid 统计学上有效的
+datum/data 数据
+database 数据库
+analysis 分析
+interpretation 解释
+hypothesis 假设
+instruction 指示
+theory 理论
+studyaid 教学用具
+Faculty / Staff 全体教工
+division/department 系
+faculty 院系
+StudentUnion 学生会(student 后面没有's)
+council/committee 委员会
+tutor/advisor/mentor 导师
+lecturer 讲师
+associate/viceprofessor 副教授
+DirectorofStudies 教学主管
+principal/president 校长
+chancellor 名誉校长
+headmaster/headmistress 小学校长
+dean 主任
+coordinator 协调员
+counsellor 顾问
+TeachingAssistant/TA 助教
+Instructor 指导员
+SchoolConsultant 老师
+Campus 校园
+Reception 接待处
+FrontDesk 前台
+MainBuilding/Hall 主楼
+LectureTheatre/Hall/Room 阶梯教室
+Gym / Gymnasium / Keep-fit Studio /Fitness
+Center/ Fitness Room/Workout Room 健身
+中心
+SportsCenter 运动中心
+CommonRoom 公共休息室
+ConferenceRoom/Centre/hall 会议室
+SafetyOffice/SecurityPost 保卫处
+Lab/Laboratory 实验室
+SelfAccessCentre/Room 自学中心
+Administratingoffice/administration
+building 行政办公室
+Stadium 体育馆
+RecreationCentre 娱乐中心
+Teachingbuilding 教学楼
+Auditorium 会堂
+footballpitch 足球场
+tenniscourt 网球场
+wing/annex 配楼
+landmark 标志性建筑
+Audio-VideoCentre 视听中心
+NewStudentEnrollment 新生报到处
+drop-incentre 活动中心
+newsagent's 报刊亭
+premises 房产，房屋
+playground 操场
+surroundings/circumstance 环境
+lawn 草地
+parkinglot 停车场
+HeadOffice 总部
+Study Aid 教学用具
+projector 幻灯机
+reel 卷轴
+stitch（编织中的）一针
+vessel 容器
+fragment 碎片
+imitation 仿制品
+flask 瓶子
+device 装备
+strip 长条
+manual 手册，手工的
+seatbelt 安全带
+contest 竞赛
+documentary 纪录片
+cutlery 刀具
+feature 特征，专题片
+subtitle 字幕
+inventory 详细目录
+Studies of Science 理科学习
+internalclock 生物钟
+technology 科技，工艺
+distribution 分散，分布
+energy 能量
+current 水流，电流
+image 镜像
+capacity 容积，容量
+reverse 反转，推翻
+isolate 隔离，孤立
+calculation 计算，推算
+splash 斑点
+snap 断裂，拍照
+vitality 活力，生命力
+hazard 危险
+decibel 分贝
+plaster 石膏
+perimeter 周边
+insulation 绝缘
+definition 定义
+stuff 填塞物
+reflectancerate 反光率
+immune 免疫
+pixel 像素
+bloom 开花
+fiber 纤维
+descend 遗传
+split 分裂
+stock 储存
+divert 转移
+conjunction 连接，联合
+vary 变化
+Studies of Arts 文科学习
+overlap 部分重叠
+slang 俚语
+procedure 过程
+trace 追踪，描绘
+concentration 专心，集中
+intelligence 智力
+communication 交流
+rule 规则
+matching 搭配
+enthusiasm 热情
+origin 起点，来源
+tone 语调，语气，风格
+demonstrate 说明，演示
+vacancy 空白，空虚
+disguise 伪装，装扮
+attachment 附属物，附着
+
+---PAGE---
+
+7-11
+creativity 创造力
+mission 使命，任务
+composition 构成，作品
+season 变干燥，调味，季节
+support 支持
+mistake 错误
+simulation 模仿，模拟
+translate 翻译
+interface 界面
+involve 参与，牵涉
+footprint 足迹
+context 背景，上下文
+mood 情绪
+purpose 目标
+exclusive 专用的，高级的，独家报道
+participate 参加
+representative 代表，代表性的
+describe/description 描述
+strategy 策略
+outcome 结果
+sense 感觉
+skim 略读，预览
+ignore 忽略
+co-orient 再调整
+convertinto 转变，转化
+issue 问题
+discipline 纪律
+cite 引用
+sort 分类
+sensation 感觉，轰动
+verdict 裁定，评估
+factor 因素
+pretension 主张，意图
+prioritize 优先考虑
+decoy 诱捕
+trick 哄骗
+modification 减轻
+astray 歧途
+overcome 克服
+initiative 主动权
+proportion 比例
+trail 足迹
+indicate 暗示
+exaggerate 夸张
+seek 寻找
+branch 分支
+tension 紧张
+常见学术类形容词
+mental 精神的
+intact 完整无缺的，未受触动的
+massive 大量的
+alternative 供替代的
+appalling 骇人听闻的
+damp 潮湿的
+upwards 向上的
+shiny 反光的
+promising 有前途的
+rival 竞争的
+permanent 永久的
+ample 足够的，大量的
+steady 稳定的
+vulnerable 脆弱的
+contentious 有争议的
+conical 圆锥形的
+definite 明确的
+straightforward 简单的，易懂的
+pale 苍白的，淡的
+eligible 合适的
+voluntary 自愿的，义务的
+optical 视觉的，光学的
+confidential 机密的
+dynamic 有活力的，动态的
+Social Affairs / Matter 社会事务
+sponsor 赞助
+drop-out 逃学
+childcare/childmind/babysit 带人照顾孩子
+toddler 学走路的小孩
+niggle 小问题，小岔子
+prize 奖励
+award 奖励
+warn 警告
+accident 事故
+barrier 阻碍，关卡
+leg-room 伸腿的空间
+backstage 后台
+Manipulation 操作
+glaze 上釉，上光
+sew 缝
+decline 减少
+trap 困住
+stick 黏贴
+detach 分开
+attributable 归因于
+Library 图书馆
+图书类别
+variety 品种，多样化
+category 种类
+cardindex 卡片索引
+pigeonholesort 鸽笼式分类（归档）
+stack 书库
+glossary 词汇表
+librarianship 图书馆学
+DeweyDecimalClassification
+System 杜威十进制分类法则
+press 出版社
+videotape 录像带
+cassetterecorder 磁带
+newspaper 报纸
+magazine 杂志
+microform 微缩版
+publication 出版物
+classification 分类
+volume 卷
+dictionary 字典
+journal 杂志，期刊
+boundperiodical 合订期刊
+current/backissue 现（过）刊
+supplementarymaterial 补充材料
+multimediamaterials 多媒体资料
+referencebook 参考书
+bibliography 参考书目
+(non-)fiction（非）小说类
+prescribedtextbooks 指定教材
+encyclopedia 百科全书
+(EncyclopediaBritannia 大英百科全书)
+literature 文献资料
+atlas 地图册
+almanac 年鉴
+content 目录
+handout / leaflet / pamphlet / booklet /
+brochure 小册子
+借书
+library/admissioncard 借书卡
+callslip 索书单
+checkout 借出
+renew 续借
+available 可以借到
+outonloan 借出的
+reserve 预借
+closedreserve 只读不借
+incirculation 在书库里
+outofcirculation 借走了
+notforcirculation 不外借
+accessto 有权使用
+还书
+overdue 超期
+deadline / due time / date ofexpire / date slip
+期限
+loanperiod 租借期限
+due(s) 应付费
+fine 罚款
+设施
+recorder 录音机
+headphone 头戴式耳机
+open/closedshelf 开架/闭架借阅
+magnetize/demagnetize 磁化/消磁
+TouchScreen 触摸屏
+ReturnArea 还书处
+InformationDesk 信息台
+Delivery/CirculationDesk 借书台
+openingtime/hours 开门（放）时间
+librarian 图书管理员
+lock 锁
+folder 文件夹
+著名报纸
+Forbes《福布斯》
+Guardian《卫报》（英国）
+Observer《观察家报》（美国）
+Independent《独立报》（英国）
+Times《泰晤士报》（英国）
+Sundaytimes《星期日泰晤士报》电脑与互
+联网
+laptop/notebook 笔记本
+screen 屏幕
+printer 打印机
+scanner 扫描仪
+type 打字，类别
+photocopier/copier 复印机
+laserprinter 激光打印机
+dot-matrixprinter 针式打印机
+colorinjectprinter 彩色喷墨打印机
+mainframe 主机
+monitor(n.)监视器，班长，(v.)监控
+button 按键
+keyboard 键盘
+modem 调制解调器
+cable 宽带
+mouse 鼠标
+harddisk 硬盘
+floppydisk 软盘
+disc 光盘（圆形）
+memory 内存
+soundcard 声卡
+graphiccard 图形卡，显卡
+loudspeaker 扬声器
+software 软件
+copyright 版权
+prospectus 简介
+website 网页
+online 联网的
+Environment 环境
+ecology生态学
+ecologicalbalance 生态平衡
+balanceofnature自然平衡
+foodchain食物链
+environmentalprotection 环境保护
+environmentalpollution 环境污染
+environmentalissue环境问题
+greenhouseeffect 温室效应
+globalwarming 全球变暖
+meteorology 气象(学)
+rainfall降雨
+ecosystem 生态系统
+preservation 保护
+deteriorate 恶化
+extinction 灭绝
+contamination 污染
+pollutionindex 污染指数
+pollutant 污染物
+reflectancerate反射率
+publicawarenesscampaign
+旨在唤起公众觉醒的宣传活动
+habitat 栖息地
+contentious 有争议的
+prioritize 优先考虑
+能源
+firewood 木柴
+coal 煤炭
+charcoal 木炭
+naturalgas天然气
+oil/petroleum 石油
+petrol 汽油
+tide 潮汐
+hydro-electricpower 水力发电
+nuclearplant核电站
+nucleartest 核试验
+windpower风能
+waterpower水能
+solarenergy太阳能
+alternativeenergy其他可采用能源drainage
+排水系统/排水设施
+rainfalldistribution降雨量分布情况
+subterraneanwater 地下水
+non-renewable 不可再生
+
+---PAGE---
+
+8-11
+sustainable 可持续的
+fossilfuel 矿物燃料
+naturalgas 天然气
+lunar 月亮的
+solar 太阳的
+atmosphere大气
+particulate 颗粒
+oxygen 氧气
+ozonelayer 臭氧层
+glacier 冰川
+污染与废物
+plastic 塑料
+surface 表面
+leak 漏，泄露
+release 释放
+garbage 垃圾
+wastedisposal 废物处理
+emission 废气排放
+carbondioxide 二氧化碳
+cityexpansion城市扩张
+air/water/soil/noisepollution
+空气/水/土/噪音污染
+sulphuremission 硫磺排放
+ultraviolet/infraredradiation 紫（红）外线
+toxic/poisonous/venomous 有毒的
+fumes 废气，浓烟
+sewage 废水，污水
+watertreatmentplant 污水处理厂
+biodegradable 可生物降解的
+harness 治理
+phenomenon 现象
+deterioration 恶化
+radiation 辐射
+acidrain 酸雨
+smog 烟雾
+绿化
+afforestation 植树造林
+forestation 植树造林
+woodland 森林
+deforestation 滥砍滥伐（森林）
+greenbelt 绿化带
+evaporation 蒸发
+marine 海洋的
+drought 干旱
+moisture 水分
+humidity 湿度
+seep 渗透
+水土流失
+soilerosion 水土流失
+inundate 淹没
+sediment 沉积（物）
+sandbank 沙堤
+embankment 筑堤
+delta 三角洲
+alluvial 冲积的
+dust-storm 沙尘暴
+barren 贫瘠的，不育的，无效的
+log 原木，日志，伐木
+vegetation 植物，植被
+demographic 人口统计的
+counterbalance 使平衡，弥补
+mechanism 机理，机制
+precipitation 陡降，降水
+circulation 流通，循环
+dump 倾倒，倾销
+contaminate 弄脏
+irreversible 不可逆的
+recurrent 反复发生的
+reclaim 开垦，改造
+地质研究
+geology地质学
+geologicalage地址年代
+fossil化石
+terrain 地形，地带
+crust 地壳
+layer 底层
+mantle 地幔
+core 地核
+plate 板块
+fault 断层
+abundance 丰富
+windtunnel 风洞
+crosspassages 岔道，通道
+Radar 雷达
+sounding声纳技术
+岩石
+crystal水晶
+salt 盐
+mine矿
+mineral矿物质
+coaldeposit 煤矿储备量
+texture质地
+rock 岩石
+quartz 石英
+ore 矿石
+limestone 石灰石
+marble 大理石
+granite 花岗岩
+sandstone 砂岩
+jewel 宝石
+gem 宝石
+diamond 钻石
+ruby 红宝石
+金属元素
+prospect 勘探
+copper/brass/bronze 铜
+aluminium 铝
+gold 金
+silver 银
+castiron 铸铁（注意读音）
+stainlesssteel 不锈钢
+rust 生锈的
+zinc 锌
+nickel 镍
+tin 锡
+mercury 汞
+copper铜
+lead铅
+aluminium铝
+火山
+iceberg 冰山
+oceanvent 海底火山
+activevolcano活火山
+dormantvolcano休眠火山
+extinctvolcano 死火山
+eruption(v.erupt)火山爆发
+volcanicash/dust火山灰
+eruption 喷发
+crater 火山口
+altitude 海拔
+lava 岩浆
+地震
+earthquake 地震
+epicenter震中
+fault断层
+sign地震前兆
+aftershock余震
+seismicwave地震波
+recycle 回收再利用
+ooze 渗出， 渗出物
+radiation 辐射
+seismograph 地震仪
+Weather / Climate 气候
+temperature 温度
+average 平均
+-20°C = minus twenty degrees Celsius/
+Centigrade 摄氏零下20度
+Fahrenheit 华氏温度
+天气特点
+windy 大风的
+wet/humid 潮湿的
+rainy 多雨的
+cloudy 有云的
+sunny天晴的
+mild温和的
+自然灾害
+flood 洪水
+drought 旱灾
+tornado龙卷风
+hurricane飓风
+avalanche雪崩
+thunderstorm暴风雨
+tsunami海啸
+地带
+tropical热带的
+temperate温带的
+arcticcircle北极圈
+Main / Primary / Leading Industry
+主要产业
+农业 Agriculture
+farming 种植
+fishing 捕鱼
+soil 土壤
+agriculturaltools 农业工具
+husbandry 耕种，务农
+thinland 贫瘠的土地
+dryness 干旱
+aridity 贫瘠
+drought 干旱
+surfacesoil表面土壤
+soilerosion 土壤腐蚀
+fertile 肥沃的
+leanland 贫瘠之地
+virginland 未开垦的土地
+irrigation 灌溉
+clay 粘土
+plough 犁地
+tractor 拖拉机
+draw 拖
+chop 砍
+chip 切成碎片
+exploit 开发，剥削
+cultivate/nurture/foster 培养
+plantation 种植园
+axe 斧子
+sow 播种
+harvest 收获
+pest 害虫
+pesticide 杀虫剂
+herbicide除草剂
+becomeresistant 抗/耐…的
+fertiliser 化肥
+soilconditioner
+其他工业 Other industry
+grind 打磨
+polish 抛光，蜡
+carve 雕刻
+processing 加工
+wax 蜡
+candle 蜡烛
+manufacture 制造
+timber 木材
+sheepandcattlefarming 牛羊畜牧业
+fishfarming 水产养殖
+wine-making 酿酒
+printing 印刷
+electronics 电子，电子元件
+nourish 滋养，喂养
+农产品
+barley 大麦
+grain 谷物
+corn 玉米
+cereal 麦片
+yoghurt 奶酪
+curry 咖喱
+ginger 姜
+garlic 蒜
+onion洋葱
+celery 芹菜
+spinach 菠菜
+cucumber 黄瓜
+mushroom 蘑菇
+pumpkin 南瓜
+lettuce 莴苣，生菜
+lentil 小扁豆，兵豆
+pea 豌豆
+pasture 牧场
+cow 奶牛
+wool 羊毛
+hen 母鸡
+hatchanegg 孵蛋
+layanegg 下蛋
+livestock 牲畜
+poultry 家禽
+dairy 牛奶制品
+weed 杂草
+
+---PAGE---
+
+9-11
+cattle 牛群
+herd 兽群
+poverty 贫穷
+Zoology 动物学
+wildlife 野生动物
+beast 野兽
+habitat 栖息地
+herbivorous 食草性的
+carnivorous 食肉性的
+omnivorous 杂食性的
+mammals 哺乳动物
+vertebrate 脊椎动物
+backbone/spine 脊椎
+reptile 爬行动物
+amphibian 两栖动物
+(sub-)species（亚）物种
+calf 幼崽
+chick 幼雏
+pet 宠物
+lion 狮子
+monkey 猴子
+snake 蛇
+rabbit 兔子
+bear 熊
+TeddyBear 玩具熊
+ape 类人猿
+crocodile 鳄鱼
+insect 昆虫
+whale 鲸
+goose/geese 鹅
+swan 天鹅
+frog 青蛙
+dinosaur 恐龙
+pigeon 鸽子
+donkey 驴
+camel 骆驼
+hen 母鸡
+lamb 小羊羔
+pony 小马
+bull 公牛
+goat 山羊
+deer 鹿
+giraffe 长颈鹿
+elephant 象
+puma 美洲狮
+leopard 豹
+jaguar 美洲虎
+fox 狐狸
+squirrel 松鼠
+hare 野兔
+chimpanzee 黑猩猩
+gorilla 大猩猩
+kangaroo 袋鼠
+koala 考拉
+bat 蝙蝠
+dolphin 海豚
+falcon 猎鹰
+ostrich 鸵鸟
+parrot 鹦鹉
+stork 鹳
+swallow 燕子
+lizard 蜥蜴
+toad 蟾蜍
+seal 海豹，封闭，印章
+jellyfish 水母
+insect 昆虫
+termites 白蚁
+butterfly 蝴蝶
+dragonfly 蜻蜓
+crickets 蟋蟀
+cocoon 茧
+silkworm 蚕
+cicada 蝉
+grasshopper 蚱蜢
+leech 水蛭
+cockroach 蟑螂
+beetle 甲虫
+locust 蝗虫
+mosquito 蚊子
+spider 蜘蛛
+mantis 螳螂
+worm 蠕虫
+bug 小虫
+其他
+fungi 真菌
+germ 微生物
+wing 翅膀
+nest 巢
+creep 爬行
+pollen 花粉
+insecticide/pesticide 杀虫剂
+foodchain 食物链
+jaw 颚
+tongue 舌头
+scent 气味
+claw 爪子
+feather 羽毛
+breed/rear/feed 饲养
+hatch 孵化
+incubator 孵化器，恒温箱
+scale 鳞片
+fin 鳍
+beak/bill 鸟嘴
+paw 掌
+fang 尖牙
+horn 角
+oaktree 橡树
+mulberry 桑树
+coral 珊瑚
+hindquarter（动物的）后腿
+ripen 成熟
+seed 种子
+shortage 缺乏
+bark 狗叫
+sniff 嗅
+brain 大脑
+difficulty 困难
+birthday 生日
+well-organized 组织很好的
+opportunity 机会
+gap 缺口，间隙
+rollover 翻车
+crowd 拥挤的
+stretch 伸展运动
+row 一排，一行
+install 安装
+embed 嵌入
+strand（绳、发的）一股
+entitleto 赋予...做...
+embark 装载
+ultimate 最终的，极限程度的
+专名
+Names 人名（至少会读）
+General
+Surname/last/familyname 姓
+initial 缩写，最初的
+namelist 名单
+Thomson 汤姆森
+City 城市（至少会读）
+UK(theUnited Kingdom ofGreat Britain and
+NorthernIreland)英国
+England 英格兰
+Scotland 苏格兰
+Ireland 爱尔兰
+Wales 威尔士
+Bristol 布里斯托尔（记住拼写）
+Bath 巴斯
+Belfast 贝尔法斯特
+Birmingham 伯明翰
+Cambridge 剑桥
+Oxford 牛津
+Edinburgh 爱丁堡
+Leeds 利兹
+Liverpool 利物浦
+London 伦敦
+Manchester 曼切斯特
+Sheffield 谢菲尔德
+York 约克
+Australia 澳大利亚
+Adelaide 阿德莱德
+Brisbane 布里斯班
+Canberra 堪培拉
+Melbourne 墨尔本
+Perth 珀斯
+Queensland 昆士兰
+Victoria 维多拉亚
+NewZealand 新西兰
+Auckland 奥克兰
+Wellington 惠灵顿
+America 美国 U.S.A.UnitedState
+U.S.S.R.苏联
+Alaska 阿拉斯加
+Atlanta 亚特兰大
+Boston 波士顿
+Chicago 芝加哥
+Hawaii 夏威夷
+LosAngeles 洛杉矶
+NewYork 纽约
+Seattle 西雅图
+Canada 加拿大
+Alberta 艾伯塔
+Montreal 蒙特利尔
+Ontario 安大略
+Ottawa 渥太华
+Quebec 魁北克
+Toronto 多伦多
+Vancouver 温哥华
+Amsterdan 阿姆斯特丹
+Athens 雅典
+Bali 巴厘岛
+Bankok 曼谷
+Berlin 柏林
+Caribbean 加勒比
+Mediterranean 地中海
+Seoul 首尔，汉城
+Vienna 维也纳
+Tokyo 东京
+British/English 英国人
+German 德国人Germany
+NewZealander 新西兰NewZealand
+American 美国人America
+Indian 印度人India
+Spanish 西班牙人Spain
+Malaysia 马来西亚
+Polish 波兰人Poland
+Swedish 瑞典人Sweden
+Danish 丹麦人Danmark
+Irish 爱尔兰人Ireland
+Turkish 土耳其人Turkey
+Canadian 加拿大人Canada
+Austrian 奥地利人Austria
+Russian 俄罗斯人Russia
+Australian 澳大利亚人Australia
+Chinese 中国人China
+Japanese 日本人Japan
+Vietnamese 缅甸人Vietnam
+Portuguese 葡萄牙人Portugal
+Iraqi 伊拉克人Iraq
+Kuwaiti 科威特人Kuwait
+Pakistani 巴基斯坦人Pakistan
+Arabic 阿拉伯人Arab
+French 法国人France
+Swiss 瑞士人Switzerland
+Greek 希腊人Greece
+Dutch 荷兰人Holland/Netherlands
+Thai 泰国人Thailand
+Egyptian 埃及人Egypt
+Italian 意大利人Italy
+Singaporean 新加坡人Singapore
+Rome 罗马
+Indonesia 印度尼西亚
+passportnumber 护照号码
+passport-sizedphotos 护照尺寸的照片
+weight 体重
+accent 方言
+visa 签证
+ID/identification/identity 身份证
+driving/driver'slicense/licence 驾驶执照
+dateofbirth 出生年月日,
+age 年龄
+bloodtype 血型
+height 身高
+maritalstatus 婚姻状况
+homeaddress 家庭住址
+
+---PAGE---
+
+10-11
+Englishproficiency 英语水平
+dateofarrival/departure 到达/出发日期
+signature 签名
+Continent 大洲 / Ocean 大洋
+Africa 非洲
+Europe 欧洲
+Asia 亚洲
+America 美洲
+Oceania 大洋洲
+Antarctica 南极洲
+AtlanticOcean 大西洋
+PacificOcean 太平洋
+IndianOcean 印度洋
+ArcticOcean 北冰洋
+TropicalZone 热带
+TemperateZone 温带
+FrigidZone 寒带
+Alps 阿尔卑斯山
+Amazon 亚马逊河
+Hymalayas/MountEverest 喜马拉雅山
+MississippiRiver 密西西比河
+Nile 尼罗河
+RockyMountain 落基山脉
+Sahara 撒哈拉沙漠
+Seine 塞纳河
+Thames 泰晤士河
+YangtzeRiver 长江
+SouthPole 南极点
+equator 赤道
+longitude 经度
+latitude 维度
+tropicszone 热带
+temperatezone 温带
+frigidzone 寒带
+province 省
+county 县
+state 州
+time 时间
+NationalHoliday 法定假日
+century 世纪
+decade 十年
+perannum 每年（=peryear）
+quarter 季度，一刻钟，1/4
+monthly 每月的
+fortnight 半月
+January 一月
+February 二月
+March 三月
+April 四月
+May 五
+June 六月
+July 七月
+August 八月
+September 九月
+October 十月
+November 十一月
+December 十二月
+Monday 星期一
+Tuesday 星期二
+Wednesday 星期三
+Thursday 星期四
+Friday 星期五
+Saturday 星期六
+Sunday 星期天
+weekdays 工作日
+weekend 周末
+midmorning/midday/noon 中午
+measurement 测量
+Metre 米
+naught/zero/null/nill 零
+percent 百分比
+area/zipcode 区号
+fax 传真
+Centimetre 厘米
+Millimetre 毫米
+Gramme 克
+Pound 磅
+Foot 英尺
+Inch 英寸
+Litre 升
+Acre 英亩
+Mile 英里
+Square 平方
+Hectare 公顷
+Ounce 盎司
+7-fold7倍的
+size 形状
+triangle 三角形
+rectangle/rectangular 矩形
+circle/circular 圆形，圈
+square 正方形
+star 星形
+pentagon 五边形
+radius 半径
+angle 角度
+Olympicgames 奥运会
+satellite 卫星
+sun 恒星
+meteor 流星
+comet 彗星
+planet 行星
+Jupiter 木星
+其他
+relationship 关系，联系
+innovation 改革，创新
+revolution 革命，改革
+evolution 演变，进化
+corruption 腐败
+morale 士气，斗志
+freedom 自由
+massmedia 大众媒体
+construction 建设
+sanitary 卫生的
+needy 极度贫穷的
+prosperous 繁荣的
+military 军事的
+Socialism 社会主义
+Capitalism 资本主义
+trend 趋势
+slave 奴隶
+prince 王子
+invasion 入侵
+Neolithic 新石器时代
+colony 殖民地
+nomad 游牧民族
+modern 现代的
+tribe 部落
+wedding 婚礼
+divorce 离婚
+burglar 小偷
+robbery 抢劫
+murder 谋杀
+violentcrime 凶残的犯罪
+legal 合法的
+injure 伤害，受伤
+regulation 管理
+evidence 证据
+priority 优先权
+embassy 大使馆
+royal 皇家的
+religion 宗教
+individual 个人的
+domestic 国内的，家用的，驯养的
+local 当地的
+native 本国的，本地人
+vote 选举
+donation 捐赠
+policy 政策
+crisis 危机
+investment 投资
+advertisement 广告
+productivity 生产力
+workforce 劳动力
+leadership 领导力
+monopoly 垄断
+labour 劳动
+adult 成年人
+teenager 青少年
+population 人口
+migrate 移民
+community 社区
+partner 同伴
+spouse 配偶
+pal 老友，兄弟
+sympathy 同情心
+filter 过滤
+relative 亲戚，相对的
+resistant 有抵抗力的
+document 文件，证明
+documental 文件的，记录的
+overhead 头顶上的.总开销;
+emergency 紧急的
+panic 紧张，恐慌
+argument 讨论
+challenge 挑战
+behaviour 行为
+tune 曲调
+loyal 忠实的
+ironforge 钢铁车间
+flange/rim/edge 边缘
+accompany 陪伴
+compensate 补偿
+privacy 隐私，隐居
+haven/shelter/sanctuary 避难所
+vulnerable 脆弱的
+miserable 令人痛苦的
+pledge 保证，许诺
+incredible 难以置信的
+awareness 知道
+exhibition 展览
+permit/permission 许可证，允许
+goal/aim 目标
+reinforce 加强
+motivation 动力
+organization/organisation 团体
+risk 风险
+strike 打击，罢工
+link 连接
+adopt 采用，通过
+chatshow 谈话节目 (talkshow)
+poster 海报
+clever 聪明的
+sector 部门
+tank 油箱，水罐
+platform 平台
+message 信息
+supervise 监管
+depth 深度
+consequence 结果，后果
+bother/disturb 打扰
+ambitious 抱负，雄心
+track 轨道
+pump 泵
+attitude 态度
+flavor/taste 风味，滋味，口味
+bitterness 苦
+sensible 合情理的
+general 广泛的
+artistic 艺术的
+soul 灵魂
+habit 习惯
+disappear 消失
+collection 收集
+combination 结合
+control 控制
+factory 工厂
+skill 技能
+steam 蒸汽
+mission 任务
+morality 道德
+mucky 弄脏的
+wander 徘徊
+roam 漫游
+vast 巨大的
+viable 能维持下去的
+scatter 分散
+sustain 维持
+retain 保持
+remarkable 不寻常的
+remote 遥远的
+hostile 不友善的
+permanent 永久的
+survival 生存的
+predict 预计
+quotation 报价，引用
+
+---PAGE---
+
+11-11
+stable 稳定的
+fluctuate 波动
+misleading 误导的
+delay 延迟
+expansion 扩大，膨胀
+adequate 合适的
+concern 焦虑，担心
+conclusive 令人信服的
+upset 使心烦
+security/safety 安全
+strengthen 加强
+temporary 暂时的
+restriction 限制
+scarce 缺乏的
+loss 损失
+conversation 交流
+persuade 说服
+complete 完成
+maintain 维持
+detail 细节
+sufficient 足够的
+badge 徽章
+additional 额外的，附加的
+spare/extra 额外的
+even 平衡的，持平，甚至
+relax 休闲
+calm 冷静的
+shame 害羞
+beneath 在...下面
+viceversa 反之亦然
+holder 持有人
+enormous 巨大的
+devastated 悲痛的
+steer 驾驶，驱动
+query 疑问
+whereas 但是
+punctual 守时的
+flash 闪烁
+large-scale 大规模的
+plus 加
+cancel 取消
+abbreviation 缩写
+torn 撕坏的
+random 随意的
+fixed 固定的
+leisure 空闲的
+independent 独立的
+tough 坚韧的
+alarm 警报
+flow 流动
+formal 正式的
+distance 距离
+count 数，计算
+outstanding 突出的
+sunlight 阳光
+joke 笑话
+heroin 女英雄
+assume/assumption 假设
+presumably 大概
+exceed 超过，超越
+blade 剑刃
+exterior/external 外部的
+internal 内部的
+region 区域
+previous 之前的
+incapacitate 使无能为力
+delicate 娇弱的，易碎的
+tender 脆弱的，嫩的
+italic 斜体的
+gender 性别的
+visual 视觉的
+traditional 传统的
+strict 严格的
+destroy 破坏
+boring 无聊的
+symbol 符号，记号
+problemsolving 解决问题
+integrate 结合
+以下是雅思高频词汇：
+旅行
+目的地
+Cities、mountains、、deserts 沙漠、hillyareas
+丘陵地带、wetlands
+沼泽地、bushland 灌木丛、tropicalrain
+forests 热带雨林、resorts 胜
+地、beaches、coastalareas 沿海地区、village、
+waterfall 瀑布、 river、
+lake、
+交通工具
+publictransport 公共交通、privatetransport
+私人交通、 car、airplane、
+ferry 渡船、underground/subway/tube/Metro
+地铁、rivercruise 巡游、
+boattrips、ferryman、ferryboat、train、flight、
+tube、 firstclass、
+businessclass、standardclass、 economic
+class、singleticket、 round
+orreturnticket、、outward、backward、
+departure、destination、
+费用及支付方式
+booktheroom（makeareservation）订房间、
+currency 货币、Canadian
+dollars 加元、Australiandollars、Pounds 镑、
+JapaneseYen 日元、
+creditcard 信用卡（Visa 维萨卡、MasterCard
+万事达、AmericanExpress
+美国运通）
+景点
+hotsprings 温泉、fountain 泉水、喷泉、
+beaches 海滩、spotlighttour
+聚光灯旅行、four-wheeldrive 四驱车、
+crocodilecruise、waterfalls 瀑
+布、castle 城堡、museum 博物馆、artgallery
+画廊
+地理场景
+Antarctica 南极洲、northpole 北极、
+Ski-equippedplanes、helicopter、
+kilocalories、carbohydrate、Asia 亚洲、
+America 美洲、Europe 欧洲、
+Africa 非洲、Oceania 大洋洲
+租房场景
+房子类型:flat、apartment、dormitory（dorm）、
+studenthotel、youth
+hostel、basement
+房子家电或设施:balconybedroom、kitchen、
+stove、fridge、microwave
+oven、washingmachine、air-condition、
+electricfans、radiator、electric
+stoves、vacuumcleaner、waterheater
+床上用品:Pillow、pillowcase、bedlinen、
+sheet、mattress、blanket、
+towel
+房子位置:Road （rd.）、street （st.）
+新生入学场景
+entrance、mainreception、receptiondesk、
+mainhall、mainbuilding、
+secretary、infodesk、enquirydesk、orientation
+week、inbetween、
+studentadvicecenter、library、corridor、
+computerlaboratory、
+languagelaboratory、staff、ball
+图书馆:
+catalog/catalogue、title、authors、subjects、
+callslip、checkout、library
+/borrower’s/admissioncard、deadline/dateof
+expiry、 overdueand
+payafine、renew、available、outonloan、
+inter-libraryservice（loan）、
+shortloan、reserve/book、incirculation、out
+circulation、notfor
+circulation、onshelvescategory、
+bibliography、、newspapers、journals、
+periodical、current/backissue、
+Reception、informationdesk、enquirydesk、
+circulationdesk、closed
+reserve、copymachine、photocopy、printer、
+laserprinter、books
+cassettes、videos、journals、periodical、current
+issues、catalogue、
+bedue、onloan、beoverdue、payfines、
+reservebook、recallbook、
+getholdof、refreshmentplaces.librarian、
+encyclopedia、touch-screenservice、
+informationdesk、 deliverydesk/circulation
+desk、short
+loan、longloan、photocopyingroom、lockers、
+carrel
+地名：
+一、U.K./theUnitedKingdom/GreatBritain
+英国（大不列颠）
+London 伦敦 England 英格兰 Liverpool
+利物浦 Belfast 贝尔法斯特
+Manchester 曼彻斯特 Sheffield 谢菲尔德
+Birmingham 伯明翰 Scotland 苏格兰
+Edinburgh 爱丁堡 Wales 威尔士 Cardiff
+加的夫 NorthIreland 北爱尔兰
+二、Ireland 爱尔兰 Dublin 都柏林
+三、Australia 澳大利亚
+Canberra 堪培拉 Queensland 昆士兰州
+Brisbane 布里斯班 NewSouthWales 新南
+威尔士州 Sydney 悉尼 SouthAustralia 南
+澳大利亚州
+Adelaide 阿德莱德 Victoria 维多利亚州
+Melbourne 墨尔本
+四、NewZealand 新西兰
+Wellington 惠灵顿
+五、Canada 加拿大
+Ottawa 渥太华 BritishColumbia 不列颠哥
+伦比亚省
+Victoria 维多利亚 Vancouver 温哥华
+Ontario 安大略省 Toronto 多伦多
+Quebec 魁北克省 Montreal 蒙特利尔
+六、TheUnitedStatesofAmerica 美国
+Washington 华盛顿Boston 波士顿
+Atlanta 亚特兰大 Seattle 西雅图 Los
+Angeles/L.A. 洛杉矶 Chicago 芝加哥

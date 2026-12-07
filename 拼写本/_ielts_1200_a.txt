@@ -1,0 +1,410 @@
+#1|学术低频词|高
+albeit|conj.|尽管|The reform is expensive, albeit necessary.
+notwithstanding|prep.|尽管|Notwithstanding public anger, the tax remained.
+whereby|adv.|借此，凭此|This is a rule whereby late work loses marks.
+intrinsic|adj.|内在的|Play has intrinsic value for young children.
+invoke|v.|援引|Campaigners invoked the right to clean air.
+levy|v.|征收|The council levied a charge on empty homes.
+compile|v.|汇编|The team compiled results from six studies.
+conceive|v.|构想|Few people conceived of online degrees thirty years ago.
+forthcoming|adj.|即将发表的|A forthcoming paper will test that claim.
+integrity|n.|完整性；正直|A free press depends on editorial integrity.
+reluctance|n.|不情愿|There is reluctance to ban private cars.
+ambiguous|adj.|含糊的|An ambiguous instruction produced uneven answers.
+arbitrary|adj.|武断的|An arbitrary cutoff age would exclude able students.
+contradict|v.|与……矛盾|Later evidence contradicted the first report.
+analogy|n.|类比|The analogy between a city and a body is imperfect.
+coincide|v.|同时发生|The strike coincided with the election.
+commence|v.|开始|Construction will commence after the permit is issued.
+compatible|adj.|兼容的；相符的|Short contracts are not compatible with stable family life.
+concurrent|adj.|同时发生的|Concurrent jobs leave workers with little rest.
+confine|v.|限制|The discussion was confined to public hospitals.
+distort|v.|歪曲|A small sample can distort the picture.
+erode|v.|侵蚀；削弱|Inflation erodes the value of savings.
+inherent|adj.|固有的|There is an inherent risk in any new medicine.
+integral|adj.|不可或缺的|Reading is integral to academic study.
+preliminary|adj.|初步的|Preliminary figures suggest a small decline.
+protocol|n.|规程；议定书|Hospitals follow a strict hygiene protocol.
+qualitative|adj.|定性的|Qualitative interviews explain why people moved.
+subordinate|adj.|次要的|Profit should be subordinate to patient safety.
+suspend|v.|暂停|The university suspended the student during the inquiry.
+violate|v.|违反|The firm violated data-protection rules.
+adjacent|adj.|相邻的|The lab is adjacent to the main library.
+assemble|v.|集合；装配|Volunteers assembled within an hour.
+collapse|v.|崩溃|Confidence in the bank collapsed overnight.
+incline|v.|倾向于|Older voters incline towards higher pensions.
+nonetheless|adv.|尽管如此|The sample is small. Nonetheless, the pattern is stable.
+accumulate|v.|积累|Stress can accumulate across a school year.
+complement|v.|补充|Practical training complements classroom theory.
+automate|v.|使自动化|Factories automated the most repetitive tasks.
+clarify|v.|澄清|The minister clarified the scope of the ban.
+so-called|adj.|所谓的|The so-called reform changed the title, not the rule.
+#2|论证与态度|高
+advocate|v.|主张|Many doctors advocate a tax on sugary drinks.
+contend|v.|声称|Critics contend that the test rewards memory.
+assert|v.|断言|The report asserts that the gap is widening.
+refute|v.|驳斥|New data refute the idea that the policy failed.
+concede|v.|承认（对方有理）|I concede that the reform will be unpopular.
+acknowledge|v.|承认|The author acknowledges several limitations.
+imply|v.|暗示|The headline implies a cause that is unproven.
+infer|v.|推断|Readers may infer blame where none is stated.
+assume|v.|假定|Do not assume that correlation means cause.
+presume|v.|推定|The court presumed innocence.
+plausible|adj.|看似合理的|A plausible explanation is still not proof.
+dubious|adj.|可疑的|The claim rests on dubious evidence.
+sceptical|adj.|怀疑的|Scientists remained sceptical of the early result.
+convincing|adj.|有说服力的|The argument is clear but not fully convincing.
+flawed|adj.|有缺陷的|A flawed method produced an inflated figure.
+valid|adj.|有效的；成立的|The conclusion is valid only for this age group.
+premise|n.|前提|The premise that more testing means more learning is weak.
+fallacy|n.|谬误|It is a fallacy to treat one city as the whole country.
+nuance|n.|细微差别|The debate lacks nuance.
+caveat|n.|警告性说明|One caveat is that the survey excluded rural schools.
+stance|n.|立场|The government stance on fees has shifted.
+uphold|v.|维护|Courts uphold the right to a fair hearing.
+dismiss|v.|驳回；不予考虑|Officials dismissed the complaint as isolated.
+overlook|v.|忽视|Planners overlooked the needs of night workers.
+overstate|v.|夸大|Advertisements often overstate the benefits.
+understate|v.|轻描淡写|The summary understates the cost.
+qualify|v.|限定说法|I would qualify that claim: it applies mainly to cities.
+generalise|v.|一概而论|We should not generalise from a single school.
+extrapolate|v.|外推|Do not extrapolate a one-year trend to a decade.
+substantiate|v.|证实|The charity could not substantiate the number.
+corroborate|v.|佐证|A second dataset corroborates the finding.
+counterargument|n.|反驳论点|A strong essay includes a counterargument.
+reservation|n.|保留意见|I have one reservation about a total ban.
+assertion|n.|断言|That assertion is not supported by figures.
+objection|n.|异议|The main objection is the cost to small shops.
+reasoning|n.|推理|The reasoning skips a step.
+standpoint|n.|立场，角度看|From a public-health standpoint, the tax is justified.
+contention|n.|论点|His contention is that prisons do not reform people.
+rebuttal|n.|反驳|The rebuttal focuses on the missing control group.
+tenuous|adj.|牵强的|The link between the two trends is tenuous.
+#3|研究与证据|高
+empirical|adj.|实证的|Empirical evidence is stronger than anecdote.
+hypothesis|n.|假设|The hypothesis was rejected after the trial.
+variable|n.|变量|Income is the key variable in this model.
+correlation|n.|相关|Correlation between screen time and sleep is moderate.
+causation|n.|因果关系|The study shows correlation, not causation.
+longitudinal|adj.|纵向跟踪的|A longitudinal study followed the same children for ten years.
+quantitative|adj.|定量的|Quantitative data show the size of the change.
+peer review|n.|同行评审|The paper has not yet passed peer review.
+replicate|v.|重复验证|Other labs failed to replicate the result.
+anomaly|n.|异常值；反常现象|One city is an anomaly and should not set the rule.
+phenomenon|n.|现象|Urban loneliness is a growing phenomenon.
+paradigm|n.|范式|The result challenged the old paradigm.
+validity|n.|效度|Question wording affects the validity of a survey.
+reliability|n.|信度|A test lacks reliability if scores swing at random.
+respondent|n.|受访者|Each respondent answered twenty items.
+outlier|n.|离群值|One outlier pulled the average upward.
+cohort|n.|同期人群|This cohort entered university in 2020.
+placebo|n.|安慰剂|The placebo group improved almost as much.
+randomised|adj.|随机的|Participants were randomised to two treatments.
+meta-analysis|n.|元分析|A meta-analysis pooled forty small trials.
+citation|n.|引用|A citation must point to the original study.
+findings|n.|研究结果|The findings apply only to adults.
+limitation|n.|局限|A clear limitation is the short follow-up.
+implication|n.|含义|The implication is that early support matters.
+specimen|n.|样本；标本|Each specimen was stored at the same temperature.
+synthesis|n.|综合|The review is a synthesis of recent work.
+theorem|n.|定理|The theorem holds only under strict conditions.
+spectrum|n.|范围；谱|Opinions sit on a spectrum, not in two camps.
+genome|n.|基因组|Mapping the genome changed medical research.
+prototype|n.|原型|The prototype is too costly for mass production.
+patent|n.|专利|The university holds the patent.
+breakthrough|n.|突破|The breakthrough came after years of failed trials.
+catalyst|n.|催化剂；促进因素|A public scandal was the catalyst for reform.
+clinical trial|n.|临床试验|The drug is still in a clinical trial.
+sample size|n.|样本量|A small sample size makes the estimate unstable.
+control group|n.|对照组|The control group received standard care.
+evidence-based|adj.|循证的|Hospitals prefer evidence-based treatments.
+statistical|adj.|统计的|The difference was not statistical noise.
+questionnaire|n.|问卷|The questionnaire avoided leading questions.
+fieldwork|n.|实地调查|Fieldwork in three villages checked the official figures.
+#4|气候与排放|高
+carbon emissions|n.|碳排放|Transport still produces rising carbon emissions.
+net zero|n.|净零排放|The city aims for net zero by 2040.
+greenhouse gas|n.|温室气体|Methane is a powerful greenhouse gas.
+fossil fuel|n.|化石燃料|Coal is the dirtiest fossil fuel in wide use.
+carbon footprint|n.|碳足迹|A long-haul flight adds heavily to a carbon footprint.
+carbon pricing|n.|碳定价|Carbon pricing makes pollution show up in the bill.
+renewable energy|n.|可再生能源|Renewable energy now undercuts new coal plants.
+ozone depletion|n.|臭氧消耗|Ozone depletion raised skin-cancer risk.
+glacier retreat|n.|冰川退缩|Glacier retreat threatens summer water supplies.
+drought|n.|干旱|A long drought cut the grain harvest.
+smog|n.|烟雾|Winter smog keeps children indoors.
+pollutant|n.|污染物|The main pollutant near the port is sulphur dioxide.
+contamination|n.|污染|Chemical contamination closed the well.
+toxic waste|n.|有毒废料|Toxic waste was dumped beyond the licensed site.
+climate refugee|n.|气候难民|Rising seas may create climate refugees.
+afforestation|n.|造林|Afforestation on bare hills slows runoff.
+deforestation|n.|毁林|Deforestation for cattle releases stored carbon.
+land degradation|n.|土地退化|Overgrazing speeds land degradation.
+soil erosion|n.|水土流失|Soil erosion follows when tree cover is removed.
+ecological footprint|n.|生态足迹|A meat-heavy diet enlarges an ecological footprint.
+greenwashing|n.|漂绿|Greenwashing lets a firm look cleaner than it is.
+circular economy|n.|循环经济|A circular economy keeps materials in use.
+methane|n.|甲烷|Leaking methane undoes gains from cleaner power.
+ocean acidification|n.|海洋酸化|Ocean acidification weakens coral skeletons.
+sea-level rise|n.|海平面上升|Sea-level rise already floods low streets.
+extreme weather|n.|极端天气|Extreme weather is no longer a rare shock.
+mitigation|n.|减缓（排放）|Mitigation cuts the gases that drive heating.
+adaptation|n.|适应（气候）|Adaptation includes higher flood walls.
+carbon sink|n.|碳汇|A growing forest acts as a carbon sink.
+carbon offset|n.|碳抵消|A cheap carbon offset may not remove real carbon.
+decarbonise|v.|脱碳|Steel makers are trying to decarbonise production.
+global warming|n.|全球变暖|Global warming shifts rainfall patterns.
+unprecedented|adj.|前所未有的|The heatwave was unprecedented in local records.
+emissions trading|n.|排放交易|Emissions trading sets a price on permits.
+particulate matter|n.|颗粒物|Fine particulate matter harms the lungs.
+heatwave|n.|热浪|A heatwave overwhelmed the city hospitals.
+desertification|n.|荒漠化|Desertification is advancing on the dry plateau.
+tipping point|n.|临界点|Scientists fear a tipping point in ice loss.
+irreversible|adj.|不可逆的|Some habitat loss is irreversible.
+carbon budget|n.|碳预算|The remaining carbon budget is small.
+#5|生态与资源|高
+biodiversity|n.|生物多样性|Road building slices through areas of high biodiversity.
+ecosystem|n.|生态系统|A drained wetland no longer functions as an ecosystem.
+habitat|n.|栖息地|The marsh is a habitat for migrating birds.
+endangered species|n.|濒危物种|The crane is an endangered species in this region.
+extinction|n.|灭绝|Hunting pushed the local subspecies toward extinction.
+fauna|n.|动物群|Island fauna evolved with few predators.
+flora|n.|植物群|Alpine flora is sensitive to warmer summers.
+conservation|n.|保护|Conservation funding restored the reed beds.
+aquifer|n.|含水层|Pumping has lowered the aquifer.
+pesticide|n.|杀虫剂|Pesticide drift killed insects beyond the field.
+biodegradable|adj.|可生物降解的|Biodegradable packaging still needs the right conditions.
+poaching|n.|偷猎|Poaching remains the main threat to the antelope.
+overfishing|n.|过度捕捞|Overfishing collapsed the coastal stock.
+coral reef|n.|珊瑚礁|A bleached coral reef supports fewer fish.
+wetland|n.|湿地|The wetland filters water before it reaches the river.
+invasive species|n.|入侵物种|An invasive species outcompeted native plants.
+keystone species|n.|关键种|Remove a keystone species and the web unravels.
+carrying capacity|n.|承载力|The pasture is beyond its carrying capacity.
+natural capital|n.|自然资本|Forests are natural capital, not free waste land.
+resource depletion|n.|资源枯竭|Resource depletion follows when extraction ignores renewal.
+water scarcity|n.|水资源短缺|Water scarcity already shapes where factories locate.
+landfill|n.|填埋场|A full landfill leaks gas for decades.
+incineration|n.|焚烧|Incineration reduces volume but can pollute air.
+sewage|n.|污水|Untreated sewage enters the bay after storms.
+agricultural runoff|n.|农业径流|Agricultural runoff feeds algal blooms.
+monoculture|n.|单一作物种植|Monoculture leaves crops open to one pest.
+reforestation|n.|重新造林|Reforestation on slopes cut landslide risk.
+sanctuary|n.|保护区|The bay is a sanctuary for wintering ducks.
+ecosystem services|n.|生态系统服务|Clean water is one of the ecosystem services of a forest.
+endemic|adj.|当地特有的|The frog is endemic to this valley.
+captive breeding|n.|人工繁育|Captive breeding kept the bird from disappearing.
+wildlife corridor|n.|野生动物廊道|A wildlife corridor links two reserves.
+overexploitation|n.|过度开发|Overexploitation of groundwater is drying wells.
+pollinator|n.|传粉者|Fewer pollinators mean weaker fruit harvests.
+mangrove|n.|红树林|Mangroves buffer villages from storm waves.
+watershed|n.|流域|Protecting the watershed protects the city tap water.
+salinity|n.|盐度|Irrigation raised soil salinity.
+virgin forest|n.|原始林|Little virgin forest remains on the island.
+soil fertility|n.|土壤肥力|Soil fertility falls when crop residues are removed.
+biodiversity hotspot|n.|生物多样性热点|The mountains are a biodiversity hotspot.
+#6|人工智能与数据|高
+artificial intelligence|n.|人工智能|Artificial intelligence already drafts routine reports.
+algorithm|n.|算法|The algorithm ranks posts by predicted clicks.
+algorithmic bias|n.|算法偏见|Algorithmic bias can reject strong applicants.
+automation|n.|自动化|Automation removed the most repetitive shifts.
+machine learning|n.|机器学习|Machine learning improves as it sees more cases.
+neural network|n.|神经网络|A neural network spotted patterns doctors missed.
+training data|n.|训练数据|Poor training data produce poor predictions.
+generative AI|n.|生成式人工智能|Generative AI can imitate a writer style.
+robotics|n.|机器人技术|Robotics is spreading from factories into warehouses.
+autonomous vehicle|n.|自动驾驶车辆|An autonomous vehicle still struggles in heavy rain.
+computer vision|n.|计算机视觉|Computer vision checks flaws on a production line.
+natural language processing|n.|自然语言处理|Natural language processing sorts thousands of comments.
+deep learning|n.|深度学习|Deep learning needs large sets of labelled examples.
+chatbot|n.|聊天机器人|A chatbot can book a simple appointment.
+surveillance capitalism|n.|监控资本主义|Surveillance capitalism profits from tracked behaviour.
+data privacy|n.|数据隐私|Data privacy rules limit what an app may store.
+encryption|n.|加密|Encryption keeps messages unreadable in transit.
+cybersecurity|n.|网络安全|Hospitals invest in cybersecurity after ransomware attacks.
+data breach|n.|数据泄露|A data breach exposed patient records.
+data sovereignty|n.|数据主权|Data sovereignty laws keep records inside the country.
+cloud computing|n.|云计算|Cloud computing lets a small firm rent server power.
+facial recognition|n.|人脸识别|Facial recognition at stations raises privacy issues.
+predictive policing|n.|预测性警务|Predictive policing can repeat old patterns of stops.
+technological unemployment|n.|技术性失业|Technological unemployment hits routine office roles.
+reskilling|n.|再技能培训|Reskilling programmes target workers aged over forty.
+human oversight|n.|人工监督|Human oversight should remain on medical decisions.
+black box|n.|黑箱|A black box model cannot explain its score.
+open source|adj.|开源的|An open source tool can be audited by outsiders.
+proprietary|adj.|专有的|The proprietary system locks the school into one vendor.
+interoperability|n.|互操作性|Poor interoperability stops hospitals sharing records.
+large language model|n.|大语言模型|A large language model can still invent a citation.
+hallucination|n.|（模型）胡编|A hallucination in a legal draft is dangerous.
+model audit|n.|模型审计|A model audit checks who the system disadvantages.
+computer vision system|n.|视觉系统|The computer vision system flags cracked rails.
+edge computing|n.|边缘计算|Edge computing processes data near the sensor.
+synthetic data|n.|合成数据|Synthetic data can train a model without real faces.
+algorithmic transparency|n.|算法透明|Algorithmic transparency means publishing the main rules.
+human-in-the-loop|phr.|人在回路中|A human-in-the-loop design stops fully automatic bans.
+digital twin|n.|数字孪生|A digital twin of the bridge predicts stress.
+compute power|n.|算力|Training the model consumed huge compute power.
+#7|数字社会|高
+digital divide|n.|数字鸿沟|The digital divide leaves rural pupils without live classes.
+misinformation|n.|错误信息|Misinformation spreads faster than a correction.
+disinformation|n.|蓄意虚假信息|Disinformation is planted to mislead voters.
+media literacy|n.|媒体素养|Media literacy lessons teach students to check sources.
+clickbait|n.|标题党|Clickbait rewards outrage rather than accuracy.
+echo chamber|n.|回声室|An echo chamber repeats one view until it feels normal.
+filter bubble|n.|过滤气泡|A filter bubble hides opposing arguments.
+content moderation|n.|内容审核|Content moderation cannot read every post by hand.
+fact-checking|n.|事实核查|Fact-checking desks correct viral claims.
+censorship|n.|审查|Broad censorship can silence fair criticism too.
+anonymity|n.|匿名|Anonymity protects whistleblowers and also abusers.
+digital footprint|n.|数字足迹|A digital footprint is hard to erase.
+screen time|n.|屏幕时间|High screen time is linked with shorter sleep.
+online harassment|n.|网络骚扰|Online harassment drives some writers off platforms.
+informed consent|n.|知情同意|Informed consent should come before data are sold.
+digital literacy|n.|数字素养|Digital literacy includes knowing how a feed is ranked.
+e-commerce|n.|电子商务|E-commerce has emptied some high streets.
+gig economy|n.|零工经济|Gig economy drivers often lack sick pay.
+attention economy|n.|注意力经济|The attention economy treats time as the product.
+deepfake|n.|深度伪造|A deepfake video can fake a politician speech.
+phishing|n.|网络钓鱼|Phishing emails imitate a bank message.
+identity theft|n.|身份盗用|Identity theft often starts with a leaked password.
+two-factor authentication|n.|双重认证|Two-factor authentication blocks many account takeovers.
+net neutrality|n.|网络中立|Net neutrality stops providers favouring their own video.
+digital detox|n.|数字戒断|A digital detox week is hard to sustain.
+doomscrolling|n.|厄运刷屏|Doomscrolling at night worsens anxiety.
+algorithmic feed|n.|算法信息流|An algorithmic feed pushes what holds attention.
+user-generated content|n.|用户生成内容|User-generated content is cheap and hard to check.
+paywall|n.|付费墙|A paywall keeps reporting alive but limits access.
+online discourse|n.|网络讨论|Online discourse turns harsh when names are hidden.
+polarisation|n.|两极分化|Polarisation makes compromise look like betrayal.
+obsolete|adj.|过时的|Paper maps are not obsolete in a power cut.
+virtual reality|n.|虚拟现实|Virtual reality lets trainees practise a risky task.
+augmented reality|n.|增强现实|Augmented reality can overlay repair steps on a machine.
+streaming service|n.|流媒体服务|A streaming service replaced the local video shop.
+subscription model|n.|订阅模式|A subscription model charges every month.
+connectivity|n.|连通性|Poor connectivity makes remote work impossible.
+digital infrastructure|n.|数字基础设施|Digital infrastructure now includes fibre and data centres.
+smartphone dependence|n.|智能手机依赖|Smartphone dependence shows up when the battery dies.
+cyberbullying|n.|网络霸凌|Cyberbullying follows children into the home.
+#8|教育制度|高
+curriculum|n.|课程体系|The curriculum still gives little time to statistics.
+pedagogy|n.|教学法|The pedagogy puts discussion before lectures.
+syllabus|n.|教学大纲|The syllabus lists every assessed topic.
+compulsory education|n.|义务教育|Compulsory education ends at sixteen in that country.
+tertiary education|n.|高等教育|Tertiary education expanded faster than graduate jobs.
+vocational training|n.|职业培训|Vocational training leads more quickly to a trade.
+scholarship|n.|奖学金|A scholarship covered her tuition.
+tuition fees|n.|学费|Tuition fees deter some low-income applicants.
+undergraduate|n.|本科生|Undergraduate numbers rose after the new campus opened.
+postgraduate|n.|研究生|Postgraduate places are concentrated in two cities.
+dissertation|n.|学位论文|The dissertation must state its limits.
+seminar|n.|研讨课|A seminar works only if students have read the text.
+accreditation|n.|认证|The college lost accreditation after the inspection.
+inclusive education|n.|全纳教育|Inclusive education teaches disabled pupils in ordinary classes.
+attainment gap|n.|成绩差距|The attainment gap between districts is widening.
+dropout rate|n.|辍学率|The dropout rate spikes in the first university year.
+extracurricular|adj.|课外的|Extracurricular sport is the first cut when budgets fall.
+prerequisite|n.|先修条件|Calculus is a prerequisite for this module.
+benchmark|n.|基准|The test is a benchmark for language admission.
+standardised testing|n.|标准化考试|Standardised testing narrows what teachers dare to teach.
+widening participation|n.|扩大参与|Widening participation aims to enrol poorer students.
+curriculum reform|n.|课程改革|Curriculum reform stalled after the pilot.
+learning outcomes|n.|学习成果|Learning outcomes must be observable, not vague.
+academic rigour|n.|学术严谨|Online courses are doubted for lack of academic rigour.
+rote learning|n.|死记硬背|Rote learning produces scores without understanding.
+critical thinking|n.|批判性思维|Critical thinking means testing a claim, not just doubting it.
+holistic education|n.|全人教育|Holistic education includes health and the arts.
+apprenticeship|n.|学徒制|An apprenticeship mixes paid work with classes.
+literacy rate|n.|识字率|The literacy rate hides weak reading among adults.
+numeracy|n.|计算能力|Poor numeracy limits everyday money decisions.
+early childhood education|n.|幼儿教育|Early childhood education has a long payoff.
+selective school|n.|选拔性学校|A selective school admits by exam score.
+comprehensive school|n.|综合学校|A comprehensive school takes pupils of all abilities.
+student loan|n.|学生贷款|A student loan is repaid only above an income threshold.
+bursary|n.|助学金|A bursary paid her rent in the first year.
+admissions|n.|招生|Admissions offices weigh grades and context.
+quota|n.|名额|A regional quota reserves seats for remote provinces.
+affirmative action|n.|平权措施|Affirmative action is meant to offset unequal schooling.
+elite university|n.|精英大学|An elite university still draws mostly wealthy applicants.
+grant|n.|助学金；拨款|A maintenance grant was replaced by a loan.
+#9|学习与学术规范|高
+plagiarism|n.|抄袭|Plagiarism includes patched text without quotation marks.
+paraphrase|v.|改写|Paraphrase the idea and still cite the source.
+originality|n.|原创性|Originality is more than a new adjective.
+peer assessment|n.|同伴评估|Peer assessment teaches students to judge an argument.
+formative assessment|n.|形成性评价|Formative assessment guides learning before the final mark.
+summative assessment|n.|终结性评价|Summative assessment decides the grade.
+metacognition|n.|元认知|Metacognition is noticing how you learn.
+autonomous learning|n.|自主学习|Autonomous learning fails without clear goals.
+collaborative learning|n.|合作学习|Collaborative learning collapses if one person does the work.
+cognitive load|n.|认知负荷|Dense slides raise cognitive load.
+aptitude|n.|禀赋|Aptitude for music is not the same as practice time.
+language proficiency|n.|语言水平|Language proficiency is only one admission factor.
+competence|n.|能力|Clinical competence is tested on real cases.
+innate ability|n.|先天能力|Innate ability explains less than years of practice.
+nurture|v.|培养|Good schools nurture persistence as well as knowledge.
+scaffolding|n.|支架式支持|Scaffolding is removed as the learner copes alone.
+knowledge retention|n.|知识保持|Cramming gives weak knowledge retention.
+conceptual understanding|n.|概念理解|Conceptual understanding beats memorised steps.
+lifelong learning|n.|终身学习|Lifelong learning is now a labour-market necessity.
+distance learning|n.|远程学习|Distance learning needs self-discipline and bandwidth.
+blended learning|n.|混合式学习|Blended learning mixes campus days with online tasks.
+procrastination|n.|拖延|Procrastination grows when the task feels vague.
+academic burnout|n.|学业倦怠|Academic burnout shows up as empty effort.
+workload|n.|课业负担|The workload left no time for paid work.
+supervision|n.|导师指导|Close supervision prevents a project drifting.
+tutorial|n.|辅导课|A tutorial is where weak arguments get challenged.
+lecture|n.|讲座|A lecture cannot replace reading.
+laboratory practical|n.|实验课|A laboratory practical tests a method, not a speech.
+note-taking|n.|记笔记|Note-taking by hand slows the pace and aids memory.
+revision|n.|复习|Revision works better in short, spaced sessions.
+cramming|n.|临时抱佛脚|Cramming the night before rarely sticks.
+contract cheating|n.|代写作弊|Contract cheating means paying someone to write the essay.
+academic misconduct|n.|学术不端|Academic misconduct includes fabricated data.
+referencing|n.|参考文献著录|Referencing lets a reader find the source.
+quotation|n.|引文|A long quotation still needs your own analysis.
+learning strategy|n.|学习策略|A learning strategy should match the exam type.
+self-regulated learning|n.|自我调节学习|Self-regulated learning includes planning and checking.
+feedback loop|n.|反馈循环|A short feedback loop corrects errors early.
+academic writing|n.|学术写作|Academic writing prefers precise verbs to empty ones.
+source evaluation|n.|来源评估|Source evaluation asks who paid for the study.
+#10|政府与治理|高
+democracy|n.|民主|A democracy needs more than an election day.
+bureaucracy|n.|官僚体系|Bureaucracy slowed the building permit for a year.
+sovereignty|n.|主权|The treaty pools some sovereignty on trade rules.
+referendum|n.|公投|The referendum split the country almost evenly.
+legislation|n.|立法|New legislation caps political donations.
+constitution|n.|宪法|The constitution limits what a minister may order.
+welfare state|n.|福利国家|The welfare state funds pensions and basic care.
+accountability|n.|问责|Accountability fails if spending is not published.
+transparency|n.|透明度|Transparency means publishing contracts, not slogans.
+diplomacy|n.|外交|Quiet diplomacy avoided a public rupture.
+sanction|n.|制裁|A sanction hurt households more than leaders.
+ratify|v.|批准（条约）|Parliament has yet to ratify the agreement.
+ideology|n.|意识形态|Ideology blocked a compromise on tax.
+census|n.|人口普查|The census undercounted renters in shared flats.
+devolution|n.|权力下放|Devolution gave the region control of schools.
+mandate|n.|授权；民意基础|A narrow win is a weak mandate for a radical plan.
+coalition|n.|联合政府|The coalition collapsed over the budget.
+propaganda|n.|宣传|Wartime propaganda simplified the enemy.
+embargo|n.|禁运|The embargo stopped oil exports.
+bilateral|adj.|双边的|A bilateral deal left other partners outside.
+governance|n.|治理|Weak governance shows up as unpaid contractors.
+civic duty|n.|公民义务|Jury service is treated as a civic duty.
+public sector|n.|公共部门|The public sector employs most teachers and nurses.
+electorate|n.|选民全体|The electorate punished the rise in fuel tax.
+regulation|n.|监管|Light regulation let unsafe factories continue.
+authoritarian|adj.|威权的|An authoritarian government censors opposition media.
+legislature|n.|立法机关|The legislature rejected the emergency bill.
+judiciary|n.|司法机构|An independent judiciary can strike down a law.
+executive|n.|行政部门|The executive drafts the budget.
+separation of powers|n.|分权|Separation of powers stops one branch ruling alone.
+civil service|n.|公务员体系|The civil service stays when ministers change.
+lobbying|n.|游说|Lobbying by energy firms shaped the draft.
+petition|n.|请愿|The petition forced a debate in parliament.
+voter turnout|n.|投票率|Voter turnout was lowest among young renters.
+checks and balances|n.|制衡|Checks and balances slow rash decisions.
+oversight|n.|监督|Parliamentary oversight of the agency is weak.
+decree|n.|法令|The decree took effect the next morning.
+constitutional right|n.|宪法权利|A search without a warrant breached a constitutional right.
+public spending|n.|公共支出|Public spending on rail has fallen in real terms.
+policy reform|n.|政策改革|Policy reform stalled once the costs became clear.

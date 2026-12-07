@@ -1,0 +1,410 @@
+#科学研究
+laboratory|n.|实验室|The sample stays in the laboratory.
+scientist|n.|科学家|The scientist published the result.
+observation|n.|观察|Careful observation came before the theory.
+microscope|n.|显微镜|A microscope showed the cells.
+telescope|n.|望远镜|The telescope sits on a dry hill.
+particle|n.|粒子|A particle is smaller than a cell.
+atom|n.|原子|An atom has a dense centre.
+molecule|n.|分子|A water molecule has three atoms.
+gene|n.|基因|The gene affects eye colour.
+genetic|adj.|基因的|Genetic tests can guide treatment.
+mutation|n.|突变|A mutation changed the plant's colour.
+organism|n.|生物体|Every organism needs energy.
+clone|v.|克隆|Scientists can clone some animals.
+breakthrough|n.|突破|The breakthrough came after years of failure.
+invention|n.|发明|The invention made the work safer.
+placebo|n.|安慰剂|Half the group received a placebo.
+graph|n.|图表|The graph shows a steady rise.
+median|n.|中位数|The median age is thirty-four.
+outlier|n.|异常值|One outlier pulled the average up.
+probability|n.|概率|The probability of rain is high.
+replicate|v.|重复验证|Other labs failed to replicate the result.
+falsify|v.|伪造|Nobody may falsify the data.
+apparatus|n.|仪器|The apparatus must be clean.
+catalyst|n.|催化剂|A catalyst speeds the reaction.
+alloy|n.|合金|The bridge uses a light alloy.
+gravity|n.|重力|Gravity pulls the ball down.
+friction|n.|摩擦|Friction slows the sliding box.
+velocity|n.|速度|Velocity includes speed and direction.
+planet|n.|行星|The planet orbits a small star.
+eclipse|n.|食|The eclipse darkened the afternoon.
+galaxy|n.|星系|Our galaxy contains billions of stars.
+astronomy|n.|天文学|Astronomy explains the night sky.
+geology|n.|地质学|Geology studies rocks and earthquakes.
+specimen|n.|标本|The specimen was labelled and stored.
+measurement|n.|测量|Each measurement was taken twice.
+causal|adj.|因果的|They looked for a causal link.
+curve|n.|曲线|The curve rises and then flattens.
+peak|n.|峰值|The graph shows a peak in July.
+control group|phr.|对照组|The control group received no treatment.
+DNA|n.|脱氧核糖核酸|DNA samples showed a mutation.
+#动物与自然
+mammal|n.|哺乳动物|A whale is a mammal, not a fish.
+reptile|n.|爬行动物|The reptile needs heat from the sun.
+amphibian|n.|两栖动物|The amphibian lives in water and on land.
+prey|n.|猎物|The bird dives for its prey.
+carnivore|n.|食肉动物|A carnivore cannot live on grass.
+herbivore|n.|食草动物|The herbivore grazes at dawn.
+hibernate|v.|冬眠|Bears hibernate through the cold months.
+offspring|n.|后代|The bird feeds its offspring.
+captivity|n.|圈养|Animals born in captivity may not hunt.
+wildlife|n.|野生动物|Wildlife crosses the road at dusk.
+instinct|n.|本能|Instinct tells the bird where to nest.
+territory|n.|领地|The cat defends a small territory.
+herd|n.|兽群|The herd moved toward the river.
+marine|adj.|海洋的|Marine life suffers when the water warms.
+tide|n.|潮汐|The tide uncovered the rocks.
+cliff|n.|悬崖|The path runs along the cliff.
+valley|n.|山谷|Fog filled the valley at dawn.
+summit|n.|顶峰|They reached the summit before noon.
+desert|n.|沙漠|The desert is cold at night.
+rainforest|n.|雨林|The rainforest stays wet all year.
+canopy|n.|树冠层|Monkeys travel through the canopy.
+trunk|n.|树干|The trunk is too wide to hug.
+pollen|n.|花粉|Bees carry pollen from flower to flower.
+photosynthesis|n.|光合作用|Photosynthesis turns light into food.
+oxygen|n.|氧气|Plants release oxygen.
+hurricane|n.|飓风|The hurricane damaged the coast.
+monsoon|n.|季风|The monsoon arrives in June.
+temperate|adj.|温带的|Temperate forests lose their leaves.
+iceberg|n.|冰山|The iceberg was larger than the ship.
+melt|v.|融化|Ice on the lake will melt in April.
+nest|n.|巢|The nest sits high in the tree.
+breed|v.|繁殖|These birds breed in spring.
+tame|adj.|驯服的|The tame fox still kept its distance.
+flock|n.|鸟群|A flock crossed the field.
+cave|n.|洞穴|The cave stays cool in summer.
+dune|n.|沙丘|Wind reshapes the dune.
+undergrowth|n.|下层灌木|Undergrowth hid the path.
+bark|n.|树皮|The bark peeled after the fire.
+nectar|n.|花蜜|Bees collect nectar.
+gale|n.|大风|A gale closed the ferry.
+#农业与粮食
+agriculture|n.|农业|Agriculture employs most of the region.
+farmer|n.|农民|The farmer checks the fields at dawn.
+crop|n.|作物|The crop failed after the dry month.
+yield|n.|产量|Dry weather cut the wheat yield.
+harvest|n.|收成|The harvest starts when the grain is dry.
+sow|v.|播种|They sow the seed in March.
+plough|v.|犁地|Horses used to plough this field.
+soil|n.|土壤|Rich soil holds water longer.
+livestock|n.|牲畜|Livestock need shade in summer.
+cattle|n.|牛|Cattle gathered near the gate.
+poultry|n.|家禽|Poultry includes chickens and ducks.
+pasture|n.|牧场|The pasture is green after the rain.
+graze|v.|吃草|Sheep graze on the hill.
+slaughter|n.|屠宰|The slaughter follows strict rules.
+humane|adj.|人道的|A humane method reduces suffering.
+free-range|adj.|散养的|Free-range hens leave the shed.
+monoculture|n.|单一种植|Monoculture makes a field easier to lose.
+subsistence|n.|仅够糊口|Subsistence farming leaves little to sell.
+famine|n.|饥荒|Famine followed two failed harvests.
+wheat|n.|小麦|Wheat grows on the flat land.
+maize|n.|玉米|Maize needs both sun and water.
+rot|v.|腐烂|Fruit will rot if it stays wet.
+food miles|phr.|食物里程|Food miles rise when fruit is flown in.
+certification|n.|认证|Certification shows how the food was grown.
+origin|n.|产地|The label states the origin.
+countryside|n.|乡村|The countryside empties in winter.
+mechanise|v.|机械化|Farms mechanise to save labour.
+tractor|n.|拖拉机|The tractor stuck in the mud.
+canal|n.|运河|The canal carries water to the fields.
+pest|n.|害虫|A pest ate the young leaves.
+blight|n.|枯萎病|Blight destroyed the potato crop.
+arable|adj.|可耕种的|Arable land is scarce on the slope.
+barren|adj.|贫瘠的|The barren field grew almost nothing.
+cultivate|v.|耕种|They cultivate rice in the valley.
+cage|n.|笼子|The hens are no longer kept in a cage.
+hamlet|n.|小村庄|The hamlet has twelve houses.
+barley|n.|大麦|Barley is used for bread and feed.
+pump|n.|水泵|A pump brings water from the well.
+well|n.|水井|The village well runs dry in August.
+village|n.|村庄|The village market is on Thursdays.
+#建筑与空间
+architect|n.|建筑师|The architect kept the old front wall.
+masonry|n.|砌筑|The masonry is local stone.
+blueprint|n.|蓝图|The blueprint shows every room.
+layout|n.|布局|The layout makes the kitchen easier to use.
+beam|n.|梁|A steel beam supports the roof.
+pillar|n.|柱子|A stone pillar holds the arch.
+cement|n.|水泥|Cement binds the bricks.
+brick|n.|砖|The brick wall is a hundred years old.
+steel|n.|钢|Steel frames the new station.
+facade|n.|立面|The facade was cleaned, not rebuilt.
+staircase|n.|楼梯|The staircase is steep and narrow.
+foyer|n.|门厅|Visitors wait in the foyer.
+ventilation|n.|通风|Poor ventilation made the room stuffy.
+acoustics|n.|音响效果|The acoustics suit a small choir.
+soundproof|adj.|隔音的|The studio is soundproof.
+ornament|n.|装饰|The ornament is beautiful but useless.
+interior|n.|室内|The interior uses pale wood.
+debris|n.|碎片|Debris blocked the entrance.
+scaffold|n.|脚手架|Scaffold covered the front of the building.
+contractor|n.|承包商|The contractor finished a week late.
+permit|n.|许可证|The permit allows work to start.
+hazard|n.|隐患|A loose cable is a hazard.
+evacuation|n.|疏散|The evacuation took twelve minutes.
+ramp|n.|坡道|A ramp replaces the step.
+escalator|n.|自动扶梯|The escalator was out of order.
+office tower|phr.|办公高楼|The office tower empties at six.
+monument|n.|纪念碑|The monument lists the names.
+parkland|n.|公园绿地|Parkland cools a hot street.
+fountain|n.|喷泉|The fountain is turned off in winter.
+double glazing|phr.|双层玻璃|Double glazing keeps the heat in.
+thermostat|n.|恒温器|The thermostat is set to nineteen degrees.
+heating|n.|供暖|The heating stays on until April.
+ceiling|n.|天花板|The ceiling is high and bright.
+roof|n.|屋顶|The roof leaked after the storm.
+atrium|n.|中庭|Light falls through the atrium.
+glare|n.|眩光|Glare from the glass hurt their eyes.
+decorate|v.|装饰|They decorate the hall for the concert.
+exterior|n.|外部|The exterior is plain grey stone.
+surveyor|n.|测量师|A surveyor checked the cracked wall.
+plaza|n.|广场|The plaza fills at lunchtime.
+#运动与休闲
+onlooker|n.|旁观者|An onlooker blocked the view.
+arena|n.|场馆|The arena holds forty thousand people.
+pitch|n.|球场|The pitch was too wet to play.
+umpire|n.|裁判|The umpire stopped the game.
+trainer|n.|教练|The trainer changed the plan at half-time.
+opponent|n.|对手|The opponent was taller and faster.
+defeat|n.|失败|The defeat ended a long winning run.
+victory|n.|胜利|The victory was narrow.
+champion|n.|冠军|The champion defended the title.
+medal|n.|奖牌|She won a medal in the relay.
+sprain|n.|扭伤|A sprain kept him out for a month.
+doping|n.|使用兴奋剂|Doping led to a ban.
+foul|n.|犯规|The foul was inside the area.
+tactic|n.|战术|The tactic was to defend deep.
+striker|n.|前锋|The striker scored in the last minute.
+fan|n.|球迷|Fans waited outside the stadium.
+mascot|n.|吉祥物|The mascot is a red bird.
+sponsor|n.|赞助商|The sponsor paid for the kit.
+commentator|n.|解说员|The commentator described every pass.
+replay|n.|回放|The replay showed a clear foul.
+hobbyist|n.|业余爱好者|The hobbyist trains twice a week.
+elite|adj.|精英的|Elite athletes manage sleep carefully.
+grassroots|adj.|基层的|Grassroots clubs need more pitches.
+kit|n.|运动装备|The team wore a red kit.
+hike|v.|徒步|We hike before the heat rises.
+trail|n.|小路|The trail is marked in yellow.
+camping|n.|露营|Camping is cheap if the weather holds.
+tent|n.|帐篷|The tent leaked in the rain.
+leisure|n.|闲暇|Leisure time shrank after the new job.
+hobby|n.|爱好|Gardening is her only hobby.
+pastime|n.|消遣|Chess is a quiet pastime.
+rink|n.|溜冰场|The rink opens at ten.
+track|n.|跑道|She trains on the indoor track.
+teammate|n.|队友|A teammate passed the ball early.
+score|n.|比分|The final score was two to one.
+draw|n.|平局|The match ended in a draw.
+muscle|n.|肌肉|The muscle ached after the climb.
+warm up|phr.|热身|Players warm up for fifteen minutes.
+stretch|v.|拉伸|Stretch after the run, not only before.
+barbecue|n.|烧烤|The barbecue was cancelled when it rained.
+#旅游与见闻
+holidaymaker|n.|度假者|The holidaymaker asked for the old town.
+tourism|n.|旅游业|Tourism employs half the island.
+sightseeing|n.|观光|Sightseeing filled the first day.
+attraction|n.|景点|The main attraction is the castle.
+brochure|n.|宣传册|The brochure shows the summer prices.
+guidebook|n.|旅游指南|The guidebook is ten years out of date.
+off-season|phr.|淡季|Off-season rooms are half the price.
+souvenir|n.|纪念品|The souvenir was made locally.
+vista|n.|远景|The vista opened after the last bend.
+panorama|n.|全景|A panorama of the bay opened below.
+coast|n.|海岸|The coast is rocky, not sandy.
+island|n.|岛|The island has one small harbour.
+peninsula|n.|半岛|The peninsula is busy in August.
+cruise|n.|邮轮旅行|The cruise stops at three ports.
+voyage|n.|航行|The voyage took six weeks.
+passport|n.|护照|Her passport expires next month.
+backpack|n.|背包|A backpack is enough for a week.
+hostel|n.|旅舍|The hostel has a shared kitchen.
+resort|n.|度假村|The resort faces the beach.
+timezone|n.|时区|The timezone difference is eight hours.
+haggle|v.|讨价还价|People haggle in the market, not in the shop.
+eco-tourism|n.|生态旅游|Eco-tourism limits the number of visitors.
+homestay|n.|寄宿家庭|The homestay included breakfast.
+culture shock|phr.|文化冲击|Culture shock faded after two weeks.
+homesickness|n.|想家|Homesickness hit on the third night.
+adventure|n.|冒险|The adventure sounded better in the brochure.
+embassy|n.|大使馆|The embassy can replace a lost passport.
+ruin|n.|遗迹|The ruin dates from the twelfth century.
+excavation|n.|发掘|The excavation uncovered a floor.
+artefact|n.|文物|Each artefact was photographed.
+check-in|n.|入住办理|Check-in starts at three.
+reception|n.|前台|Reception is on the ground floor.
+sunrise|n.|日出|Sunrise over the ridge was worth the climb.
+sunset|n.|日落|Sunset turned the water gold.
+bay|n.|海湾|The bay is sheltered from the wind.
+airline|n.|航空公司|The airline changed the gate.
+emergency|n.|紧急情况|In an emergency, call the local number.
+consulate|n.|领事馆|The consulate is closed on Sunday.
+phrasebook|n.|常用语手册|A phrasebook helped with the menu.
+fully booked|phr.|订满的|The hotel is fully booked in July.
+#历史与变迁
+ancient|adj.|古代的|The ancient wall still stands.
+medieval|adj.|中世纪的|The medieval street is too narrow for cars.
+century|n.|世纪|The bridge was built in the last century.
+era|n.|时代|The steam era changed how people travelled.
+empire|n.|帝国|The empire traded across three continents.
+monarchy|n.|君主制|The monarchy has limited power.
+republic|n.|共和国|The republic replaced the old kingdom.
+colonial|adj.|殖民的|Colonial rule ended after the war.
+independence|n.|独立|Independence came in 1960.
+uprising|n.|起义|The uprising began in the capital.
+treaty|n.|条约|The treaty ended the fighting.
+alliance|n.|同盟|The alliance lasted twenty years.
+invade|v.|入侵|Armies invade when talks fail.
+conquest|n.|征服|The conquest redrew the map.
+surrender|v.|投降|The city chose to surrender.
+civilian|n.|平民|Civilians left before the battle.
+fortress|n.|要塞|The fortress guards the river mouth.
+archive|n.|档案馆|The letter is kept in the archive.
+chronicle|n.|编年史|The chronicle records each flood.
+fossil|n.|化石|The fossil is of a small fish.
+commemorate|v.|纪念|A stone commemorates the miners.
+anniversary|n.|周年|The anniversary is marked with silence.
+memorial|n.|纪念馆|The memorial lists every name.
+inscription|n.|铭文|The inscription is worn but readable.
+settler|n.|定居者|The first settler arrived by ship.
+frontier|n.|边疆|The frontier moved west each decade.
+flourish|v.|繁荣|Trade made the port flourish.
+industrialisation|n.|工业化|Industrialisation pulled people into cities.
+plague|n.|瘟疫|The plague emptied whole streets.
+suffrage|n.|选举权|Suffrage was extended to all adults.
+abolition|n.|废除|Abolition ended the trade in people.
+slavery|n.|奴隶制|Slavery was defended, then outlawed.
+eyewitness|n.|目击者|An eyewitness described the fire.
+chronology|n.|年表|The chronology puts the events in order.
+kingdom|n.|王国|The kingdom split into two.
+battle|n.|战役|The battle lasted one day.
+weapon|n.|武器|The weapon was buried with the soldier.
+castle|n.|城堡|The castle overlooks the valley.
+plaque|n.|牌匾|A plaque marks the writer's house.
+movement|n.|运动|The movement called for equal pay.
+#价值与伦理
+moral|adj.|道德的|A moral choice is not always easy.
+morality|n.|道德|Morality is taught at home and at school.
+value|n.|价值观|The school treats respect as a core value.
+conscience|n.|良心|His conscience would not let him stay silent.
+obligation|n.|义务|There is an obligation to report the danger.
+fairness|n.|公平|Fairness means the same rule for everyone.
+equality|n.|平等|Equality in pay is still uneven.
+honesty|n.|诚实|Honesty saved more time than a lie.
+deception|n.|欺骗|The deception was discovered later.
+sacrifice|n.|牺牲|The sacrifice was time, not money.
+altruism|n.|利他|Altruism explains why strangers help.
+selfish|adj.|自私的|A selfish act ignored the shared cost.
+greed|n.|贪婪|Greed pushed the price too high.
+cruelty|n.|残忍|Cruelty toward animals is illegal.
+dignity|n.|尊严|Every patient deserves dignity.
+humiliation|n.|羞辱|Public humiliation does not teach a lesson.
+honour|n.|荣誉|He accepted the honour for the whole team.
+renown|n.|名望|Local renown took years to build.
+prestige|n.|声望|Prestige does not equal skill.
+hypocrisy|n.|虚伪|Hypocrisy is saying one thing and doing another.
+revenge|n.|报复|Revenge made the conflict worse.
+mercy|n.|仁慈|The judge showed mercy.
+dilemma|n.|两难|The dilemma was safety against speed.
+harm|n.|伤害|The chemical can harm river fish.
+virtue|n.|美德|Patience is a quiet virtue.
+vice|n.|恶习|Gambling became a vice he could not hide.
+resist|v.|抵制|She tried to resist the offer.
+heartfelt|adj.|由衷的|The thanks were heartfelt.
+shame|n.|羞耻|Public shame stopped him from returning.
+promise|n.|承诺|He made a promise to call every week.
+cowardice|n.|怯懦|Silence in that moment looked like cowardice.
+blame|v.|责备|Do not blame the newest member.
+excuse|n.|借口|Tiredness is an excuse, not a reason.
+free will|phr.|自由意志|Free will means the choice was really his.
+utilitarian|adj.|功利主义的|A utilitarian view counts the total benefit.
+greater good|phr.|更大利益|They argued it served the greater good.
+immoral|adj.|不道德的|Cheating in the test is immoral.
+impartial|adj.|公正的|An impartial judge hears both sides.
+choice|n.|选择|Students have a choice of three electives.
+second chance|phr.|第二次机会|A second chance is not the same as no rule.
+#高分动词
+absorb|v.|吸收|Dry soil can absorb little rain.
+accomplish|v.|完成|She accomplished the task before noon.
+accuse|v.|指控|Do not accuse someone without proof.
+admit|v.|承认|He admitted that the plan was weak.
+advise|v.|建议|Doctors advise a short walk each day.
+aggravate|v.|加剧|Shouting will only aggravate the dispute.
+amplify|v.|放大|A microphone can amplify a quiet voice.
+apply|v.|申请；应用|They apply for the grant in March.
+appoint|v.|任命|The board will appoint a new director.
+approve|v.|批准|The council did not approve the plan.
+arise|v.|出现|Problems arise when the rules are unclear.
+arouse|v.|引起|The speech did not arouse much interest.
+arrange|v.|安排|We can arrange a later meeting.
+attempt|v.|试图|They attempt the climb only in clear weather.
+attract|v.|吸引|Low fares attract more passengers.
+avoid|v.|避免|Avoid the centre during the parade.
+award|v.|授予|The school will award the prize on Friday.
+ban|v.|禁止|The city may ban cars from that street.
+belong|v.|属于|The book belongs in the reference room.
+boost|v.|提升|A short break can boost concentration.
+borrow|v.|借入|Students may borrow three books.
+broaden|v.|拓宽|Travel can broaden the way you see a problem.
+capture|v.|捕捉；记录|The photo failed to capture the scale.
+cater|v.|迎合|The menu can cater for several diets.
+chase|v.|追逐|Do not chase a trend that will fade.
+cherish|v.|珍惜|They cherish the time with grandparents.
+circulate|v.|流传|Rumours circulate faster than corrections.
+claim|v.|声称|The advert claims the drink is healthy.
+classify|v.|分类|Classify the waste before you throw it out.
+combine|v.|结合|Combine a fact with a short example.
+reassure|v.|使安心|A friend tried to reassure her.
+compare|v.|比较|Compare the two offers before you sign.
+compel|v.|迫使|The evidence did not compel a new vote.
+grasp|v.|理解|It took time to grasp the diagram.
+condemn|v.|谴责|Leaders condemn the attack.
+confront|v.|面对|She had to confront the mistake.
+confuse|v.|使困惑|Similar names confuse new students.
+associate|v.|把……联系起来|People associate the city with rain.
+consider|v.|考虑|Consider the cost before you agree.
+consolidate|v.|巩固|Use Friday to consolidate what you learned.
+#高分形容词
+abundant|adj.|丰富的|Fish were once abundant in the bay.
+ample|adj.|充足的|There is ample time to check the work.
+severe|adj.|严重的|The storm caused severe damage.
+drastic|adj.|剧烈的|A drastic cut would close the service.
+gradual|adj.|逐渐的|The change was gradual, not sudden.
+abrupt|adj.|突然的|The meeting came to an abrupt end.
+rapid|adj.|迅速的|Rapid growth strained the roads.
+vivid|adj.|生动的|A vivid example is easier to remember.
+tedious|adj.|乏味冗长的|The tedious form took an hour.
+detrimental|adj.|有害的|Noise is detrimental to sleep.
+favourable|adj.|有利的|The review was favourable.
+adverse|adj.|不利的|Adverse weather delayed the harvest.
+profound|adj.|深远的|The change had a profound effect.
+superficial|adj.|表面的|A superficial reading misses the point.
+thorough|adj.|彻底的|A thorough check found the error.
+notable|adj.|值得注意的|There was a notable drop in crime.
+mediocre|adj.|平庸的|A mediocre plan wastes a good idea.
+inferior|adj.|较差的|The copy is inferior to the original.
+superior|adj.|更好的|The new route is superior in winter.
+excessive|adj.|过度的|Excessive sugar was the main problem.
+moderate|adj.|适度的|Moderate exercise is enough for most people.
+vast|adj.|巨大的|A vast area is still unfarmed.
+permanent|adj.|永久的|The move is permanent.
+urgent|adj.|紧急的|The repair is urgent.
+trivial|adj.|琐碎的|The error looks trivial but changes the total.
+vital|adj.|至关重要的|Clean water is vital.
+indispensable|adj.|不可或缺的|A map is indispensable in the old town.
+eager|adj.|热切的|Students were eager to start.
+prone|adj.|易于……的|The road is prone to ice.
+susceptible|adj.|易受影响的|Young children are susceptible to the virus.
+vulnerable|adj.|脆弱的|Older residents are vulnerable in a heatwave.
+robust|adj.|强健的；稳健的|The bridge is robust enough for lorries.
+outmoded|adj.|过时的|The outmoded map missed the new road.
+conventional|adj.|传统的|A conventional oven takes longer.
+extreme|adj.|极端的|Extreme heat closed the schools.
+subjective|adj.|主观的|Taste is subjective.
+dubious|adj.|可疑的|The claim is dubious.
+feasible|adj.|可行的|The plan is feasible if the budget holds.
+sophisticated|adj.|复杂精妙的|The tool looks simple but is sophisticated.
+tangible|adj.|切实的|They wanted a tangible result, not a slogan.

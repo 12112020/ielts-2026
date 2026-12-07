@@ -1,0 +1,410 @@
+#政府与法律
+governance|n.|治理|Good governance keeps the rules public.
+minister|n.|部长|The minister visited the flooded town.
+cabinet|n.|内阁|The cabinet meets every Tuesday.
+election|n.|选举|The election is in May.
+ballot|n.|选票|Mark one name on the ballot.
+vote|v.|投票|Citizens vote for a local council.
+turnout|n.|投票率|Turnout was low among young people.
+constituency|n.|选区|She represents a rural constituency.
+manifesto|n.|竞选纲领|The manifesto promised more nurses.
+opposition|n.|反对党|The opposition attacked the new tax.
+coalition|n.|联合政府|A coalition was formed after the election.
+referendum|n.|公投|The referendum asked one clear question.
+constitution|n.|宪法|The constitution limits the leader's power.
+bill|n.|法案|The bill passed by a small margin.
+lobby|v.|游说|Farmers lobby for a higher price.
+politician|n.|政治人物|The politician avoided the question.
+corruption|n.|腐败|Corruption slowed the building project.
+bribery|n.|贿赂|Bribery is a crime in public office.
+scandal|n.|丑闻|The scandal forced him to resign.
+red tape|phr.|繁文缛节|Red tape delayed the permit.
+official|n.|官员|An official checked the forms.
+mayor|n.|市长|The mayor opened the new library.
+council|n.|地方议会|The council voted to repair the bridge.
+tax|n.|税|The tax on tobacco rose again.
+taxpayer|n.|纳税人|Taxpayers fund the public hospital.
+budget|n.|预算|The budget includes more money for buses.
+surplus|n.|盈余|The city ended the year with a surplus.
+austerity|n.|财政紧缩|Austerity closed two libraries.
+court|n.|法庭|The case will be heard in court.
+judge|n.|法官|The judge asked for quieter evidence.
+jury|n.|陪审团|The jury reached a decision in one day.
+trial|n.|审判|The trial starts on Monday.
+defendant|n.|被告|The defendant denied the charge.
+prosecutor|n.|检察官|The prosecutor called three witnesses.
+lawyer|n.|律师|Her lawyer asked for more time.
+witness|n.|证人|The witness described the car.
+sentence|n.|判决；刑期|The sentence was three years.
+convict|v.|定罪|The court did not convict him.
+acquit|v.|无罪释放|The jury voted to acquit.
+appeal|v.|上诉|The lawyer will appeal the decision.
+#犯罪与秩序
+custody|n.|羁押|He was kept in custody overnight.
+bail|n.|保释|Bail was set at a low amount.
+forfeit|n.|罚金|The forfeit was a week of pay.
+imprison|v.|监禁|The law can imprison repeat thieves.
+parole|n.|假释|He was released on parole.
+crime|n.|犯罪|Street crime fell last year.
+criminal|n.|罪犯|The criminal left a fingerprint.
+victim|n.|受害者|The victim identified the bag.
+theft|n.|盗窃|Theft of bicycles is common at the station.
+burglary|n.|入室盗窃|Burglary rose in the empty holiday homes.
+robbery|n.|抢劫|The robbery happened in daylight.
+fraud|n.|欺诈|Online fraud targets older people.
+smuggle|v.|走私|They tried to smuggle phones across the border.
+trafficking|n.|贩运|Trafficking destroys lives.
+violence|n.|暴力|Violence broke out after the match.
+assault|n.|袭击|Assault in the street led to an arrest.
+justice|n.|公正|Families want justice, not revenge.
+injustice|n.|不公|The report called the rule an injustice.
+liberty|n.|自由|Liberty includes the right to speak.
+lawsuit|n.|诉讼|The lawsuit took two years.
+sue|v.|起诉|Customers may sue over the faulty product.
+damages|n.|损害赔偿|The court awarded damages.
+liable|adj.|负有法律责任的|The company is liable for the leak.
+negligence|n.|疏忽|Negligence caused the accident.
+barrister|n.|出庭律师|The barrister spoke for twenty minutes.
+solicitor|n.|事务律师|A solicitor prepared the papers.
+plaintiff|n.|原告|The plaintiff asked for an apology.
+forge|v.|伪造|He tried to forge a signature.
+homicide|n.|杀人|Homicide cases go to a higher court.
+rights|n.|权利|Workers' rights include safe hours.
+penalty|n.|处罚|The penalty for a second offence is higher.
+offence|n.|违法行为|Shoplifting is a criminal offence.
+suspect|n.|嫌疑人|The suspect waited in another room.
+arrest|v.|逮捕|Officers may arrest him at home.
+detain|v.|拘留|Officers may detain a suspect for questioning.
+patrol|n.|巡逻|A night patrol watches the harbour.
+siren|n.|警笛|A siren woke the street.
+curfew|n.|宵禁|A curfew kept teenagers indoors.
+inmate|n.|囚犯|Each inmate has one hour outside.
+reoffend|v.|再次犯罪|Support after prison can stop people who reoffend.
+#经济与商业
+market|n.|市场|The market for used bikes is growing.
+demand|n.|需求|Demand for bikes rose in spring.
+supply|n.|供应|A short supply pushed prices up.
+profit|n.|利润|The shop made a small profit.
+loss|n.|亏损|The shop made a loss last winter.
+sales|n.|销售额|Sales peak before the holiday.
+competitor|n.|竞争者|A new competitor opened nearby.
+merger|n.|合并|The merger created a larger airline.
+takeover|n.|收购|The takeover worried the staff.
+shareholder|n.|股东|Shareholders expect a yearly report.
+dividend|n.|股息|The dividend was smaller this year.
+stock|n.|股票|The stock fell after the report.
+interest|n.|利息|The interest on the loan is high.
+loan|n.|贷款|They took a loan to open the cafe.
+debt|n.|债务|Debt grew faster than income.
+bankrupt|adj.|破产的|The bankrupt firm closed its doors.
+boom|n.|繁荣|A building boom lifted local wages.
+growth|n.|增长|Wage growth has been slow.
+import|n.|进口|The import of grain rose after the drought.
+trade|n.|贸易|Trade between the two countries grew.
+embargo|n.|禁运|The embargo stopped oil shipments.
+sanction|n.|制裁|The sanction targeted one industry.
+multinational|n.|跨国公司|The multinational employs staff in twelve countries.
+headquarters|n.|总部|Headquarters moved to a smaller city.
+franchise|n.|特许经营|He bought a franchise, not an independent shop.
+wholesale|n.|批发|Wholesale prices are lower than in the shop.
+markdown|n.|减价|The markdown starts on Monday.
+invoice|n.|发票|The invoice is due in thirty days.
+accountant|n.|会计|The accountant found an error.
+audit|n.|审计|An audit checks the yearly accounts.
+venture|n.|企业项目|The venture failed in its second year.
+capital|n.|资金|The firm needs more capital.
+asset|n.|资产|The building is the company's main asset.
+equity|n.|权益|Equity gives the owner a share of the profit.
+deflation|n.|通货紧缩|Deflation can make debts harder to pay.
+savings|n.|储蓄|Their savings cover three months of rent.
+portfolio|n.|投资组合|The portfolio mixes shares and bonds.
+risk|n.|风险|The risk of flood is higher here.
+insurance|n.|保险|Travel insurance covers a cancelled flight.
+premium|n.|保费|The premium rose after the claim.
+#消费与购物
+customer|n.|顾客|The customer asked for a refund.
+shopper|n.|购物者|Shoppers queued before the store opened.
+economise|v.|节省|They economise by cooking at home.
+affordable|adj.|付得起的|The city needs affordable homes.
+voucher|n.|代金券|A voucher took five pounds off the bill.
+coupon|n.|优惠券|The coupon works only this week.
+reimbursement|n.|退款|Reimbursement arrived after ten days.
+cashier|n.|收银员|The cashier scanned every item.
+line|n.|队伍|The line reached the door.
+shelf|n.|货架|The shelf was empty by noon.
+membership|n.|会员资格|Membership includes free delivery.
+whim|n.|一时念头|The coat was bought on a whim.
+overspend|v.|超支|It is easy to overspend online.
+debit|n.|借记|The debit left the account almost empty.
+contactless|adj.|非接触支付的|Contactless payment is quick.
+transaction|n.|交易|The transaction failed, so she paid cash.
+luxury|n.|奢侈品|A car is a luxury in this city.
+necessity|n.|必需品|Clean water is a necessity, not a luxury.
+goods|n.|商品|Damaged goods can be returned.
+product|n.|产品|The product broke after one week.
+quality|n.|质量|Quality matters more than a low price.
+defect|n.|缺陷|A defect in the switch caused the fire.
+warranty|n.|保修|The warranty lasts two years.
+durable|adj.|耐用的|A durable coat costs more at first.
+counterfeit|adj.|假冒的|Counterfeit tickets were sold outside.
+authentic|adj.|真正的|The bag is authentic, not a copy.
+second-hand|adj.|二手的|Second-hand furniture is cheaper.
+dispatch|n.|发货|Dispatch takes one working day.
+complaint|n.|投诉|She made a complaint about the delay.
+fair trade|phr.|公平贸易|Fair trade coffee pays the grower more.
+sweatshop|n.|血汗工厂|The report linked the brand to a sweatshop.
+consumerism|n.|消费主义|Consumerism pushes people to buy more.
+materialism|n.|物质主义|Materialism does not guarantee happiness.
+temptation|n.|诱惑|The sale was a temptation.
+splurge|v.|挥霍|They splurge on one meal a month.
+thrifty|adj.|节俭的|A thrifty cook wastes little food.
+wasteful|adj.|浪费的|Leaving lights on is wasteful.
+till|n.|收银台|The till closed at nine.
+pricey|adj.|价格偏高的|The hotel is pricey in summer.
+tip|n.|小费|I left a tip because the service was careful.
+#文化与传统
+folklore|n.|民间传说|Folklore explains the old stone circle.
+myth|n.|神话|The myth tells how the river was made.
+legend|n.|传说|The legend is older than the town.
+ritual|n.|仪式|The ritual marks the start of spring.
+ceremony|n.|典礼|The ceremony lasted twenty minutes.
+festival|n.|节日|The festival fills the streets with light.
+costume|n.|服装|Each dancer wore a traditional costume.
+ancestor|n.|祖先|They honour an ancestor once a year.
+descendant|n.|后代|She is a descendant of the first settlers.
+storytelling|n.|讲故事|Storytelling keeps the history alive.
+proverb|n.|谚语|The proverb warns against haste.
+superstition|n.|迷信|Superstition keeps some people off the lake.
+worship|v.|敬拜|People worship at the temple at dawn.
+temple|n.|寺庙|The temple is open to visitors.
+sacred|adj.|神圣的|The hill is sacred to the local people.
+secular|adj.|世俗的|A secular school does not teach one faith.
+pilgrimage|n.|朝圣|The pilgrimage takes three days on foot.
+taboo|n.|禁忌|Asking about pay is a taboo here.
+etiquette|n.|礼仪|Etiquette says you remove your shoes.
+banquet|n.|宴会|The banquet seated two hundred.
+lunar|adj.|农历的|The lunar new year changes the date.
+funeral|n.|葬礼|The funeral was small and quiet.
+mourning|n.|哀悼|Mourning lasted several weeks.
+anthem|n.|国歌|The anthem played before the match.
+dialect|n.|方言|The dialect is hard for outsiders.
+accent|n.|口音|His accent shows where he grew up.
+bilingual|adj.|双语的|Bilingual signs help visitors.
+indigenous|adj.|本土的|Indigenous languages need more speakers.
+tribe|n.|部落|The tribe moves with the herds.
+elder|n.|长者|An elder told the children the old story.
+handicraft|n.|手工艺|The handicraft uses local wool.
+artisan|n.|工匠|An artisan made the bowl by hand.
+pottery|n.|陶器|Local pottery uses river clay.
+textile|n.|纺织品|The textile fair shows wool and silk.
+weave|v.|编织|They weave baskets from reed.
+chorus|n.|副歌|Everyone sang the chorus.
+choir|n.|合唱团|The choir practised in the hall.
+instrument|n.|乐器|The instrument is older than the player.
+revive|v.|复兴|Young people revive the old dance.
+belief|n.|信念|The belief is shared across the village.
+#艺术与文学
+painting|n.|绘画|The painting hangs in the front room.
+portrait|n.|肖像|The portrait shows her as a child.
+sculpture|n.|雕塑|The sculpture stands in the square.
+statue|n.|雕像|The statue was cleaned last spring.
+gallery|n.|美术馆|The gallery is free on Sundays.
+conservator|n.|文物修复师|The conservator repaired the crack.
+curator|n.|策展人|The curator chose twelve works.
+canvas|n.|画布|Oil paint cracked on the old canvas.
+sketch|n.|素描|A sketch came before the final painting.
+realistic|adj.|写实的|The realistic scene looks like a photo.
+installation|n.|装置作品|The installation fills a whole room.
+rehearsal|n.|排练|Rehearsal starts at six.
+dialogue|n.|对白|The dialogue sounds natural.
+tragedy|n.|悲剧|The tragedy ends with a quiet scene.
+sitcom|n.|情景喜剧|The sitcom ran for six years.
+applause|n.|掌声|Applause lasted for a full minute.
+critic|n.|评论家|The critic praised the acting.
+thriller|n.|惊悚小说|The thriller hides the answer until the end.
+poetry|n.|诗歌|She reads poetry on the train.
+metaphor|n.|隐喻|The metaphor compares the city to a hive.
+imagery|n.|意象|The imagery of water runs through the poem.
+narrator|n.|叙述者|The narrator is not the author.
+protagonist|n.|主人公|The protagonist leaves home at sixteen.
+fiction|n.|虚构作品|The story is fiction, not a report.
+biography|n.|传记|The biography uses his letters.
+autobiography|n.|自传|The autobiography skips his school years.
+manuscript|n.|手稿|The manuscript was found in a trunk.
+edition|n.|版本|The new edition adds a map.
+preface|n.|序言|The preface explains why she wrote it.
+fashion|n.|时尚|Fashion changes faster than need.
+designer|n.|设计师|The designer cut the coat by hand.
+fabric|n.|面料|The fabric is thick wool.
+garment|n.|服装|Each garment is checked twice.
+monologue|n.|独白|The monologue lasts eight minutes.
+stanza|n.|诗节|The last stanza changes the mood.
+simile|n.|明喻|The simile compares her voice to glass.
+anthology|n.|选集|The anthology collects forty short stories.
+collection|n.|收藏|The museum collection includes early tools.
+stage|n.|舞台|She walked onto the stage in silence.
+actor|n.|演员|The actor learned the lines in a week.
+#语言与沟通
+fluent|adj.|流利的|She is fluent in two languages.
+fluency|n.|流利度|Fluency comes from daily speaking.
+idiomatic|adj.|地道的|The phrase is idiomatic, not a word-for-word translation.
+pronunciation|n.|发音|Pronunciation matters more than a rare word.
+intonation|n.|语调|Intonation shows whether it is a question.
+syllable|n.|音节|The word has three syllables.
+vocabulary|n.|词汇|A wide vocabulary helps you paraphrase.
+idiom|n.|习语|The idiom does not mean what the words say.
+collocation|n.|搭配|The collocation is "make a decision", not "do".
+synonym|n.|同义词|A synonym can change the tone.
+paraphrase|v.|改述|Paraphrase the idea in your own words.
+outline|v.|概述|Outline the argument before you speak.
+elaborate|v.|详细说明|Could you elaborate on that example?
+interject|v.|插话|He interjected with a short fact.
+hesitate|v.|犹豫|She hesitated, then gave a clear answer.
+gesture|n.|手势|A gesture can replace a word.
+tone|n.|语气|His tone sounded impatient.
+slang|n.|俚语|Slang is fine with friends, not in the exam.
+jargon|n.|行话|Jargon confuses people outside the field.
+translate|v.|翻译|Translate the meaning, not every word.
+interpreter|n.|口译员|An interpreter sat beside the witness.
+vague|adj.|含糊的|The answer was too vague.
+concise|adj.|简洁的|A concise reply is easier to follow.
+digress|v.|跑题|Speakers digress when they are nervous.
+persuade|v.|说服|Facts alone did not persuade the panel.
+argument|n.|论点|The argument needs a clearer example.
+anecdote|n.|轶事|An anecdote can support the point.
+consensus|n.|共识|The group reached a consensus.
+apology|n.|道歉|A short apology was enough.
+compliment|n.|称赞|The compliment was sincere.
+criticism|n.|批评|The criticism focused on the plan, not the person.
+gossip|n.|流言|Gossip travels faster than the facts.
+conceal|v.|隐瞒|There is no need to conceal the mistake.
+confess|v.|坦白|He confessed that he had forgotten.
+insist|v.|坚持认为|She insisted that the door was locked.
+assert|v.|断言|He asserted that the data were wrong.
+rhetorical|adj.|修辞性的|The rhetorical question needed no answer.
+filler|n.|填充词|Saying "you know" is a filler.
+pause|n.|停顿|A short pause gave her time to think.
+vowel|n.|元音|The vowel in this word is long.
+#性格与心理
+disposition|n.|性情|His disposition stays calm under strain.
+trait|n.|特质|Patience is a useful trait.
+outgoing|adj.|外向的|Outgoing students speak first.
+reserved|adj.|内敛的|She is reserved with strangers.
+extrovert|n.|外向的人|An extrovert gains energy from a crowd.
+hopeful|adj.|抱有希望的|They stay hopeful after a bad result.
+pessimistic|adj.|悲观的|A pessimistic view can block action.
+self-assured|adj.|自信从容的|She sounded self-assured in the interview.
+modest|adj.|谦虚的|He was modest about the prize.
+arrogant|adj.|傲慢的|An arrogant tone put people off.
+humble|adj.|谦逊的|A humble leader shares the credit.
+generous|adj.|慷慨的|She is generous with her time.
+stubborn|adj.|固执的|He is stubborn once he decides.
+perseverance|n.|毅力|Perseverance got her through the course.
+diligent|adj.|勤奋的|Diligent students review a little every day.
+sincere|adj.|真诚的|The apology sounded sincere.
+jealous|adj.|嫉妒的|He felt jealous of his brother's success.
+independent|adj.|独立的|She has been independent since eighteen.
+reckless|adj.|鲁莽的|A reckless driver ignored the sign.
+cautious|adj.|谨慎的|Cautious investors avoid that stock.
+curious|adj.|好奇的|Curious children ask why.
+imaginative|adj.|有想象力的|An imaginative answer can still be clear.
+pragmatic|adj.|务实的|A pragmatic plan names the first step.
+emotional|adj.|情绪强烈的|The speech was emotional but controlled.
+sensitive|adj.|敏感的|He is sensitive to criticism.
+compassion|n.|同情|Compassion moved people to help.
+hostility|n.|敌意|Hostility made the meeting useless.
+gratitude|n.|感激|She wrote a note of gratitude.
+resentment|n.|怨恨|Resentment grew when the rule felt unfair.
+frustration|n.|挫败感|Frustration showed in his voice.
+grief|n.|悲痛|Grief after the loss lasted months.
+self-esteem|n.|自尊|Constant comparison can hurt self-esteem.
+courage|n.|勇气|It took courage to admit the error.
+phobia|n.|恐惧症|Her phobia of lifts is real.
+willpower|n.|意志力|Willpower alone rarely beats a habit.
+rebel|v.|反叛|Teenagers sometimes rebel against strict rules.
+guilt|n.|内疚|Guilt kept him awake.
+pride|n.|自豪|Pride in the work showed on her face.
+overwhelmed|adj.|不堪重负的|She felt overwhelmed by the workload.
+cope|v.|应对|He learned to cope with the noise.
+#家庭与人际
+spouse|n.|配偶|Her spouse works night shifts.
+guardian|n.|监护人|A guardian signed the school form.
+adopt|v.|收养|They hope to adopt a child.
+foster|v.|寄养|The family will foster two brothers.
+toddler|n.|学步儿童|The toddler held the stair rail.
+teenager|n.|青少年|The teenager wants a later bedtime.
+adolescent|n.|青少年|An adolescent needs both freedom and limits.
+quarrel|n.|争吵|The quarrel started over money.
+reconcile|v.|和解|They reconciled after a week.
+forgive|v.|原谅|She found it hard to forgive the lie.
+trust|n.|信任|Trust takes time after a quarrel.
+betray|v.|背叛|He would not betray a friend.
+intimacy|n.|亲密|Intimacy grows from daily honesty.
+boundary|n.|界限|A clear boundary protects both people.
+respect|n.|尊重|Respect does not mean agreement.
+offensive|adj.|冒犯的|The joke was offensive.
+praise|v.|表扬|Teachers praise effort, not only marks.
+encourage|v.|鼓励|Parents encourage her to try again.
+discourage|v.|使气馁|A harsh comment can discourage a child.
+burden|n.|负担|Caring alone became a burden.
+onus|n.|责任|The onus is on the landlord to repair it.
+chores|n.|家务|Chores are shared in their flat.
+childcare|n.|托育|Childcare costs more than the rent.
+nursery|n.|托儿所|The nursery opens at seven.
+parenting|n.|养育|Parenting advice changes every decade.
+stern|adj.|严厉的|A stern look ended the noise.
+lenient|adj.|宽大的|A lenient teacher still expects homework.
+spoil|v.|溺爱|They spoil the youngest child.
+punish|v.|惩罚|They punish lies, not mistakes.
+inherit|v.|继承|She will inherit the small house.
+acquaintance|n.|熟人|He is an acquaintance, not a close friend.
+housemate|n.|室友|A housemate watered the plants.
+friendship|n.|友谊|The friendship started at school.
+separation|n.|分居|The separation was quiet.
+puberty|n.|青春期|Puberty brings quick physical change.
+faithful|adj.|忠诚的|A faithful friend tells you the truth.
+duty|n.|义务|Parents have a duty to keep children safe.
+babysit|v.|临时照看|I babysit my nephew on Fridays.
+widow|n.|寡妇|The widow lives next door.
+pocket money|phr.|零花钱|Pocket money is paid on Sundays.
+#儿童与成长
+infancy|n.|幼年|Language grows fast in infancy.
+milestone|n.|里程碑|Walking is an early milestone.
+crawl|v.|爬行|Babies crawl before they walk.
+playgroup|n.|幼儿游戏班|The playgroup meets three mornings a week.
+secondary|adj.|中学的|Secondary school starts at eleven.
+bully|v.|欺凌|Older pupils must not bully younger ones.
+ridicule|v.|嘲笑|Do not ridicule a wrong answer.
+flair|n.|天赋|She has a flair for languages.
+gifted|adj.|有天赋的|The gifted child was bored in class.
+struggle|v.|吃力|Some pupils struggle with reading.
+penmanship|n.|书写|Clear penmanship still matters in exams.
+screen habit|phr.|看屏幕的习惯|The screen habit starts after dinner.
+outdoor|adj.|户外的|Outdoor play is part of the day.
+unsupervised|adj.|无人看管的|Unsupervised swimming is not allowed.
+hormone|n.|激素|A hormone shift can change mood.
+temper|n.|脾气|Hunger shortened his temper.
+exemplar|n.|榜样|The teacher became an exemplar.
+idol|n.|偶像|Her idol is a scientist, not a singer.
+imitate|v.|模仿|Children imitate the adults around them.
+strain|n.|压力|The strain of exams showed in his sleep.
+expectation|n.|期望|High expectation can motivate or frighten.
+disappoint|v.|使失望|He did not want to disappoint his parents.
+awkward|adj.|尴尬的|An awkward silence followed the question.
+schoolmate|n.|同学|A schoolmate lent her a pen.
+rivalry|n.|竞争|Rivalry between the teams stayed friendly.
+boredom|n.|无聊|Boredom, not talent, made him quit.
+cartoon|n.|动画片|The cartoon is funny and short.
+fairy tale|phr.|童话|The fairy tale ends with a lesson.
+bedtime|n.|就寝时间|Bedtime is half past eight.
+permissive|adj.|放任的|A permissive home still needs some rules.
+neglect|v.|忽视|Do not neglect a quiet child.
+abuse|n.|虐待|Abuse must be reported.
+orphan|n.|孤儿|The orphan found a stable home.
+boarding school|phr.|寄宿学校|Boarding school means living away in term time.
+remedial|adj.|补习的|Remedial classes help after a missed week.
+lose ground|phr.|落后|Miss a week and you lose ground.
+proud|adj.|自豪的|They were proud of her progress.
+ashamed|adj.|羞愧的|He was ashamed of the lie.
+entertainment|n.|娱乐|Entertainment should not replace sleep.
+accident|n.|事故|The accident happened on the stairs.

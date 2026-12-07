@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一百句</title>
+<style>
+  :root {
+    --bg: #efe6d6;
+    --card: #fffdf8;
+    --ink: #1c1915;
+    --muted: #7a7166;
+    --line: #e4d8c4;
+    --accent: #1f4e79;
+    --soft: #e7eef5;
+    --ok: #1b7f4a;
+    --okbg: #e5f5ec;
+    --bad: #a33b32;
+    --shadow: 0 12px 32px rgba(72, 48, 18, 0.07);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    background:
+      radial-gradient(900px 420px at 0% -10%, #f8f3ea 0%, transparent 55%),
+      var(--bg);
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 22px 72px; }
+  .topnav { display: flex; gap: 8px; margin: 0 0 18px; }
+  .topnav a {
+    text-decoration: none; color: var(--ink); border: 1px solid var(--line);
+    border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 650;
+  }
+  .topnav a.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  h1 { font-size: 30px; font-weight: 700; margin: 0; letter-spacing: -0.03em; }
+  h1 a {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+    margin-left: 12px;
+    text-decoration: none;
+    background: var(--soft);
+    border-radius: 999px;
+    padding: 4px 10px;
+    vertical-align: 5px;
+  }
+  .sub { margin: 8px 0 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+  .layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 248px;
+    gap: 20px;
+    margin-top: 22px;
+    align-items: start;
+  }
+  .side {
+    position: sticky;
+    top: 16px;
+    max-height: calc(100vh - 32px);
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .side-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .kicker {
+    margin: 4px 2px 0;
+    color: var(--muted);
+    font-size: 12px;
+  }
+  .seg {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    padding: 4px;
+    border-radius: 12px;
+    background: #f4eee4;
+  }
+  button, textarea { font-family: inherit; }
+  .side-card button {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    border-radius: 10px;
+    padding: 9px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: left;
+  }
+  .seg button { text-align: center; padding: 8px 6px; }
+  .side-card button:hover { background: #f4eee4; }
+  .side-card button.on, .side-card button.on:hover { background: var(--accent); color: #fff; }
+  .stat {
+    margin-top: 4px;
+    padding: 12px 8px 4px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .stat-num { color: var(--ink); margin-top: 2px; }
+  .stat-num b { font-size: 26px; font-weight: 700; letter-spacing: -0.03em; }
+  .place { margin-top: 6px; }
+  .progress {
+    height: 6px;
+    margin-top: 10px;
+    border-radius: 999px;
+    background: #efe6d6;
+    overflow: hidden;
+  }
+  .progress span { display: block; height: 100%; background: var(--ok); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+    padding: 26px 28px 22px;
+    min-height: 420px;
+  }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    color: var(--muted);
+    background: #f6f1e8;
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-size: 12px;
+  }
+  .chip.ok { color: var(--ok); background: var(--okbg); }
+  .zh {
+    display: block;
+    width: 100%;
+    text-align: left;
+    font-family: inherit;
+    font-size: 28px;
+    line-height: 1.5;
+    margin: 18px 0 6px;
+    padding: 6px 10px 6px 14px;
+    border: 0;
+    border-left: 3px solid #d9c4a4;
+    border-radius: 0 10px 10px 0;
+    background: transparent;
+    color: inherit;
+    font-weight: 650;
+    cursor: pointer;
+  }
+  .zh:hover { background: #f8f3ea; }
+  .zh .word {
+    border: 0;
+    background: transparent;
+    font: inherit;
+    color: inherit;
+    padding: 0 1px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .zh .word:hover, .zh .word.on { background: #e7eef6; color: var(--accent); }
+  .zh.en { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 500; }
+  .lookup { margin: 8px 0 0 14px; font-size: 16px; line-height: 1.5; }
+  .lookup:empty { display: none; }
+  .lookup b { color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-weight: 600; margin-right: 8px; }
+  textarea.zhbox { font-size: 18px; line-height: 1.7; }
+  .hint { color: var(--muted); font-size: 15px; line-height: 1.7; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .actions button {
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink);
+    border-radius: 10px;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+  .actions .primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .actions #know { margin-left: auto; }
+  textarea {
+    width: 100%;
+    min-height: 96px;
+    margin-top: 16px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid #eadfce;
+    background: #fff;
+    font-size: 16px;
+    line-height: 1.6;
+    resize: vertical;
+  }
+  textarea:focus {
+    outline: none;
+    border-color: #8eafd0;
+    box-shadow: 0 0 0 4px rgba(31, 78, 121, 0.12);
+  }
+  .fb {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: #f8f3ea;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+  .fb:empty { display: none; padding: 0; margin: 0; }
+  .fb .bad { background: #f6c9c4; color: var(--bad); border-radius: 3px; padding: 0 2px; }
+  .fb .ok { color: var(--ok); font-weight: 650; }
+  .picker {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 6px;
+    margin-top: 18px;
+    padding: 12px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+  .picker button {
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink);
+    border-radius: 8px;
+    padding: 7px 0;
+    cursor: pointer;
+    font-size: 12px;
+  }
+  .picker button.known { background: var(--okbg); color: var(--ok); border-color: transparent; }
+  .picker button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .keys { margin: 12px 4px 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+  @media (max-width: 860px) {
+    h1 { font-size: 24px; }
+    .zh { font-size: 22px; }
+    .layout { grid-template-columns: 1fr; }
+    .side { position: static; max-height: none; }
+    .card { min-height: 0; padding: 20px 16px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="topnav">
+    <a href="雅思拼写本.html">记单词</a>
+    <a class="on" href="雅思句子.html">一百句</a>
+    <a href="http://127.0.0.1:8788/雅思阅读.html">阅读</a>
+    <a href="http://127.0.0.1:8788/雅思口语.html">口语</a>
+  </nav>
+  <header>
+    <h1>一百句</h1>
+    <p class="sub" id="sub">看中文，写出英文，回车检查。写错的词会标红。</p>
+  </header>
+  <div class="layout">
+    <main>
+      <section class="card" id="card"></section>
+      <p class="keys">回车检查。S 听整句，D 下一句，X 上一句。正在打字时这些键照常输入，Esc 后再翻句。</p>
+    </main>
+    <aside class="side">
+      <div class="side-card">
+        <div class="kicker">方向</div>
+        <div class="seg">
+          <button type="button" id="toEn">中译英</button>
+          <button type="button" id="toZh">英译中</button>
+        </div>
+        <div class="kicker">范围</div>
+        <button type="button" id="leftOnly">只看还要背</button>
+        <button type="button" id="knownAgain">已会继续背</button>
+        <div class="stat" id="stat"></div>
+      </div>
+    </aside>
+  </div>
+  <div class="picker" id="picker"></div>
+</div>
+<script src="词义.js"></script>
+<script>
+const SENTENCES = [{"n": 1, "en": "Typical of the grassland dwellers of the continent is the American antelope, or pronghorn.", "zh": "美洲羚羊，或称叉角羚，是该大陆典型的草原动物。"}, {"n": 2, "en": "Of the millions who saw Haley's comet in 1986, how many people will live long enough to see it return in the twenty-first century.", "zh": "1986年看见哈雷彗星的千百万人当中，有多少人能够长寿到足以目睹它在二十一世纪的回归呢？"}, {"n": 3, "en": "Anthropologists have discovered that fear, happiness, sadness, and surprise are universally reflected in facial expressions.", "zh": "人类学家们已经发现，恐惧，快乐，悲伤和惊奇都会行之于色，这在全人类是共通的。"}, {"n": 4, "en": "Because of its irritating effect on humans, the use of phenol as a general antiseptic has been largely discontinued.", "zh": "由于苯酚对人体带有刺激性作用，它基本上已不再被当作常用的防腐剂了。"}, {"n": 5, "en": "In order to remain in existence, a profit-making organization must, in the long run, produce something consumers consider useful or desirable.", "zh": "任何盈利组织若要生存，最终都必须生产出消费者可用或需要的产品。"}, {"n": 6, "en": "The greater the population there is in a locality, the greater the need there is for water, transportation, and disposal of refuse.", "zh": "一个地方的人口越多，其对水，交通和垃圾处理的需求就会越大。"}, {"n": 7, "en": "It is more difficult to write simply, directly, and effectively than to employ flowery but vague expressions that only obscure one's meaning.", "zh": "简明，直接，有力的写作难于花哨，含混而意义模糊的表达。"}, {"n": 8, "en": "With modern offices becoming more mechanized, designers are attempting to personalize them with warmer, less severe interiors.", "zh": "随着现代办公室的日益自动化，设计师们正试图利用较为温暖而不太严肃的内部装饰来使其具有亲切感。"}, {"n": 9, "en": "The difference between libel and slander is that libel is printed while slander is spoken.", "zh": "诽谤和流言的区别在于前者是书面的，而后者是口头的。"}, {"n": 10, "en": "The knee is the joints where the thigh bone meets the large bone of the lower leg.", "zh": "膝盖是大腿骨和小腿胫的连接处。"}, {"n": 11, "en": "Acids are chemical compounds that, in water solution, have a sharp taste, a corrosive action on metals, and the ability to turn certain blue vegetable dyes red.", "zh": "酸是一种化合物，它在溶于水时具有强烈的气味和对金属的腐蚀性，并且能够使某些蓝色植物染料变红。"}, {"n": 12, "en": "Billie Holiday's reputation as a great jazz-blues singer rests on her ability to give emotional depth to her songs. Billie Holiday's", "zh": "’作为一个爵士布鲁斯乐杰出歌手的名声建立在能够赋予歌曲感情深度的能力。"}, {"n": 13, "en": "Essentially, a theory is an abstract, symbolic representation of what is conceived to be reality.", "zh": "理论在本质上是对认识了的现实的一种抽象和符号化的表达。"}, {"n": 14, "en": "Long before children are able to speak or understand a language, they communicate through facial expressions and by making noises.", "zh": "儿童在能说或能听懂语言之前，很久就会通过面部表情和靠发出噪声来与人交流了。"}, {"n": 15, "en": "Thanks to modern irrigation, crops now grow abundantly in areas where once nothing but cacti and sagebrush could live.", "zh": "受当代灌溉技术设施之赐，农作物在原来只有仙人掌和荞属科植物才能生存的地方旺盛的生长。"}, {"n": 16, "en": "The development of mechanical timepieces spurred the search for more accurate sundials with which to regulate them.", "zh": "机械计时器的发展促使人们寻求更精确的日晷，以便校准机械计时器。"}, {"n": 17, "en": "Anthropology is a science in that anthropologists use a rigorous set of methods and techniques to document observations that can be checked by others.", "zh": "人类学是一门科学，因为人类学家采用一整套强有力的方法和技术来记录观测结果，而这样记录下来的观测结果是供他人核查的。"}, {"n": 18, "en": "Fungi are important in the process of decay, which returns ingredients to the soil, enhances soil fertility, and decomposes animal debris.", "zh": "真菌在腐化过程中十分重要，而腐化过程将化学物质回馈于土壤，提高其肥力，并分解动物粪便。"}, {"n": 19, "en": "When it is struck, a tuning fork produces an almost pure tone, retaining its pitch over a long period of time.", "zh": "音叉被敲击时，产生几乎纯质的音调，其音量经久不衰。"}, {"n": 20, "en": "Although pecans are most plentiful in the southeastern part of the United States, they are found as far north as Ohio and Illinois.", "zh": "虽然美洲山河桃树最集中于美国的东南部但是在北至俄亥俄州及伊利诺州也能看见它们。"}, {"n": 21, "en": "Eliminating problems by transferring the blame to others is often called scape-goating.", "zh": "用怪罪别人的办法来解决问题通常被称为寻找替罪羊。"}, {"n": 22, "en": "The chief foods eaten in any country depend largely on what grows best in its climate and soil.", "zh": "一个国家的主要食物是什么，大体取决于什么作物在其天气和土壤条件下生长得最好。"}, {"n": 23, "en": "Over a very large number of trials, the probability of an event's occurring is equal to the probability that it will not occur.", "zh": "在大量的实验中，某一事件发生的几率等于它不发生的几率。"}, {"n": 24, "en": "Most substance contract when they freeze so that the density of a substance's solid is higher than the density of its liquid.", "zh": "大多数物质遇冷收缩，所以他们的密度在固态时高于液态。"}, {"n": 25, "en": "The mechanism by which brain cells store memories is not clearly understood.", "zh": "大脑细胞储存记忆的机理并不为人明白。"}, {"n": 26, "en": "By the middle of the twentieth century, painters and sculptors in the United States had begun to exert a great worldwide influence over art.", "zh": "到了二十一世纪中叶，美国画家和雕塑家开始在世界范围内对艺术产生重大影响。"}, {"n": 27, "en": "In the eastern part of New Jersey lies the city of Elizabeth, a major shipping and manufacturing center.", "zh": "伊丽莎白市，一个重要的航运和制造业中心，坐落于新泽西州的东部。"}, {"n": 28, "en": "Elizabeth Blackwell, the first woman medical doctor in the United States, founded the New York Infirmary, an institution that has always had a completely female medical staff. Elizabeth Blackwell", "zh": "，美国第一个女医生，创建了员工一直为女性纽约诊所。"}, {"n": 29, "en": "Alexander Graham Bell once told his family that he would rather be remembered as a teacher of the deaf than as the inventor of the telephone. Alexander Graham Bell", "zh": "曾告诉家人，他更愿意让后人记住他是聋子的老师，而非电话的发明者。"}, {"n": 30, "en": "Because its leaves remain green long after being picked, rosemary became associated with the idea of remembrance.", "zh": "采摘下的迷迭香树叶常绿不衰，因此人们把迷迭香树与怀念联系在一起。"}, {"n": 31, "en": "Although apparently rigid, bones exhibit a degree of elasticity that enables the skeleton to withstand considerable impact.", "zh": "骨头看起来是脆硬的，但它也有一定的弹性，使得骨骼能够承受相当的打击。"}, {"n": 32, "en": "That xenon could not FORM chemical compounds was once believed by scientists.", "zh": "科学家曾相信：氙气是不能形成化合物的。"}, {"n": 33, "en": "Research into the dynamics of storms is directed toward improving the ability to predict these events and thus to minimize damage and avoid loss of life.", "zh": "对风暴动力学的研究是为了提高风暴预测从而减少损失，避免人员伤亡。"}, {"n": 34, "en": "The elimination of inflation would ensure that the amount of money used in repaying a loan would have the same value as the amount of money borrowed.", "zh": "消除通货膨胀应确保还贷的钱应与所贷款的价值相同。"}, {"n": 35, "en": "Futurism, an early twentieth-century movement in art, rejected all traditions and attempted to glorify contemporary life by emphasizing the machine and motion.", "zh": "未来主义，二十世纪早期的一个艺术思潮。拒绝一切传统，试图通过强调机械和动态来美化生活。"}, {"n": 36, "en": "One of the wildest and most inaccessible parts of the United States is the Everglades where wildlife is abundant and largely protected.", "zh": "是美国境内最为荒凉和人迹罕至的地区之一，此处有大量的野生动植物而且大多受法律保护。"}, {"n": 37, "en": "Lucretia Mott's influence was so significant that she has been credited by some authorities as the originator of feminism in the United States. Lucretia Mott's", "zh": "’的影响巨大，所以一些权威部门认定她为美国女权运动的创始人。"}, {"n": 38, "en": "The activities of the international marketing researcher are frequently much broader than those of the domestic marketer.", "zh": "国际市场研究者的活动范围常常较国内市场研究者广阔。"}, {"n": 39, "en": "The continental divide refers to an imaginary line in the North American Rockies that divides the waters flowing into the Atlantic Ocean from those flowing into the Pacific.", "zh": "大陆分水岭是指北美洛矶山脉上的一道想象线，该线把大西洋流域和太平洋流域区分开来。"}, {"n": 40, "en": "Studies of the gravity field of the Earth indicate that its crust and mantle yield when unusual weight is placed on them.", "zh": "对地球引力的研究表明，在不寻常的负荷之下地壳和地幔会发生位移。"}, {"n": 41, "en": "The annual worth of Utah's manufacturing is greater than that of its mining and farming combined.", "zh": "尤它州制造业的年产值大于其工业和农业的总和。"}, {"n": 42, "en": "The wallflower is so called because its weak stems often grow on walls and along stony cliffs for support.", "zh": "墙花之所以叫墙花，是因为其脆弱的枝干经常要靠墙壁或顺石崖生长，以便有所依附。"}, {"n": 43, "en": "It is the interaction between people, rather than the events that occur in their lives, that is the main focus of social psychology.", "zh": "社会心理学的主要焦点是人与人之间的交往，而不是他们各自生活中的事件。"}, {"n": 44, "en": "No social crusade aroused Elizabeth Williams enthusiasm more than the expansion of educational facilities for immigrants to the United States. Elizabeth Williams", "zh": "给美国的新移民增加教育设施比任何社会运动都更多的激发了的热情。"}, {"n": 45, "en": "Quails typically have short rounded wings that enable them to spring into full flight instantly when disturbed in their hiding places.", "zh": "典型的鹌鹑都长有短而圆的翅膀，凭此他们可以在受惊时一跃而起，飞离它们的躲藏地。"}, {"n": 46, "en": "According to anthropologists, the earliest ancestors of humans that stood upright resembled chimpanzees facially, with sloping foreheads and protruding brows.", "zh": "根据人类学家的说法，直立行走的人的鼻祖面部轮廓与黑猩猩相似，额头后倾，眉毛突出。"}, {"n": 47, "en": "Not until 1866 was the fully successful transatlantic cable finally laid.", "zh": "直到年第一条横跨大西洋的电缆才完全成功的架通。"}, {"n": 48, "en": "In his writing, John Crowe Ransom describes what he considers the spiritual barrenness of society brought about by science and technology. John Crowe Ransom", "zh": "在他的著作中描述了他认为是由科学技术给社会带来的精神贫困。"}, {"n": 49, "en": "Children with parents whose guidance is firm, consistent, and rational are inclined to possess high levels of self-confidence.", "zh": "父母的教导如果坚定，始终如一和理性，孩子就有可能充满自信。"}, {"n": 50, "en": "The ancient Hopewell people of North America probably cultivated corn and other crops, but hunting and gathering were still of critical importance in their economy.", "zh": "北美远古的人很可能种植了玉米和其他农作物，但打猎和采集对他们的经济贸易仍是至关重要的。"}, {"n": 51, "en": "Using many symbols makes it possible to put a large amount of inFORMation on a single map.", "zh": "使用多种多样的符号可以在一张地图里放进大量的信息。"}, {"n": 52, "en": "Anarchism is a term describing a cluster of doctrines and attitudes whose principal uniting feature is the belief that government is both harmful and unnecessary. go-vern-ment", "zh": "无主义这个词描述的是一堆理论和态度，它们的主要共同点在于相信是有害的，没有必要的。"}, {"n": 53, "en": "Probably no man had more effect on the daily lives of most people in the Untied States than did Henry Ford a pioneer in automobile production.", "zh": "恐怕没有谁对大多数美国人的日常生活影响能超过汽车生产的先驱亨利福特。"}, {"n": 54, "en": "The use of well-chosen nonsense words makes possible the testing of many basic hypotheses in the field of language learning.", "zh": "使用精心挑选的无意义词汇，可以检验语言学科里许多基本的假定。"}, {"n": 55, "en": "The history of painting is a fascinating chain of events that probably began with the very first pictures ever made.", "zh": "优化历史是由一连串的迷人事件组成，其源头大概可以上溯到最早的图画。"}, {"n": 56, "en": "Perfectly matched pearls, strung into a necklace, bring a far higher price than the same pearls told individually.", "zh": "相互般配的珍珠，串成一条项链，就能卖到比单独售出好得多的价钱。"}, {"n": 57, "en": "During the eighteenth century, Little Turtle was chief of the Miami tribe whose territory became what is now Indiana and Ohio.", "zh": "十八世纪时，”小乌龟”是迈阿密部落的酋长，该部落的地盘就是今天的印第安那州和俄亥俄州。"}, {"n": 58, "en": "Among almost seven hundred species of bamboo, some are fully grown at less than a foot high, while others can grow three feet in twenty-four hours.", "zh": "在竹子的近七百个品种中，有的全长成还不到一英尺，有的却能在二十四小时内长出三英尺。"}, {"n": 59, "en": "Before staring on a sea voyage, prudent navigators learn the sea charts, study the sailing directions, and memorize lighthouse's to prepare themselves for any conditions they might encounter.", "zh": "本地谨慎的航海员在出航前，会研究航向，记录的灯塔的位置，以便对各种可能出现的情况做到有备无患。"}, {"n": 60, "en": "Of all the economically important plants, palms have been the least studied.", "zh": "在所有的经济作物中，棕榈树得到的研究最少。"}, {"n": 61, "en": "Buyers and sellers should be aware of new developments in technology can and does affect marketing activities.", "zh": "购买者和销售者都应该留意技术的新发展，原因很简单，因为技术能够并且已经影响着营销活动。"}, {"n": 62, "en": "The application of electronic controls made possible by the microprocessor and computer storage have multiplied the uses of the modern writer.", "zh": "无效电脑储存和由于电子微处理机得以实现的电控运用成倍的增加了现代打字机的功能。"}, {"n": 63, "en": "The human skeleton consists of more than two hundred bones bound together by tough and relatively inelastic connective tissues called ligaments.", "zh": "人类骨骼有二百多块骨头组成，住些骨头石油坚韧而相对缺乏弹性的，被称为韧带的结蒂组连在一起。"}, {"n": 64, "en": "The pigmentation of a pearl is influenced by the of oyster in which it develops and by the depth, temperature, and the salt content of the water in which the oyster lives.", "zh": "无效珍珠的色泽受到作为其母体牡蛎种类及牡蛎生活水域的深度，温度和含盐度的制约。"}, {"n": 65, "en": "Although mockingbirds superbly mimic the songs and calls of many birds, they can nonetheless be quickly identified as mockingbirds by certain aural clues.", "zh": "尽管模仿鸟学很多种鸟的鸣叫声惟妙惟肖，但人类还是能够依其声音上的线索很快识别它们。"}, {"n": 66, "en": "Not only can walking fish live out of water, but they can also travel short distances over land.", "zh": "鲇鱼不仅可以离开水存活，还可以在岸上短距离移动。"}, {"n": 67, "en": "Scientists do not know why dinosaurs became extinct, but some theories postulate that changers in geography, climate, and sea levels were responsible.", "zh": "科学家不知道恐龙为何绝种了，但是一些理论推断是地理，气候和海平面的变化造成的。"}, {"n": 68, "en": "The science of horticulture, in which the primary concerns are maximum yield and superior quality, utilizes inFORMation derived from other sciences.", "zh": "主要目的在于丰富和优质的农艺学利用了其他科学的知识。"}, {"n": 69, "en": "Snow aids farmers by keeping heart in the lower ground levels, thereby saving the seeds from freezing.", "zh": "雪对农民是一种帮助，因为它保持地层土壤的温度，使种子不致冻死。"}, {"n": 70, "en": "Even though the precise qualities of hero in literary words may vary over time, the basic exemplary function of the hero seems to remain constant.", "zh": "历代文学作品中的英雄本色虽各有千秋，但其昭世功力却是恒古不变的。"}, {"n": 71, "en": "People in prehistoric times created paints by grinding materials such as plants and clay into power and then adding water.", "zh": "史前的人们制造颜料是将植物和泥土等原料磨成粉末，然后加水。"}, {"n": 72, "en": "Often very annoying weeds, goldenrods crowd out less hardy plants and act as hosts to many insect pests. hj", "zh": "花通常令人生厌，它挤走不那么顽强的植物，并找来很多害虫。"}, {"n": 73, "en": "Starting around 7000 B.C., and for the next four thousand years, much of the Northern Hemisphere experienced temperatures warmer than at present.", "zh": "大约从公元前七千年开始，在四千年当中，北半球的温度比现在高。"}, {"n": 74, "en": "When Henry Ford first sought financial backing for making cars, the very notion of farmers and clerks owning automobiles was considered ridiculous.", "zh": "当亨利福特最初制造汽车为寻求资金支持时，农民和一般职员也能拥有汽车的想法被认为是可笑的。"}, {"n": 75, "en": "Though once quite large, the population of the bald eagle across North America has drastically declined in the past forty years.", "zh": "北美秃头鹰的数量一度很多，但在近四十年中全北美的秃头鹰数量急剧下降。"}, {"n": 76, "en": "The beaver chews down trees to get food and material with which to build its home.", "zh": "水獭啃倒树木，以便取食物并获得造窝的材料。"}, {"n": 77, "en": "Poodles were once used as retrievers in duck hunting, but the American Kennel Club does not consider them sporting dogs because they are now primarily kept as pets. Kennel Club", "zh": "长卷毛狗曾被用作猎鸭时叼回猎物的猎犬，但是美国却不承认它们为猎犬，因为它们现在大多数作为宠物饲养。"}, {"n": 78, "en": "As a result of what is now know in physics and chemistry, scientists have been able to make important discoveries in biology and medicine.", "zh": "物理学和化学的一个成果是使得科学家们能在生物学和医学上获得重大发现。"}, {"n": 79, "en": "The practice of making excellent films d on rather obscure novels has been going on so long in the United States as to constitute a tradition.", "zh": "根据默默无闻的小说制作优秀影片在美国由来已久，已经成为传统。"}, {"n": 80, "en": "Since the consumer considers the best fruit to be that which is the most attractive, the grower must provide products that satisfy the discerning eye.", "zh": "因为顾客认为最好的水果应该看起来也是最漂亮的，所以种植者必须提供能满足挑剔眼光的产品。"}, {"n": 81, "en": "Television the most pervasive and persuasive of modern technologies, marked by rapid change and growth, is moving into a new era, an era of extraordinary sophistication and versatility, which promises to reshape our lives and our world.", "zh": "电视，这项从迅速变化和成长为标志的最普及和最有影响力的现代技术，正在步入一个新时代，一个极为成熟和多样化的时代，这将重塑我们的生活和世界。"}, {"n": 82, "en": "Television is more than just an electronics; it is a means of expression, as well as a vehicle for communication, and as such becomes a powerful tool for reaching other human beings.", "zh": "电视不仅仅是一件电器；它是表达的手段和交流的载体并因此成为联系他人的有力工具。"}, {"n": 83, "en": "Even more shocking is the fact that the number and rate of imprisonment have more than doubled over the past twenty years, and recidivism that is the rate for re-arrest is more than 60 percent.", "zh": "更让人吃惊的事实是监禁的数目和比例在过去的二十年中翻了一番还有余，以及累犯率——即再次拘押的比例——为百分之六十强。"}, {"n": 84, "en": "His teaching began at the Massachusetts Institute of Technology, but William Rainey Harper lured him to the new university of Chicago, where he remained officially for exactly a generation and where his students in advanced composition found him terrifyingly frigid in the classroom but sympathetic and understanding in their personal conferences. William Rainey Harper", "zh": "他的教书生涯始于麻省理工学院，但是把他吸引到了新成立的芝加哥大学。他在那里正式任职长达整整一代人的时间。他的高级作文课上的学生觉得他在课上古板得可怕，但私下交流却富有同情和理解。"}, {"n": 85, "en": "The sloth pays such little attention to its personal hygiene that green algae grow on its coarse hair and communities of a parasitic moth live in the depths of its coat producing caterpillars which graze on its mouldy hair. Its muscles are such that it is quits incapable of moving at a speed of over a kilometer an hour even over the shortest distances and the swiftest movement it can make is a sweep of its hooked arm.", "zh": "树獭即不讲究卫生，以至于它粗糙的毛发上生出绿苔，成群的寄生蛾生长在它的皮毛深处，变成毛毛虫，并以它的脏毛为食。她的肌肉不能让他哪怕在很短的距离以内以每小时一公里的速度移动。它能做的最敏捷的动作就是挥一挥它弯曲的胳膊。"}, {"n": 86, "en": "Artificial flowers are used for scientific as well as for decorative purposes. They are made from a variety of materials, such as way and glass, so skillfully that they can scarcely be distinguished from natural flowers.", "zh": "人造花卉即可用于科学目的，也可用于装饰目的，它们可以用各种各样的材料制成，臂如蜡和玻璃；其制作如此精巧，几乎可以以假乱真。"}, {"n": 87, "en": "Three years of research at an abandoned coal mine in Argonne, Illinois, have resulted in findings that scientists believe can help reclaim thousands of mine disposal sites that scar the coal-rich regions of the United States. Angonne", "zh": "在伊利诺州市的一个废弃煤矿的三年研究取得了成果，科学家们相信这些成果可以帮助改造把美国产煤区弄得伤痕累累的数千个旧煤场。"}, {"n": 88, "en": "When the persuading and the planning for the western railroads had finally been completed, the really challenging task remained: the dangerous, sweaty, backbreaking, brawling business of actually building the lines.", "zh": "当有关西部铁路的说服和规划工作终于完成后，真正艰难的任务还没有开始；即危险，吃力，需要伤筋动骨和吵吵嚷嚷的建造这些铁路的实际工作。"}, {"n": 89, "en": "Because of the space crunch, the Art Museum has become increasingly cautious in considering acquisitions and donations of art, in some cases passing up opportunities to strengthen is collections.", "zh": "由于空间不足，艺术博物馆在考虑购买和接受捐赠的艺术品是越来越慎重，有些情况下放弃其进一步改善收藏的机会。"}, {"n": 90, "en": "The United States Constitution requires that President be a natural-born citizen, thirty-five years of age or older, who has lived in the United States for a minimum of fourteen years.", "zh": "美国宪法要求总统是生于美国本土的公民，三十五岁以上，并且在美国居住了至少十四年。"}, {"n": 91, "en": "Arid regions in the southwestern United States have become increasingly inviting playgrounds for the growing number of recreation seekers who own vehicles such as motorcycles or powered trail bikes and indulge in hill-climbing contests or in caving new trails in the desert.", "zh": "美国西部的不毛之地正成为玩耍的地方，对越来越多拥有摩托车或越野单车类车辆的，喜欢放纵于爬坡比赛或开辟新的沙漠通道的寻欢作乐者具有不断增长的吸引力。"}, {"n": 92, "en": "Stone does decay, and so tools of long ago have remained when even the bones of the man who made them have disappeared without trace.", "zh": "石头不会腐烂，所以以前的石器工具能保存下来，虽然它们的制造者已经消失的无影无踪。"}, {"n": 93, "en": "Insects would make it impossible for us to live in the world; they would devour all our crops and kill our flocks and herds, if it were not for the protection we get from insect-eating animals.", "zh": "昆虫就将会使我们无法在这个世界上居住；如果我们没有受到以昆虫为食的动物的保护，昆虫就会吞嚼掉我们所有的庄稼并杀死我们饲养的禽兽。"}, {"n": 94, "en": "It is true that during their explorations they often faced difficulties and dangers of the most perilous nature, equipped in a manner which would make a modern climber shudder at the thought, but they did not go out of their way to court such excitement.", "zh": "确实，他们在探险中遇到了极具威胁性的困难和危险，而他们的装备会让一个现代登山者想一想都会浑身颤栗。不过他们并不是刻意去追求刺激的。"}, {"n": 95, "en": "There is only one difference between an old man and a young one: the young man has a glorious future before him and old one has a splendid future behind him: and maybe that is where the rub is.", "zh": "老人和年轻人之间只有一个区别：年轻人的前面有辉煌的未来，老年人灿烂的未来却已在它们身后。这也许就是困难之所在。"}, {"n": 96, "en": "I find young people exciting. They have an air of freedom, and they have not a dreary commitment to mean ambitions or love comfort. They are not anxious social climbers, and they have no devotion to material things.", "zh": "我们位年强人振奋。它们带有自由的气息，他们不会为狭隘的野心和贪婪享受而孜孜以求。他们不是焦虑的向上爬的人，他们不会对物质性的东西难舍难分。"}, {"n": 97, "en": "I am always amazed when I hear people saying that sport creates goodwill between the nations, and that if only the common peoples of the world could meet one another at football or cricket, they would have no inclination to meet on the battlefield.", "zh": "每次我听说体育运动能够在国家间建立起友好感情，说世界各地的普通人只要能在足球场或板球场上相遇就会没有兴趣在战场上相遇的话，我都倍感诧异。"}, {"n": 98, "en": "It is impossible to say simply for the fun and exercise: as soon as the question of prestige arises, as soon as you feel that you and some larger unit will be disgraced if you lose, the most savage combative instincts are around.", "zh": "没有可能仅仅为了娱乐或锻炼而运动：一旦有了问题，一旦你觉得你输了你和你所属团体会有失体面时，你最野蛮的好斗本能就会被激发出来。"}, {"n": 99, "en": "It has been found that certain bats emit squeaks and by receiving the echoes, they can locate and steer clear of obstacles or locate flying insects on which they feed. This echolocation in bats is often compared with radar, the principle of which is similar.", "zh": "人们已经发现，某些蝙蝠发出尖叫声并靠接受回响来锁定和避免障碍物——或者找到它们赖以为生的昆虫。蝙蝠这种回响定位法常拿来和原理与之很相近似的雷达相比。"}, {"n": 100, "en": "As the time and cost of making a clip drop to a few days and a few hundred dollars, engineers may soon be free to let their imaginations soar without being penalized by expensive failure.", "zh": "随着芯片制造时间和费用降低到了几天和几百美元，工程师们可能很快可以任他们的想象驰骋而不会被昂贵的失败所惩罚。"}];
+const STORE = "ielts-sentences-2026";
+
+let bag = load();
+let index = bag.index || 0;
+let view = "all";
+let dir = bag.dir === "zh" ? "zh" : "en";
+
+function load() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(STORE) || "{}");
+    raw.known = raw.known || {};
+    raw.drafts = raw.drafts || {};
+    return raw;
+  } catch (e) {
+    return { known: {}, drafts: {} };
+  }
+}
+function save() {
+  bag.index = index;
+  localStorage.setItem(STORE, JSON.stringify(bag));
+}
+function list() {
+  if (view === "left") return SENTENCES.filter(s => !bag.known[s.n]);
+  if (view === "known") return SENTENCES.filter(s => bag.known[s.n]);
+  return SENTENCES;
+}
+function esc(s) {
+  return String(s).replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+}
+function speak(text, rate) {
+  if (!window.speechSynthesis || !text) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-GB";
+  u.rate = rate || 0.92;
+  window.speechSynthesis.speak(u);
+}
+function wordButtons(en) {
+  return String(en).split(/([A-Za-z][A-Za-z'-]*)/).map(part => {
+    if (!/^[A-Za-z]/.test(part)) return esc(part);
+    return `<button type="button" class="word" data-w="${esc(part)}">${esc(part)}</button>`;
+  }).join("");
+}
+function lookupWord(raw) {
+  const book = window.GLOSS || {};
+  const w = String(raw || "").toLowerCase();
+  const stems = [w, w.replace(/'s$/, ""), w.replace(/ies$/, "y"), w.replace(/es$/, ""), w.replace(/s$/, ""), w.replace(/ing$/, ""), w.replace(/ed$/, "")];
+  for (const key of stems) if (book[key]) return book[key];
+  return "";
+}
+function showWord(raw) {
+  const say = String(raw || "").replace(/'s$/i, "");
+  speak(say, 0.82);
+  const zh = lookupWord(raw);
+  const box = document.getElementById("lookup");
+  if (!box) return;
+  box.innerHTML = zh ? `<b>${esc(raw)}</b>${esc(zh)}` : `<b>${esc(raw)}</b>词库里没有这个词`;
+}
+function tokens(s) {
+  return String(s || "").toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9'-]+/g, " ").trim().split(/\s+/).filter(Boolean);
+}
+function typingNow() {
+  const el = document.activeElement;
+  return el && (el.tagName === "TEXTAREA" || el.tagName === "INPUT");
+}
+function draftKey(n) {
+  return dir === "zh" ? "z" + n : String(n);
+}
+function keepDraft(s) {
+  const box = document.getElementById("ans");
+  if (box && s) bag.drafts[draftKey(s.n)] = box.value;
+}
+
+function statHtml(knownN, place) {
+  const pct = Math.round(knownN * 100 / SENTENCES.length);
+  return `<div class="kicker">已会</div>
+    <div class="stat-num"><b>${knownN}</b><span> / ${SENTENCES.length}</span></div>
+    <div class="progress"><span style="width:${pct}%"></span></div>
+    ${place ? `<div class="place">${place}</div>` : ""}`;
+}
+function render() {
+  const rows = list();
+  document.getElementById("toEn").className = dir === "en" ? "on" : "";
+  document.getElementById("toZh").className = dir === "zh" ? "on" : "";
+  document.getElementById("sub").textContent = dir === "zh"
+    ? "看英文，写出中文，回车检查。点单词可听读音、看中文。"
+    : "看中文，写出英文，回车检查。写错的词会标红。";
+  document.getElementById("leftOnly").className = view === "left" ? "on" : "";
+  document.getElementById("knownAgain").className = view === "known" ? "on" : "";
+  if (rows.length) {
+    if (index >= rows.length) index = 0;
+    if (index < 0) index = 0;
+  }
+  paintPicker(rows);
+  if (!rows.length) {
+    const knownN = SENTENCES.filter(x => bag.known[x.n]).length;
+    document.getElementById("stat").innerHTML = statHtml(knownN);
+    const msg = view === "known"
+      ? "还没有标成会了的句子。点过「会了」之后，可以在这里接着写。"
+      : "还要背的句子已经没有了。可以点「已会继续背」再过一遍。";
+    document.getElementById("card").innerHTML = `<p class="hint">${msg}</p>`;
+    return;
+  }
+  const s = rows[index];
+  const knownN = SENTENCES.filter(x => bag.known[x.n]).length;
+  document.getElementById("stat").innerHTML = statHtml(knownN, `${index + 1} / ${rows.length}`);
+  const draft = bag.drafts[draftKey(s.n)] || "";
+  const prompt = dir === "zh" ? (s.en || "") : (s.zh || "");
+  const card = document.getElementById("card");
+  const sentence = dir === "zh"
+    ? `<div class="zh en" id="prompt">${wordButtons(s.en || "")}</div><div class="lookup" id="lookup"></div>`
+    : `<button type="button" class="zh" id="prompt">${esc(prompt)}</button>`;
+  card.innerHTML = `<div class="meta"><span class="chip">第 ${s.n} 句</span><span class="chip">${dir === "zh" ? "英译中" : "中译英"}</span>${bag.known[s.n] ? '<span class="chip ok">已会</span>' : ""}</div>
+    ${sentence}
+    <textarea id="ans" class="${dir === "zh" ? "zhbox" : ""}" placeholder="${dir === "zh" ? "在这里写中文" : "在这里写英文"}" spellcheck="false">${esc(draft)}</textarea>
+    <div class="actions">
+      <button type="button" class="primary" id="check">检查</button>
+      <button type="button" class="ghost" data-key="s" id="hear">听整句 S</button>
+      <button type="button" data-key="x" id="prev">上一句 X</button>
+      <button type="button" data-key="d" id="next">下一句 D</button>
+      <button type="button" id="know">${bag.known[s.n] ? "标成还要背" : "会了"}</button>
+    </div>
+    <div class="fb" id="fb"></div>`;
+  const ans = document.getElementById("ans");
+  ans.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      grade(s);
+    }
+  });
+  document.getElementById("check").onclick = () => grade(s);
+  const promptEl = document.getElementById("prompt");
+  if (dir === "zh") {
+    promptEl.onclick = (e) => {
+      const btn = e.target.closest(".word");
+      if (!btn) { speak(s.en); return; }
+      promptEl.querySelectorAll(".word.on").forEach(el => el.classList.remove("on"));
+      btn.classList.add("on");
+      showWord(btn.dataset.w);
+    };
+  } else {
+    promptEl.onclick = () => speak(s.en);
+  }
+  document.getElementById("hear").onclick = () => speak(s.en);
+  document.getElementById("prev").onclick = () => go(-1);
+  document.getElementById("next").onclick = () => go(1);
+  document.getElementById("know").onclick = () => {
+    keepDraft(s);
+    if (bag.known[s.n]) delete bag.known[s.n];
+    else bag.known[s.n] = true;
+    save();
+    render();
+  };
+  ans.focus();
+}
+
+function pack(parts) {
+  let html = "";
+  let buf = "";
+  let bad = false;
+  const flush = () => {
+    if (!buf) return;
+    html += bad ? `<span class="bad">${esc(buf)}</span>` : esc(buf);
+    buf = "";
+  };
+  parts.forEach(p => {
+    if (p.bad !== bad) { flush(); bad = p.bad; }
+    buf += p.text;
+  });
+  flush();
+  return html;
+}
+function gradeZh(s, typed) {
+  const exp = Array.from(String(s.zh || "").replace(/\s+/g, ""));
+  const got = Array.from(String(typed || "").replace(/\s+/g, ""));
+  const fb = document.getElementById("fb");
+  if (!exp.length) {
+    fb.textContent = "这句没有中文。";
+    return;
+  }
+  const n = exp.length;
+  const m = got.length;
+  const dp = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+  for (let i = 1; i <= n; i++) {
+    for (let j = 1; j <= m; j++) {
+      dp[i][j] = exp[i - 1] === got[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
+    }
+  }
+  const ops = [];
+  let i = n;
+  let j = m;
+  while (i > 0 && j > 0) {
+    if (exp[i - 1] === got[j - 1]) {
+      ops.push(["eq", exp[i - 1]]);
+      i--;
+      j--;
+    } else if (dp[i - 1][j] >= dp[i][j - 1]) {
+      ops.push(["miss", exp[i - 1]]);
+      i--;
+    } else {
+      ops.push(["extra", got[j - 1]]);
+      j--;
+    }
+  }
+  while (i > 0) { ops.push(["miss", exp[i - 1]]); i--; }
+  while (j > 0) { ops.push(["extra", got[j - 1]]); j--; }
+  ops.reverse();
+  if (ops.every(op => op[0] === "eq")) {
+    fb.innerHTML = `<span class="ok">整句对了。</span>`;
+    return;
+  }
+  const yours = [];
+  const right = [];
+  let wrong = 0;
+  ops.forEach(op => {
+    if (op[0] === "eq") {
+      yours.push({ bad: false, text: op[1] });
+      right.push({ bad: false, text: op[1] });
+    } else if (op[0] === "extra") {
+      yours.push({ bad: true, text: op[1] });
+      wrong++;
+    } else {
+      right.push({ bad: true, text: op[1] });
+      wrong++;
+    }
+  });
+  fb.innerHTML = `还有 ${wrong} 个字不对。<div>你写的：${pack(yours) || "（空）"}</div><div>原文：${pack(right)}</div>`;
+}
+function grade(s) {
+  const ans = document.getElementById("ans");
+  const typed = ans.value;
+  bag.drafts[draftKey(s.n)] = typed;
+  save();
+  if (dir === "zh") return gradeZh(s, typed);
+  const exp = tokens(s.en);
+  const got = tokens(typed);
+  const n = Math.max(exp.length, got.length);
+  let yours = "";
+  let right = "";
+  let wrong = 0;
+  for (let i = 0; i < n; i++) {
+    const a = exp[i] || "";
+    const b = got[i] || "";
+    if (a && a === b) {
+      yours += esc(b) + " ";
+      right += esc(a) + " ";
+    } else {
+      wrong++;
+      yours += `<span class="bad">${esc(b || "漏")}</span> `;
+      right += `<span class="bad">${esc(a || "多")}</span> `;
+    }
+  }
+  const fb = document.getElementById("fb");
+  if (!wrong && exp.length) {
+    fb.innerHTML = `<span class="ok">整句对了。</span>`;
+    speak(s.en);
+    return;
+  }
+  fb.innerHTML = `还有 ${wrong} 处不对。<div>你写的：${yours}</div><div>原文：${right}</div>`;
+}
+
+function go(step) {
+  const rows = list();
+  const s = rows[index];
+  keepDraft(s);
+  index = (index + step + rows.length) % rows.length;
+  save();
+  render();
+}
+
+function paintPicker(rows) {
+  const box = document.getElementById("picker");
+  const cur = rows && rows[index];
+  box.innerHTML = SENTENCES.map(s => {
+    const on = cur && cur.n === s.n ? " on" : "";
+    const known = bag.known[s.n] ? " known" : "";
+    return `<button type="button" class="num${known}${on}" data-n="${s.n}">${s.n}</button>`;
+  }).join("");
+}
+function jumpTo(n) {
+  const rowsNow = list();
+  if (rowsNow[index]) keepDraft(rowsNow[index]);
+  let rows = rowsNow;
+  let i = rows.findIndex(s => s.n === n);
+  if (i < 0) {
+    view = "all";
+    rows = list();
+    i = rows.findIndex(s => s.n === n);
+  }
+  index = i < 0 ? 0 : i;
+  save();
+  render();
+}
+function setDir(next) {
+  if (dir === next) return;
+  const rows = list();
+  if (rows[index]) keepDraft(rows[index]);
+  dir = next;
+  bag.dir = dir;
+  save();
+  render();
+}
+function setView(next) {
+  const rows = list();
+  if (rows[index]) keepDraft(rows[index]);
+  view = view === next ? "all" : next;
+  index = 0;
+  save();
+  render();
+}
+document.getElementById("toEn").onclick = () => setDir("en");
+document.getElementById("toZh").onclick = () => setDir("zh");
+document.getElementById("leftOnly").onclick = () => setView("left");
+document.getElementById("knownAgain").onclick = () => setView("known");
+document.getElementById("picker").onclick = (e) => {
+  const btn = e.target.closest("button[data-n]");
+  if (!btn) return;
+  jumpTo(Number(btn.dataset.n));
+};
+
+document.addEventListener("keydown", (e) => {
+  if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
+  if (e.key === "Escape") {
+    const el = document.activeElement;
+    if (el && el.blur) el.blur();
+    return;
+  }
+  if (typingNow()) return;
+  const key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+  const map = { s: "s", d: "d", x: "x", arrowright: "d", arrowleft: "x" };
+  const id = map[key];
+  if (!id) return;
+  const btn = document.querySelector(`[data-key="${id}"]`);
+  if (!btn) return;
+  e.preventDefault();
+  btn.click();
+});
+
+render();
+</script>
+</body>
+</html>

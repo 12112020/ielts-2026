@@ -1,0 +1,11 @@
+# 复制成 口语密钥.txt 再填写。填好的文件已被忽略，不会上传。
+
+# 听录音打分用豆包（能听音频）：
+# 供应商=豆包
+# 密钥=火山方舟的 API Key
+# 模型=doubao-seed-2-1-lite-260915
+# 只用 DeepSeek 时：供应商=deepseek，密钥=DeepSeek 的 Key，模型可留空。DeepSeek 听不见录音。
+
+供应商=火山方舟
+密钥=
+模型=doubao-seed-2-1-lite-260915

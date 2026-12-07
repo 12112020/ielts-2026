@@ -1,0 +1,410 @@
+#11|犯罪与司法|高
+recidivism|n.|再犯|High recidivism suggests prison alone does not reform people.
+restorative justice|n.|修复式司法|Restorative justice asks the offender to repair the harm.
+deterrence|n.|威慑|The deterrence effect of long sentences is often overstated.
+mandatory sentencing|n.|强制量刑|Mandatory sentencing removes a judge room to weigh the case.
+white-collar crime|n.|白领犯罪|White-collar crime drains more money than street theft.
+organised crime|n.|有组织犯罪|Organised crime moves money through ordinary businesses.
+rehabilitation|n.|改造；康复|Rehabilitation costs less than a life spent in prison.
+punitive|adj.|惩罚性的|A purely punitive system fills cells and changes little.
+offender|n.|罪犯|A first-time offender is not the same as a repeat thief.
+incarceration|n.|监禁|Incarceration rates rose even as some crimes fell.
+juvenile|adj.|未成年的|A juvenile court avoids an adult criminal record.
+verdict|n.|裁决|The verdict split public opinion.
+prosecution|n.|检方；起诉|The prosecution failed to prove intent.
+custody|n.|羁押；监护|He was released from custody after two days.
+delinquency|n.|违法行为（常指青少年）|Youth delinquency rose in districts with closed youth clubs.
+reoffend|v.|再次犯罪|People who leave prison with no job often reoffend.
+probation|n.|缓刑监视|Probation keeps the person in the community under rules.
+parole|n.|假释|Parole can be revoked if the conditions are broken.
+litigation|n.|诉讼|Long litigation favours the side with more money.
+tribunal|n.|特别法庭|An employment tribunal heard the dismissal claim.
+vandalism|n.|故意破坏|Vandalism on the line delayed trains for a week.
+homicide|n.|杀人|The homicide rate is far lower than the fear of it.
+acquit|v.|宣判无罪|The jury voted to acquit.
+accomplice|n.|共犯|The driver was charged as an accomplice.
+statute|n.|成文法|The statute has not been updated since 1998.
+jurisdiction|n.|司法管辖|The website is outside the national jurisdiction.
+plea|n.|答辩；求情|A guilty plea shortened the hearing.
+manslaughter|n.|过失杀人|The charge was reduced to manslaughter.
+burglary|n.|入室盗窃|Burglary fell after street lighting improved.
+embezzlement|n.|挪用|Embezzlement at the charity went unnoticed for years.
+fraud|n.|欺诈|Invoice fraud targeted small suppliers.
+corruption|n.|腐败|Corruption raises the cost of every public contract.
+penalty|n.|刑罚；罚金|The penalty did not match the scale of the harm.
+impunity|n.|有罪不罚|Impunity invites the next offence.
+due process|n.|正当程序|Due process means a hearing before a penalty.
+presumption of innocence|n.|无罪推定|The presumption of innocence applies until a verdict.
+wrongful conviction|n.|错判|A wrongful conviction can take a decade to undo.
+community sentence|n.|社区刑|A community sentence required unpaid work.
+surveillance state|n.|监控国家|A surveillance state may cut some crime and also liberty.
+criminology|n.|犯罪学|Criminology looks at causes, not only at punishments.
+#12|宏观经济|中高
+recession|n.|衰退|The recession closed factories that never reopened.
+inflation|n.|通货膨胀|Inflation made rent rise faster than wages.
+deflation|n.|通货紧缩|Deflation encouraged people to delay purchases.
+stagnation|n.|停滞|Wage stagnation lasted for a decade.
+unemployment rate|n.|失业率|The unemployment rate hides people who stopped looking.
+productivity|n.|生产率|Productivity rose without a matching rise in pay.
+entrepreneur|n.|创业者|An entrepreneur needs customers, not only an idea.
+revenue|n.|收入；税收|Tax revenue fell during the shutdown.
+downturn|n.|下滑|The downturn hit exporters first.
+surplus|n.|盈余|A budget surplus is rare in a recession.
+deficit|n.|赤字|The deficit was financed by new borrowing.
+subsidiary|n.|子公司|The subsidiary, not the parent firm, employed local staff.
+monopoly|n.|垄断|A monopoly can raise prices without losing all customers.
+redundancy|n.|裁员|Redundancy pay softened the job loss.
+remuneration|n.|薪酬|Remuneration includes bonuses, not only the base salary.
+turnover|n.|营业额；人员流动|High staff turnover signals poor conditions.
+procurement|n.|采购|Public procurement should publish the winning bid.
+fiscal policy|n.|财政政策|Fiscal policy means tax and spending choices.
+depreciation|n.|折旧；贬值|Currency depreciation made imports dearer.
+austerity|n.|财政紧缩|Austerity cut library hours and bus routes.
+subsidy|n.|补贴|A fuel subsidy hides the real cost of driving.
+tariff|n.|关税|A tariff protects local steel and raises car prices.
+gross domestic product|n.|国内生产总值|Gross domestic product ignores unpaid care.
+supply chain|n.|供应链|A broken supply chain left shops without parts.
+stakeholder|n.|利益相关方|Every stakeholder wanted a different route for the line.
+merger|n.|合并|The merger reduced the number of competing banks.
+privatisation|n.|私有化|Privatisation of water raised bills in some cities.
+interest rate|n.|利率|A higher interest rate cooled house prices.
+public debt|n.|公共债务|Public debt is manageable if growth stays ahead of it.
+trade deficit|n.|贸易逆差|A trade deficit means imports exceed exports.
+stimulus|n.|刺激措施|A stimulus cheque arrived after many rents were already late.
+monetary policy|n.|货币政策|Monetary policy is set by the central bank.
+exchange rate|n.|汇率|A weak exchange rate helps exporters and hurts travellers.
+foreign direct investment|n.|外国直接投资|Foreign direct investment built the new plant.
+balance of payments|n.|国际收支|The balance of payments includes trade and capital flows.
+consumer price index|n.|消费者价格指数|The consumer price index tracks a typical basket.
+oligopoly|n.|寡头垄断|An oligopoly of three firms sets the mobile price.
+market failure|n.|市场失灵|Pollution is a classic market failure.
+boom|n.|繁荣期|The boom left empty offices when it ended.
+living wage|n.|生活工资|A living wage covers rent, food, and transport.
+#13|劳动与工作|中高
+gender pay gap|n.|性别薪酬差距|The gender pay gap widens after the first child.
+minimum wage|n.|最低工资|A higher minimum wage lifted pay in hotels.
+remote working|n.|远程工作|Remote working blurred the end of the day.
+collective bargaining|n.|集体谈判|Collective bargaining set the overtime rate.
+precarious employment|n.|不稳定就业|Precarious employment offers hours that change weekly.
+zero-hours contract|n.|零工时合同|A zero-hours contract guarantees no weekly shift.
+wage stagnation|n.|工资停滞|Wage stagnation continued while profits rose.
+working poor|n.|在职贫困者|The working poor can hold two jobs and still fall behind.
+informal economy|n.|非正规经济|The informal economy pays cash and offers no pension.
+child labour|n.|童工|Child labour keeps children out of school.
+occupational safety|n.|职业安全|Occupational safety rules require a guard on the machine.
+discrimination|n.|歧视|Discrimination in hiring is hard to prove.
+glass ceiling|n.|玻璃天花板|A glass ceiling stops promotion below the top rank.
+maternity leave|n.|产假|Paid maternity leave raised the return-to-work rate.
+paternity leave|n.|陪产假|Paternity leave is still rarely taken in full.
+unemployment benefit|n.|失业救济|Unemployment benefit lasts six months.
+job insecurity|n.|工作不安全感|Job insecurity makes people delay having children.
+overwork|n.|过劳|Overwork showed up as sleep debt, not only long hours.
+retraining|n.|再培训|Retraining was offered when the mine closed.
+human capital|n.|人力资本|Education is treated as investment in human capital.
+underemployment|n.|不充分就业|Underemployment means a graduate works far below their skill.
+exploitation|n.|剥削|Exploitation thrives where workers cannot complain.
+sweatshop|n.|血汗工厂|A sweatshop meets a deadline by ignoring safety.
+labour rights|n.|劳工权利|Labour rights include the right to organise.
+migrant worker|n.|移徙工人|A migrant worker may fear reporting an injury.
+deskilling|n.|技能退化|Deskilling happens when a job is broken into tiny steps.
+upskilling|n.|技能提升|Upskilling in data tools became a condition of staying.
+piece rate|n.|计件工资|A piece rate pushes speed over care.
+income insecurity|n.|收入不稳定|Income insecurity makes rent a monthly crisis.
+occupational disease|n.|职业病|Hearing loss is an occupational disease in loud plants.
+workplace surveillance|n.|工作场所监控|Workplace surveillance tracked every keystroke.
+severance|n.|遣散费|Severance covered three months of pay.
+trade union|n.|工会|The trade union called off the strike.
+industrial action|n.|劳工行动|Industrial action stopped the trains for a day.
+unpaid care|n.|无偿照护|Unpaid care still falls mostly on women.
+casual work|n.|临时工|Casual work disappears in the quiet season.
+pension scheme|n.|养老金计划|The pension scheme no longer promises a fixed income.
+non-compete clause|n.|竞业限制条款|A non-compete clause blocked her next job.
+skills mismatch|n.|技能错配|A skills mismatch left vacancies beside unemployment.
+four-day week|n.|四天工作制|A four-day week kept output steady in the trial.
+#14|全球化与贸易|中高
+globalisation|n.|全球化|Globalisation linked a local wage to a distant factory.
+multinational|n.|跨国公司|A multinational can shift profits between countries.
+free trade|n.|自由贸易|Free trade lowered the price of imported grain.
+protectionism|n.|保护主义|Protectionism saved one mill and raised cloth prices.
+outsourcing|n.|外包|Outsourcing moved the call centre overseas.
+economic liberalisation|n.|经济自由化|Economic liberalisation opened the market to imports.
+cultural homogenisation|n.|文化同质化|Cultural homogenisation is feared when one language dominates screens.
+brain drain|n.|人才外流|Brain drain emptied the regional hospital of specialists.
+remittance|n.|侨汇|A remittance pays school fees back home.
+fair trade|n.|公平贸易|Fair trade adds a premium for the grower.
+developing nation|n.|发展中国家|A developing nation may export raw ore and import machines.
+foreign investment|n.|外国投资|Foreign investment built the port but not local skills.
+interdependence|n.|相互依存|Interdependence means a strike abroad can stop a local plant.
+trade barrier|n.|贸易壁垒|A trade barrier can be a rule, not only a tax.
+dumping|n.|倾销|Dumping sells goods abroad below the home cost.
+import quota|n.|进口配额|An import quota capped foreign steel. 
+comparative advantage|n.|比较优势|Comparative advantage explains why a country exports what it makes relatively well.
+trade liberalisation|n.|贸易自由化|Trade liberalisation cut tariffs over twenty years.
+capital flight|n.|资本外逃|Capital flight followed the political crisis.
+offshoring|n.|离岸外包|Offshoring of assembly cut the town main employer.
+nearshoring|n.|近岸外包|Nearshoring moved production to a neighbouring country.
+supply shock|n.|供给冲击|A supply shock in chips halted car lines.
+commodity price|n.|大宗商品价格|A fall in the commodity price hurt the mining region.
+terms of trade|n.|贸易条件|Worse terms of trade mean exports buy fewer imports.
+current account deficit|n.|经常账户赤字|A current account deficit must be financed from abroad.
+special economic zone|n.|经济特区|A special economic zone offered tax holidays.
+infant industry|n.|幼稚产业|An infant industry argument asks for temporary protection.
+race to the bottom|n.|逐底竞争|A race to the bottom cuts wages to win a factory.
+global value chain|n.|全球价值链|The global value chain splits one phone across five countries.
+rules of origin|n.|原产地规则|Rules of origin decide whether a good gets the lower tariff.
+most-favoured nation|n.|最惠国|Most-favoured nation status extends a tariff cut to partners.
+trade war|n.|贸易战|A trade war raised prices for both sides.
+export subsidy|n.|出口补贴|An export subsidy can be challenged at the trade body.
+intellectual property|n.|知识产权|Intellectual property rules affect generic medicines.
+technology transfer|n.|技术转让|Technology transfer was a condition of the joint venture.
+dependency|n.|依赖|Dependency on one export crop is a risk.
+deindustrialisation|n.|去工业化|Deindustrialisation left skilled workers without plants.
+reshoring|n.|产业回流|Reshoring brought some assembly back after the shortage.
+container shipping|n.|集装箱运输|Container shipping made long-distance trade cheap.
+customs union|n.|关税同盟|A customs union removes tariffs among members.
+#15|社会不平等|中高
+income inequality|n.|收入不平等|Income inequality widened after tax cuts at the top.
+social cohesion|n.|社会凝聚力|Social cohesion weakens when neighbourhoods never meet.
+cultural assimilation|n.|文化同化|Forced cultural assimilation erased a minority language.
+meritocracy|n.|精英统治；唯才是举|A meritocracy fails if good schools are only for the rich.
+multiculturalism|n.|多元文化主义|Multiculturalism asks the majority to share public space.
+social stratification|n.|社会分层|Social stratification by birth still shapes marriage.
+demographic shift|n.|人口结构变化|The demographic shift toward older ages strains care.
+intergenerational equity|n.|代际公平|Intergenerational equity means not dumping debt on the young.
+poverty line|n.|贫困线|A job can still leave a family under the poverty line.
+relative poverty|n.|相对贫困|Relative poverty means falling far behind the typical household.
+absolute poverty|n.|绝对贫困|Absolute poverty is the lack of food and shelter.
+social mobility|n.|社会流动|Social mobility has slowed for people born in poor districts.
+intergenerational mobility|n.|代际流动|Intergenerational mobility is low if children stay in the parent income band.
+underclass|n.|底层群体|The term underclass blames people for a blocked ladder.
+privilege|n.|特权|Unseen privilege includes a quiet place to study.
+marginalise|v.|边缘化|High rents marginalise service workers from the centre.
+exclusion|n.|排斥|Digital exclusion cuts older people off from benefits.
+stigma|n.|污名|Stigma stops people claiming the aid they qualify for.
+residential segregation|n.|居住隔离|Residential segregation separates schools by income.
+equal opportunity|n.|机会均等|Equal opportunity needs more than an open application form.
+safety net|n.|安全网|A thin safety net turns one illness into debt.
+redistribution|n.|再分配|Redistribution through tax funds schools in poor areas.
+progressive tax|n.|累进税|A progressive tax takes a larger share from higher incomes.
+regressive tax|n.|累退税|A sales tax is regressive because the poor spend more of their income.
+wealth gap|n.|财富差距|The wealth gap is wider than the wage gap.
+social capital|n.|社会资本|Social capital is the network that passes on a job tip.
+class ceiling|n.|阶层天花板|A class ceiling blocks promotion for people with the wrong accent.
+inherited wealth|n.|继承财富|Inherited wealth buys tutoring before the exam.
+deprivation|n.|匮乏|Neighbourhood deprivation predicts worse health.
+life chances|n.|人生机会|Postcode still shapes life chances.
+upward mobility|n.|向上流动|Upward mobility usually requires both a qualification and a contact.
+downward mobility|n.|向下流动|Downward mobility is a real fear for the middle of the ladder.
+precariat|n.|不稳定无产者|The precariat lives with short contracts and no savings.
+social exclusion|n.|社会排斥|Social exclusion shows up as no bank account and no address.
+equality of outcome|n.|结果平等|Equality of outcome is a stronger demand than equal rules.
+equality of opportunity|n.|机会平等|Equality of opportunity still leaves unequal starting points.
+capability|n.|可行能力|A capability approach asks what people can actually do.
+means-tested|adj.|经过收入审查的|A means-tested benefit excludes households just above the line.
+horizontal inequality|n.|群体间不平等|Horizontal inequality is the gap between ethnic groups.
+social insurance|n.|社会保险|Social insurance pools the risk of unemployment and illness.
+#16|城市与住房|中高
+urbanisation|n.|城市化|Urbanisation outpaced pipes, buses, and schools.
+congestion|n.|拥堵|Congestion adds an unpaid hour to the working day.
+infrastructure|n.|基础设施|Infrastructure spending favoured roads over drains.
+suburb|n.|郊区|The suburb grew faster than the bus network.
+metropolitan|adj.|大都市的|Metropolitan rents rose ahead of wages.
+gentrification|n.|绅士化|Gentrification pushed long-time tenants further out.
+slum|n.|贫民窟|A slum can have strong networks and unsafe wiring.
+commute|n.|通勤|A two-hour commute leaves little time for family.
+overpopulation|n.|人口过剩|Overpopulation is sometimes blamed when the real issue is distribution.
+migration|n.|迁移|Rural migration filled the new factories.
+affordable housing|n.|可负担住房|Affordable housing disappeared from the inner wards.
+public transport|n.|公共交通|Reliable public transport cuts the need for a second car.
+pedestrian|n.|行人|A pedestrian street revived the old market.
+regeneration|n.|城区改造|Regeneration replaced warehouses with flats.
+zoning|n.|分区规划|Zoning kept factories away from housing.
+density|n.|密度|Higher density can support a tram.
+sprawl|n.|城市蔓延|Sprawl lengthens every trip.
+tenancy|n.|租赁|A short tenancy makes families hesitant to settle.
+landlord|n.|房东|The landlord raised the rent after the new station opened.
+homelessness|n.|无家可归|Homelessness rose when shelters were full.
+planning permission|n.|规划许可|Planning permission for the tower took three years.
+high-rise|n.|高层建筑|A high-rise casts a long shadow on the school yard.
+social housing|n.|社会住房|Social housing has a waiting list of several years.
+rural exodus|n.|乡村外流|The rural exodus left villages short of young workers.
+megacity|n.|特大城市|A megacity of over ten million strains water.
+smart city|n.|智慧城市|A smart city sensor does not fix a broken pipe.
+traffic management|n.|交通管理|Traffic management gave buses a separate lane.
+carbon-neutral|adj.|碳中和的|A carbon-neutral district still imports most of its food.
+green space|n.|绿地|Green space is the first land sold when budgets tighten.
+sustainable transport|n.|可持续交通|Sustainable transport means walking, cycling, and frequent buses.
+housing shortage|n.|住房短缺|A housing shortage shows up as adult children staying home.
+rent control|n.|租金管制|Rent control slowed increases and also new building.
+eviction|n.|驱逐|Eviction followed two missed payments.
+squatter|n.|擅自占用者|A squatter settlement grew on unused land.
+informal settlement|n.|非正规住区|An informal settlement lacks legal water connections.
+urban sprawl|n.|城市无序扩张|Urban sprawl ate orchards on the edge.
+commuter town|n.|通勤城镇|The commuter town empties by day.
+brownfield|n.|棕地|A brownfield site can be rebuilt without touching farmland.
+green belt|n.|绿化带|The green belt stopped the city spreading north.
+mixed-use|adj.|混合用途的|A mixed-use block puts shops under flats.
+#17|公共健康|中高
+epidemic|n.|流行病（区域）|An obesity epidemic is a public-health description, not a virus.
+sedentary|adj.|久坐的|A sedentary job raises the risk of heart disease.
+diagnosis|n.|诊断|Late diagnosis makes treatment harder.
+preventive|adj.|预防性的|Preventive care costs less than emergency admissions.
+malnutrition|n.|营养不良|Malnutrition can mean too little food or the wrong food.
+rehabilitation|n.|康复|Stroke rehabilitation continues after the hospital stay.
+wellbeing|n.|身心健康|Wellbeing includes sleep, income, and social contact.
+chronic|adj.|慢性的|Chronic illness shapes a whole household budget.
+vaccination|n.|接种|Vaccination coverage fell after false rumours.
+obesity|n.|肥胖|Obesity is linked to both diet and long sitting.
+sanitation|n.|卫生设施|Sanitation failures spread diarrhoeal disease.
+pharmaceutical|adj.|制药的|Pharmaceutical prices decide who can finish a course.
+immunity|n.|免疫|Herd immunity needs a high share of protected people.
+therapy|n.|治疗|Talking therapy has a long waiting list.
+pandemic|n.|大流行|The pandemic exposed thin stocks of basic equipment.
+contagious|adj.|传染的|A contagious illness can close a ward.
+hygiene|n.|卫生|Food hygiene rules are posted in every kitchen.
+prognosis|n.|预后|The prognosis is better when treatment starts early.
+mental health|n.|心理健康|Mental health services are the first to be cut.
+stigma|n.|污名|Stigma still surrounds depression at work.
+non-communicable disease|n.|非传染性疾病|A non-communicable disease such as diabetes now dominates deaths.
+healthcare privatisation|n.|医疗私有化|Healthcare privatisation can speed access for those who pay.
+universal healthcare|n.|全民医疗|Universal healthcare removes the bill at the point of use.
+telemedicine|n.|远程医疗|Telemedicine reaches villages without a specialist.
+health inequality|n.|健康不平等|Health inequality tracks income more closely than genes.
+antibiotic resistance|n.|抗生素耐药|Antibiotic resistance grows when drugs are used for viruses.
+primary care|n.|初级保健|Primary care should catch problems before a crisis.
+public health|n.|公共卫生|Public health looks at populations, not one patient.
+life expectancy|n.|预期寿命|Life expectancy fell in the poorest district.
+morbidity|n.|发病率|Morbidity from asthma is higher beside the ring road.
+mortality|n.|死亡率|Infant mortality is a blunt measure of a health system.
+screening|n.|筛查|Screening finds disease before symptoms.
+immunisation|n.|免疫接种|Immunisation campaigns need cold storage.
+outbreak|n.|暴发|An outbreak in one dormitory spread to the campus.
+quarantine|n.|隔离|Quarantine works only if people can afford to stay home.
+nutrition|n.|营养|Poor nutrition in pregnancy affects the child later.
+addiction|n.|成瘾|Addiction treatment is scarce outside cities.
+overprescription|n.|过度开药|Overprescription of painkillers created a new dependence.
+air quality|n.|空气质量|Air quality alerts now accompany summer heat.
+health literacy|n.|健康素养|Health literacy helps people judge a medical claim online.
+#18|媒体与信息|中高
+broadcast|n.|广播|The broadcast reached villages without newspapers.
+tabloid|n.|小报|A tabloid headline exaggerated a minor study.
+editorial|n.|社论|The editorial argued for a rent freeze.
+sensationalism|n.|耸人听闻|Sensationalism lifts sales and lowers trust.
+circulation|n.|发行量|Print circulation fell as phones took the morning read.
+paparazzi|n.|狗仔队|Paparazzi pressure is a cost of fame.
+defamation|n.|诽谤|A defamation suit can silence a small outlet.
+headline|n.|标题|The headline promised a certainty the article did not.
+columnist|n.|专栏作家|A columnist is paid for a view, not a neutral report.
+mainstream media|n.|主流媒体|Mainstream media still set the agenda for many voters.
+objectivity|n.|客观性|Objectivity is an aim, not a guarantee.
+rhetoric|n.|修辞|Campaign rhetoric outran the written policy.
+libel|n.|文字诽谤|Libel law is stricter in some countries than others.
+satire|n.|讽刺|Satire fails when the audience takes it as news.
+press freedom|n.|新闻自由|Press freedom scores fell after new licensing rules.
+whistleblower|n.|举报人|A whistleblower needs protection from dismissal.
+public relations|n.|公共关系|Public relations shaped the apology more than the facts.
+podcast|n.|播客|A podcast can go deep where a bulletin cannot.
+influencer|n.|网红|An influencer post is often a paid advert.
+subscription|n.|订阅|A subscription funds reporting that adverts will not.
+framing|n.|框架设定|Framing decides whether a protest is order or voice.
+agenda-setting|n.|议程设置|Agenda-setting power lies with those who choose the lead story.
+gatekeeper|n.|把关人|An editor is a gatekeeper of what is printed.
+source|n.|消息来源|A single anonymous source is a weak base.
+verification|n.|核实|Verification takes longer than a viral post.
+balance|n.|平衡|Balance is not the same as giving a lie equal time.
+soundbite|n.|简短引语|A soundbite cannot carry a complex policy.
+news cycle|n.|新闻周期|The news cycle moved on before the correction.
+pay-to-play|phr.|付费播放|Pay-to-play coverage blurs adverts and news.
+media ownership|n.|媒体所有权|Media ownership is concentrated in two groups.
+editorial independence|n.|编辑独立|Editorial independence means owners do not dictate the line.
+ombudsman|n.|监察员|An ombudsman reviews reader complaints.
+retraction|n.|撤稿|A retraction appeared days after the original claim.
+anonymous source|n.|匿名来源|An anonymous source needs a second check.
+press briefing|n.|新闻发布会|The press briefing avoided the cost figure.
+leak|n.|泄露|A leak forced the draft into the open.
+spin|n.|舆论导向|Spin presents a cut as a reform.
+watchdog|n.|监督者|A watchdog investigates what officials prefer to hide.
+impartiality|n.|不偏不倚|Impartiality rules bind public broadcasters.
+sensational headline|n.|耸动标题|A sensational headline travelled further than the caveat.
+#19|能源与交通|中高
+renewable|adj.|可再生的|Renewable power is cheap at noon and scarce at night.
+solar power|n.|太阳能|Solar power needs land and a grid connection.
+wind power|n.|风电|Wind power output falls on still days.
+hydropower|n.|水电|Hydropower displaces villages behind the dam.
+nuclear power|n.|核能|Nuclear power is low-carbon and politically fraught.
+grid|n.|电网|The grid was built for steady coal, not variable sun.
+battery storage|n.|电池储能|Battery storage covers the evening peak.
+energy security|n.|能源安全|Energy security worsened when one pipeline closed.
+energy efficiency|n.|能效|Energy efficiency in buildings cuts bills and emissions.
+blackout|n.|停电|A blackout stopped pumps at the hospital.
+peak demand|n.|高峰需求|Peak demand comes when people return home.
+base load|n.|基荷|Old plants were kept for base load.
+feed-in tariff|n.|上网电价补贴|A feed-in tariff paid households for rooftop power.
+stranded asset|n.|搁浅资产|A coal plant may become a stranded asset.
+energy poverty|n.|能源贫困|Energy poverty means choosing between heat and food.
+high-speed rail|n.|高铁|High-speed rail took passengers from short flights.
+congestion charge|n.|拥堵费|A congestion charge cut traffic in the centre.
+cycle lane|n.|自行车道|A protected cycle lane raised commuting by bike.
+pedestrianise|v.|步行化|The council voted to pedestrianise the market street.
+road pricing|n.|道路收费|Road pricing charges drivers for the delay they cause.
+fuel duty|n.|燃油税|Fuel duty has not kept pace with inflation.
+electric vehicle|n.|电动车|An electric vehicle shifts pollution to the power plant unless the grid is clean.
+charging point|n.|充电桩|A lack of charging points slows adoption.
+last mile|n.|最后一公里|The last mile from the station is still a car trip.
+freight|n.|货运|Freight on rail produces less carbon per tonne.
+logistics|n.|物流|Logistics hubs sit where motorways meet.
+commuter|n.|通勤者|The commuter train is standing-room only.
+car dependence|n.|汽车依赖|Car dependence locks in sprawl.
+parking minimum|n.|最低停车位要求|A parking minimum forces flats to include costly spaces.
+transit-oriented|adj.|公交导向的|Transit-oriented development clusters homes by stations.
+biofuel|n.|生物燃料|Biofuel can compete with food crops for land.
+geothermal|adj.|地热的|Geothermal heat is reliable where the geology allows.
+intermittent|adj.|间歇的|Intermittent wind needs backup or storage.
+capacity factor|n.|容量系数|The capacity factor of solar is lower in winter.
+transmission line|n.|输电线路|A new transmission line faced local opposition.
+energy transition|n.|能源转型|The energy transition is a construction project as much as a target.
+just transition|n.|公正转型|A just transition retrains coal workers.
+range anxiety|n.|里程焦虑|Range anxiety fades when chargers are common.
+modal shift|n.|交通方式转移|A modal shift from cars to buses needs frequent service.
+light rail|n.|轻轨|Light rail replaced a crowded bus corridor.
+#20|科学方法|中高
+controlled experiment|n.|对照实验|A controlled experiment changes one factor at a time.
+observation|n.|观察|Observation suggested the pattern before the test.
+measurement error|n.|测量误差|Measurement error can hide a real difference.
+confidence interval|n.|置信区间|The confidence interval was too wide to guide policy.
+p-value|n.|P值|A small p-value is not the same as a large effect.
+reproducibility|n.|可重复性|Reproducibility failed when the lab steps were vague.
+falsify|v.|证伪|A useful claim can be falsified by a clear test.
+peer-reviewed|adj.|经同行评审的|Only a peer-reviewed paper entered the review.
+literature review|n.|文献综述|The literature review missed studies in other languages.
+confounding|n.|混杂|Confounding by income explained the crude gap.
+random sample|n.|随机样本|A random sample of households received the form.
+selection bias|n.|选择偏差|Selection bias appears when only volunteers respond.
+publication bias|n.|发表偏倚|Publication bias hides studies with no effect.
+double-blind|adj.|双盲的|A double-blind trial hides who received the drug.
+placebo-controlled|adj.|安慰剂对照的|A placebo-controlled design separates hope from effect.
+ethics approval|n.|伦理审批|Ethics approval was required before interviews began.
+data protection|n.|数据保护|Data protection rules limit how long names are kept.
+open data|n.|开放数据|Open data let others check the calculation.
+preprint|n.|预印本|A preprint is public before formal review.
+conflict of interest|n.|利益冲突|A conflict of interest was the funder selling the product.
+dose|n.|剂量|The dose in the trial was higher than typical use.
+side effect|n.|副作用|A side effect appeared only after months.
+baseline|n.|基线|The baseline survey was done before the programme.
+follow-up|n.|随访|Follow-up at one year showed the gain had faded.
+attrition|n.|样本流失|Attrition was higher among the busiest parents.
+pilot study|n.|预试验|A pilot study checked whether the wording made sense.
+case study|n.|案例研究|A case study explains one city, not all cities.
+generalizability|n.|可推广性|Generalizability is weak if only elite schools were included.
+theoretical|adj.|理论的|A theoretical model omitted informal work.
+applied|adj.|应用的|Applied research asked what the clinic could change this year.
+interdisciplinary|adj.|跨学科的|An interdisciplinary team joined medics and economists.
+laboratory|n.|实验室|The laboratory result did not survive contact with the street.
+field experiment|n.|现场实验|A field experiment tested the poster in real stations.
+null result|n.|零结果|A null result is still a result.
+effect size|n.|效应量|The effect size was small despite the headline.
+robust|adj.|稳健的|The finding was robust when the outlier was removed.
+sensitivity analysis|n.|敏感性分析|A sensitivity analysis showed the result depended on one assumption.
+replication crisis|n.|重复性危机|The replication crisis hit psychology harder than physics.
+spurious|adj.|虚假相关的|A spurious link appeared because both trends rose with time.
+operational definition|n.|操作定义|An operational definition states how the variable was measured.
